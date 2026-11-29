@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-11-29T12:03:07.291Z",
+  "generated_at": "2026-11-29T12:03:09.706Z",
   "reviews": [
+    {
+      "repo": "Kuz-DX/SoftwareEngineering_2026",
+      "slug": "Kuz-DX__SoftwareEngineering_2026",
+      "href": "/r/Kuz-DX/SoftwareEngineering_2026",
+      "outcome": "ok",
+      "generated_at": "2026-11-29T12:02:57.903Z",
+      "finished_at": "2026-11-29T12:03:09Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260223657",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "7ba68a822d67",
+          "label": "Codex · gpt-6.2-astra",
+          "harness": "Codex",
+          "model": "gpt-6.2-astra",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "Vikram-Pagadala/Premam-Productions",
       "slug": "Vikram-Pagadala__Premam-Productions",
