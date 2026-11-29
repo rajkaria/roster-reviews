@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-11-29T12:02:48.616Z",
+  "generated_at": "2026-11-29T12:02:49.979Z",
   "reviews": [
+    {
+      "repo": "salim-b/home-assistant-apps-salim",
+      "slug": "salim-b__home-assistant-apps-salim",
+      "href": "/r/salim-b/home-assistant-apps-salim",
+      "outcome": "ok",
+      "generated_at": "2026-11-29T12:02:45.751Z",
+      "finished_at": "2026-11-29T12:02:49Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260205459",
+      "label": "insufficient_data",
+      "sessions": 5,
+      "mature_sessions": 3,
+      "setups": [
+        {
+          "setup_id": "4e558439c16a",
+          "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
+          "harness": "Goose",
+          "model": "z-ai/glm-5.3-flash",
+          "sessions": 3,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.8409090909090909,
+          "surviving_changes": 0.8409090909090909,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "c68942a24c6f",
+          "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
+          "harness": "Goose",
+          "model": "z-ai/glm-5.3-flash",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.9944444444444445,
+          "surviving_changes": 1.988888888888889,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "PrashShanth/Codex_openai",
       "slug": "PrashShanth__Codex_openai",
@@ -3327,44 +3365,6 @@
           "spend_usd": null,
           "survival": 0.8421052631578947,
           "surviving_changes": 0.8421052631578947,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "salim-b/home-assistant-apps-salim",
-      "slug": "salim-b__home-assistant-apps-salim",
-      "href": "/r/salim-b/home-assistant-apps-salim",
-      "outcome": "ok",
-      "generated_at": "2026-11-26T12:43:27.844Z",
-      "finished_at": "2026-11-26T12:43:31Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/45822292890",
-      "label": "insufficient_data",
-      "sessions": 3,
-      "mature_sessions": 2,
-      "setups": [
-        {
-          "setup_id": "4e558439c16a",
-          "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
-          "harness": "Goose",
-          "model": "z-ai/glm-5.3-flash",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": null,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "c68942a24c6f",
-          "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
-          "harness": "Goose",
-          "model": "z-ai/glm-5.3-flash",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 0.9944444444444445,
-          "surviving_changes": 1.988888888888889,
           "cost_per_surviving_change": null
         }
       ]
