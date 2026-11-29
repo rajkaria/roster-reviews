@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-11-29T12:02:37.976Z",
+  "generated_at": "2026-11-29T12:02:40.897Z",
   "reviews": [
+    {
+      "repo": "learn2code2/front",
+      "slug": "learn2code2__front",
+      "href": "/r/learn2code2/front",
+      "outcome": "ok",
+      "generated_at": "2026-11-29T12:02:38.216Z",
+      "finished_at": "2026-11-29T12:02:40Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260198339",
+      "label": "insufficient_data",
+      "sessions": 5,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "518d4e106433",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 5,
+          "mature_sessions": 0,
+          "spend_usd": 16.9960618,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "nayakanjika/hack-sheffield",
       "slug": "nayakanjika__hack-sheffield",
