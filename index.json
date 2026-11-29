@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-11-29T12:02:58.002Z",
+  "generated_at": "2026-11-29T12:02:59.797Z",
   "reviews": [
+    {
+      "repo": "pramilgawande/CodexCommunityMeetupHyderabad2026",
+      "slug": "pramilgawande__CodexCommunityMeetupHyderabad2026",
+      "href": "/r/pramilgawande/CodexCommunityMeetupHyderabad2026",
+      "outcome": "ok",
+      "generated_at": "2026-11-29T12:02:58.921Z",
+      "finished_at": "2026-11-29T12:02:59Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260219284",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "64bbc9f14c5d",
+          "label": "Codex · gpt-6-luna",
+          "harness": "Codex",
+          "model": "gpt-6-luna",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "richardjschoen-star/stayonsite",
       "slug": "richardjschoen-star__stayonsite",
