@@ -1,6 +1,68 @@
 {
-  "generated_at": "2026-11-29T12:02:40.897Z",
+  "generated_at": "2026-11-29T12:02:45.659Z",
   "reviews": [
+    {
+      "repo": "Muaaz08/mm-route-studio",
+      "slug": "Muaaz08__mm-route-studio",
+      "href": "/r/Muaaz08/mm-route-studio",
+      "outcome": "ok",
+      "generated_at": "2026-11-29T12:02:38.179Z",
+      "finished_at": "2026-11-29T12:02:45Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260196893",
+      "label": "insufficient_data",
+      "sessions": 9,
+      "mature_sessions": 5,
+      "setups": [
+        {
+          "setup_id": "08f6f4f2d0eb",
+          "label": "OpenCode · big-pickle (rules unknown)",
+          "harness": "OpenCode",
+          "model": "big-pickle",
+          "sessions": 5,
+          "mature_sessions": 3,
+          "spend_usd": null,
+          "survival": 0.8432323155506546,
+          "surviving_changes": 2.529696946651964,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "319334b6d7b4",
+          "label": "OpenCode · deepseek-v4.1-flash-free",
+          "harness": "OpenCode",
+          "model": "deepseek-v4.1-flash-free",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.5,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "406cc7d4a320",
+          "label": "OpenCode · big-pickle (rules unknown)",
+          "harness": "OpenCode",
+          "model": "big-pickle",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "dd2553e77fc1",
+          "label": "OpenCode · big-pickle (rules unknown)",
+          "harness": "OpenCode",
+          "model": "big-pickle",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "learn2code2/front",
       "slug": "learn2code2__front",
