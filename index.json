@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-11-29T12:02:59.797Z",
+  "generated_at": "2026-11-29T12:03:02.018Z",
   "reviews": [
+    {
+      "repo": "karthik5699/openai-demo-katic",
+      "slug": "karthik5699__openai-demo-katic",
+      "href": "/r/karthik5699/openai-demo-katic",
+      "outcome": "ok",
+      "generated_at": "2026-11-29T12:02:49.400Z",
+      "finished_at": "2026-11-29T12:03:01Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260211171",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "2b77a7e17ad5",
+          "label": "Codex · gpt-6.2-sol",
+          "harness": "Codex",
+          "model": "gpt-6.2-sol",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "pramilgawande/CodexCommunityMeetupHyderabad2026",
       "slug": "pramilgawande__CodexCommunityMeetupHyderabad2026",
