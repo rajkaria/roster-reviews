@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-11-29T12:03:29.749Z",
+  "generated_at": "2026-11-29T12:03:38.517Z",
   "reviews": [
+    {
+      "repo": "Icayon/CocinaDeProgramacion",
+      "slug": "Icayon__CocinaDeProgramacion",
+      "href": "/r/Icayon/CocinaDeProgramacion",
+      "outcome": "ok",
+      "generated_at": "2026-11-29T12:02:59.706Z",
+      "finished_at": "2026-11-29T12:03:38Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260217707",
+      "label": "insufficient_data",
+      "sessions": 6,
+      "mature_sessions": 6,
+      "setups": [
+        {
+          "setup_id": "518d4e106433",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 6,
+          "mature_sessions": 6,
+          "spend_usd": 36.4275124,
+          "survival": 0.8791758985156125,
+          "surviving_changes": 5.275055391093675,
+          "cost_per_surviving_change": 6.905617040818883
+        }
+      ]
+    },
     {
       "repo": "BbrSofiane/sof-pi",
       "slug": "BbrSofiane__sof-pi",
