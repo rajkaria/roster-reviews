@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-11-29T12:02:47.192Z",
+  "generated_at": "2026-11-29T12:02:48.616Z",
   "reviews": [
+    {
+      "repo": "PrashShanth/Codex_openai",
+      "slug": "PrashShanth__Codex_openai",
+      "href": "/r/PrashShanth/Codex_openai",
+      "outcome": "ok",
+      "generated_at": "2026-11-29T12:02:47.699Z",
+      "finished_at": "2026-11-29T12:02:48Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260209764",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "64bbc9f14c5d",
+          "label": "Codex · gpt-6-luna",
+          "harness": "Codex",
+          "model": "gpt-6-luna",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "sekhar08/Paperbound",
       "slug": "sekhar08__Paperbound",
