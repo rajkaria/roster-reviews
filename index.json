@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-11-29T12:03:09.706Z",
+  "generated_at": "2026-11-29T12:03:11.098Z",
   "reviews": [
+    {
+      "repo": "jcv99/Altres-Ulls",
+      "slug": "jcv99__Altres-Ulls",
+      "href": "/r/jcv99/Altres-Ulls",
+      "outcome": "ok",
+      "generated_at": "2026-11-29T12:03:00.328Z",
+      "finished_at": "2026-11-29T12:03:11Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260225287",
+      "label": "insufficient_data",
+      "sessions": 0,
+      "mature_sessions": 0,
+      "setups": []
+    },
     {
       "repo": "Kuz-DX/SoftwareEngineering_2026",
       "slug": "Kuz-DX__SoftwareEngineering_2026",

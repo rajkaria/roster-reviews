@@ -1,0 +1,13 @@
+{
+  "job": "disc-20261129-022",
+  "repo": "jcv99/Altres-Ulls",
+  "outcome": "ok",
+  "error": null,
+  "run_id": 46260225287,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260225287",
+  "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
+  "target_head": "7dbf312d2f8d40cf3f06a4a3d472d4f432fb525e",
+  "checkpoint_head": null,
+  "started_at": "2026-11-29T12:02:55Z",
+  "finished_at": "2026-11-29T12:03:11Z"
+}
