@@ -1,0 +1,13 @@
+{
+  "job": "disc-20261129-010",
+  "repo": "Penguloni/navia-bigberlinhack",
+  "outcome": "ok",
+  "error": null,
+  "run_id": 46260206892,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260206892",
+  "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
+  "target_head": "76a5b0c915c5d3e6e981afe7884469c4f8d96913",
+  "checkpoint_head": null,
+  "started_at": "2026-11-29T12:02:42Z",
+  "finished_at": "2026-11-29T12:03:26Z"
+}
