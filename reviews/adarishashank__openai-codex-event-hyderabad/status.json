@@ -1,0 +1,13 @@
+{
+  "job": "disc-20261129-016",
+  "repo": "adarishashank/openai-codex-event-hyderabad",
+  "outcome": "ok",
+  "error": null,
+  "run_id": 46260216029,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260216029",
+  "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
+  "target_head": "a507200aa07ae0ef018d2325ec902c556ce324fe",
+  "checkpoint_head": "3118877a65661582fc66bc7376bf153b2027af51",
+  "started_at": "2026-11-29T12:02:49Z",
+  "finished_at": "2026-11-29T12:02:56Z"
+}

@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-11-29T12:02:53.888Z",
+  "generated_at": "2026-11-29T12:02:56.778Z",
   "reviews": [
+    {
+      "repo": "adarishashank/openai-codex-event-hyderabad",
+      "slug": "adarishashank__openai-codex-event-hyderabad",
+      "href": "/r/adarishashank/openai-codex-event-hyderabad",
+      "outcome": "ok",
+      "generated_at": "2026-11-29T12:02:53.581Z",
+      "finished_at": "2026-11-29T12:02:56Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260216029",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "229adeb76f33",
+          "label": "Codex · gpt-6-astra",
+          "harness": "Codex",
+          "model": "gpt-6-astra",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 38.11873,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "chapalaumesh209/codex-project",
       "slug": "chapalaumesh209__codex-project",
