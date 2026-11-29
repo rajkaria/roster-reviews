@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-11-29T12:03:14.157Z",
+  "generated_at": "2026-11-29T12:03:17.149Z",
   "reviews": [
+    {
+      "repo": "Manikanta9391235355/hi",
+      "slug": "Manikanta9391235355__hi",
+      "href": "/r/Manikanta9391235355/hi",
+      "outcome": "ok",
+      "generated_at": "2026-11-29T12:02:52.352Z",
+      "finished_at": "2026-11-29T12:03:17Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260212850",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "64bbc9f14c5d",
+          "label": "Codex · gpt-6-luna",
+          "harness": "Codex",
+          "model": "gpt-6-luna",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "22dp1000010/insureque",
       "slug": "22dp1000010__insureque",
