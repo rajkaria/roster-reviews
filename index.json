@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-11-29T12:02:45.659Z",
+  "generated_at": "2026-11-29T12:02:47.192Z",
   "reviews": [
+    {
+      "repo": "sekhar08/Paperbound",
+      "slug": "sekhar08__Paperbound",
+      "href": "/r/sekhar08/Paperbound",
+      "outcome": "ok",
+      "generated_at": "2026-11-29T12:02:45.032Z",
+      "finished_at": "2026-11-29T12:02:47Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260202641",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "a8d232963e92",
+          "label": "Codex · unknown",
+          "harness": "Codex",
+          "model": "unknown",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "Muaaz08/mm-route-studio",
       "slug": "Muaaz08__mm-route-studio",
