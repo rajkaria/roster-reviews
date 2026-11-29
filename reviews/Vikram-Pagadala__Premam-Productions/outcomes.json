@@ -1,0 +1,14 @@
+[
+  {
+    "session_id": "01a22624-b795-7d33-a72c-470f25df21b6",
+    "status": "too_young",
+    "survival": null,
+    "reverted": null,
+    "rework_human": null,
+    "rework_agent": null,
+    "unattended": false,
+    "tests_at_commit": null,
+    "difficulty": 0,
+    "tercile": 1
+  }
+]
