@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-11-29T12:03:12.669Z",
+  "generated_at": "2026-11-29T12:03:14.157Z",
   "reviews": [
+    {
+      "repo": "22dp1000010/insureque",
+      "slug": "22dp1000010__insureque",
+      "href": "/r/22dp1000010/insureque",
+      "outcome": "ok",
+      "generated_at": "2026-11-29T12:03:01.538Z",
+      "finished_at": "2026-11-29T12:03:14Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260220807",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "5d58148ee8b1",
+          "label": "Codex · gpt-5.6-terra",
+          "harness": "Codex",
+          "model": "gpt-5.6-terra",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "Yash1026-hash/ASCII-Story-to-GIF",
       "slug": "Yash1026-hash__ASCII-Story-to-GIF",

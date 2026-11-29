@@ -1,0 +1,13 @@
+{
+  "job": "disc-20261129-019",
+  "repo": "22dp1000010/insureque",
+  "outcome": "ok",
+  "error": null,
+  "run_id": 46260220807,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260220807",
+  "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
+  "target_head": "f2cc9ed8cbc6dee5d21a6d954a7beff10f289b63",
+  "checkpoint_head": null,
+  "started_at": "2026-11-29T12:02:54Z",
+  "finished_at": "2026-11-29T12:03:14Z"
+}
