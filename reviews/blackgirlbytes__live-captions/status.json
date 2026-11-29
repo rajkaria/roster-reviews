@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261128-002",
+  "job": "disc-20261129-006",
   "repo": "blackgirlbytes/live-captions",
   "outcome": "ok",
   "error": null,
-  "run_id": 46142033984,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46142033984",
+  "run_id": 46260201286,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260201286",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "05dec373fcf37aac818b12aa07f5db4d553fe6af",
+  "target_head": "39e1cce5ea8e3ecb7ee03805be2aaff98fa13db6",
   "checkpoint_head": null,
-  "started_at": "2026-11-28T11:54:09Z",
-  "finished_at": "2026-11-28T11:54:36Z"
+  "started_at": "2026-11-29T12:02:37Z",
+  "finished_at": "2026-11-29T12:03:05Z"
 }
