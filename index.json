@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-11-30T13:50:57.973Z",
+  "generated_at": "2026-11-30T13:51:01.170Z",
   "reviews": [
+    {
+      "repo": "salim-b/home-assistant-apps-salim",
+      "slug": "salim-b__home-assistant-apps-salim",
+      "href": "/r/salim-b/home-assistant-apps-salim",
+      "outcome": "ok",
+      "generated_at": "2026-11-30T13:50:55.739Z",
+      "finished_at": "2026-11-30T13:51:01Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46432551202",
+      "label": "insufficient_data",
+      "sessions": 9,
+      "mature_sessions": 8,
+      "setups": [
+        {
+          "setup_id": "4e558439c16a",
+          "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
+          "harness": "Goose",
+          "model": "z-ai/glm-5.3-flash",
+          "sessions": 7,
+          "mature_sessions": 6,
+          "spend_usd": null,
+          "survival": 0.7950371956279957,
+          "surviving_changes": 4.770223173767974,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "c68942a24c6f",
+          "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
+          "harness": "Goose",
+          "model": "z-ai/glm-5.3-flash",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.9944444444444445,
+          "surviving_changes": 1.988888888888889,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "davodm/frame-inventory",
       "slug": "davodm__frame-inventory",
@@ -682,44 +720,6 @@
       "sessions": 0,
       "mature_sessions": 0,
       "setups": []
-    },
-    {
-      "repo": "salim-b/home-assistant-apps-salim",
-      "slug": "salim-b__home-assistant-apps-salim",
-      "href": "/r/salim-b/home-assistant-apps-salim",
-      "outcome": "ok",
-      "generated_at": "2026-11-29T12:02:45.751Z",
-      "finished_at": "2026-11-29T12:02:49Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260205459",
-      "label": "insufficient_data",
-      "sessions": 5,
-      "mature_sessions": 3,
-      "setups": [
-        {
-          "setup_id": "4e558439c16a",
-          "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
-          "harness": "Goose",
-          "model": "z-ai/glm-5.3-flash",
-          "sessions": 3,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0.8409090909090909,
-          "surviving_changes": 0.8409090909090909,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "c68942a24c6f",
-          "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
-          "harness": "Goose",
-          "model": "z-ai/glm-5.3-flash",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 0.9944444444444445,
-          "surviving_changes": 1.988888888888889,
-          "cost_per_surviving_change": null
-        }
-      ]
     },
     {
       "repo": "PrashShanth/Codex_openai",
