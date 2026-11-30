@@ -1,6 +1,68 @@
 {
-  "generated_at": "2026-11-30T13:51:02.976Z",
+  "generated_at": "2026-11-30T13:51:05.241Z",
   "reviews": [
+    {
+      "repo": "135yshr/meow",
+      "slug": "135yshr__meow",
+      "href": "/r/135yshr/meow",
+      "outcome": "ok",
+      "generated_at": "2026-11-30T13:51:02.158Z",
+      "finished_at": "2026-11-30T13:51:05Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46432571556",
+      "label": "no_suspect",
+      "sessions": 16,
+      "mature_sessions": 16,
+      "setups": [
+        {
+          "setup_id": "8936cf987a58",
+          "label": "Claude Code · claude-opus-4-7",
+          "harness": "Claude Code",
+          "model": "claude-opus-4-7",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "ab91f254d447",
+          "label": "Claude Code · claude-opus-4-6[1m]",
+          "harness": "Claude Code",
+          "model": "claude-opus-4-6[1m]",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.625,
+          "surviving_changes": 0.625,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "d358ae17c46f",
+          "label": "Claude Code · claude-opus-4-7[1m]",
+          "harness": "Claude Code",
+          "model": "claude-opus-4-7[1m]",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "e9b48cc262bb",
+          "label": "Claude Code · claude-opus-4-6",
+          "harness": "Claude Code",
+          "model": "claude-opus-4-6",
+          "sessions": 13,
+          "mature_sessions": 13,
+          "spend_usd": null,
+          "survival": 0.9332768871379182,
+          "surviving_changes": 12.132599532792938,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "pgcarter/aws-utils",
       "slug": "pgcarter__aws-utils",
