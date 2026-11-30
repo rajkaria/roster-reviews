@@ -1,7 +1,7 @@
 # Review: amjadsaadeh/doorbell-detector
 
-- Review id: `amjadsaadeh__doorbell-detector-20261128115424`
-- Created: 2026-11-28T11:54:24.523Z
+- Review id: `amjadsaadeh__doorbell-detector-20261130135108`
+- Created: 2026-11-30T13:51:08.443Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -28,7 +28,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 | `b614cb157195` | Claude Code · claude-fable-5 (rules unknown) | 2 | 2 | unknown (0/2 priced) | 0.0% | 0.0% | 0.0% | 0.0% | — | A |
 | `bb5600b608e7` | Claude Code · claude-sonnet-5 (rules unknown) | 2 | 2 | unknown (0/2 priced) | 13.2% | 100.0% | 5.9% | 0.0% | — | A |
 | `c18baa0b8673` | Claude Code · claude-sonnet-5-5 | 1 | 1 | $0.57 | 100.0% | 0.0% | 3.0% | 0.0% | $0.57 | A |
-| `c93bb4cc58ac` | Claude Code · claude-fable-5 (rules unknown) | 1 | 1 | unknown (0/1 priced) | 100.0% | 0.0% | 5.6% | 0.0% | — | A |
+| `c93bb4cc58ac` | Claude Code · claude-fable-5 (rules unknown) | 1 | 1 | unknown (0/1 priced) | 100.0% | 0.0% | 6.2% | 0.0% | — | A |
 | `d4f1088012b9` | Claude Code · claude-sonnet-5 (rules unknown) | 1 | 1 | unknown (0/1 priced) | 66.7% | 0.0% | 4.1% | 0.0% | — | A |
 | `e249be7dc756` | Claude Code · claude-opus-5 (rules unknown) | 1 | 1 | unknown (0/1 priced) | 99.9% | 0.0% | 2.3% | 0.0% | — | A |
 | `f2facb9ad2be` | Claude Code · claude-fable-5 (rules unknown) | 1 | 1 | unknown (0/1 priced) | 100.0% | 0.0% | 0.0% | 0.0% | — | A |
