@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261106-022",
+  "job": "disc-20261130-014",
   "repo": "teslamint/entirecontext",
   "outcome": "ok",
   "error": null,
-  "run_id": 42206941710,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/42206941710",
+  "run_id": 46432588570,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46432588570",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "d4060a11f953eef793a8b19257e6bdc3b4e6dc06",
+  "target_head": "1ffe4aa85327516053d58c19c7e2b87ccc1444d2",
   "checkpoint_head": null,
-  "started_at": "2026-11-06T11:00:32Z",
-  "finished_at": "2026-11-06T11:01:04Z"
+  "started_at": "2026-11-30T13:51:04Z",
+  "finished_at": "2026-11-30T13:51:18Z"
 }
