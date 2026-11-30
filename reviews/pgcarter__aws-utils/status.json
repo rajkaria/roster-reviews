@@ -1,0 +1,13 @@
+{
+  "job": "disc-20261130-005",
+  "repo": "pgcarter/aws-utils",
+  "outcome": "ok",
+  "error": null,
+  "run_id": 46432558348,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46432558348",
+  "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
+  "target_head": "d36ddd42ebd15fbe1d62378f28912764e7f95aa6",
+  "checkpoint_head": null,
+  "started_at": "2026-11-30T13:50:52Z",
+  "finished_at": "2026-11-30T13:51:02Z"
+}

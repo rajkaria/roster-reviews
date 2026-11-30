@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-11-30T13:51:01.170Z",
+  "generated_at": "2026-11-30T13:51:02.976Z",
   "reviews": [
+    {
+      "repo": "pgcarter/aws-utils",
+      "slug": "pgcarter__aws-utils",
+      "href": "/r/pgcarter/aws-utils",
+      "outcome": "ok",
+      "generated_at": "2026-11-30T13:50:56.702Z",
+      "finished_at": "2026-11-30T13:51:02Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46432558348",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "518d4e106433",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": 2.1494736000000003,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "salim-b/home-assistant-apps-salim",
       "slug": "salim-b__home-assistant-apps-salim",
