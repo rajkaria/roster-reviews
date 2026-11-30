@@ -1,6 +1,56 @@
 {
-  "generated_at": "2026-11-30T13:51:15.045Z",
+  "generated_at": "2026-11-30T13:51:16.966Z",
   "reviews": [
+    {
+      "repo": "uvytle/HELP-ME",
+      "slug": "uvytle__HELP-ME",
+      "href": "/r/uvytle/HELP-ME",
+      "outcome": "ok",
+      "generated_at": "2026-11-30T13:51:05.727Z",
+      "finished_at": "2026-11-30T13:51:16Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46432574593",
+      "label": "insufficient_data",
+      "sessions": 6,
+      "mature_sessions": 2,
+      "setups": [
+        {
+          "setup_id": "217d76a473ee",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 3,
+          "mature_sessions": 2,
+          "spend_usd": 46.286118200000004,
+          "survival": 0.4166666666666667,
+          "surviving_changes": 0.8333333333333334,
+          "cost_per_surviving_change": 27.296652239999997
+        },
+        {
+          "setup_id": "f3f882bbf675",
+          "label": "Claude Code · claude-sonnet-5-5",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 10.004714100000001,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "f8624450b2a6",
+          "label": "Claude Code · claude-sonnet-5",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "jai-dewani/aiwritesblogs",
       "slug": "jai-dewani__aiwritesblogs",
@@ -727,56 +777,6 @@
           "sessions": 1,
           "mature_sessions": 0,
           "spend_usd": 0.5625586,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "uvytle/HELP-ME",
-      "slug": "uvytle__HELP-ME",
-      "href": "/r/uvytle/HELP-ME",
-      "outcome": "ok",
-      "generated_at": "2026-11-29T12:02:54.419Z",
-      "finished_at": "2026-11-29T12:03:24Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260208375",
-      "label": "insufficient_data",
-      "sessions": 6,
-      "mature_sessions": 2,
-      "setups": [
-        {
-          "setup_id": "217d76a473ee",
-          "label": "Claude Code · claude-opus-5-5",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 3,
-          "mature_sessions": 2,
-          "spend_usd": 46.286118200000004,
-          "survival": 0.4166666666666667,
-          "surviving_changes": 0.8333333333333334,
-          "cost_per_surviving_change": 27.296652239999997
-        },
-        {
-          "setup_id": "f3f882bbf675",
-          "label": "Claude Code · claude-sonnet-5-5",
-          "harness": "Claude Code",
-          "model": "claude-sonnet-5-5",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": 6.9802629,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "f8624450b2a6",
-          "label": "Claude Code · claude-sonnet-5",
-          "harness": "Claude Code",
-          "model": "claude-sonnet-5",
-          "sessions": 2,
-          "mature_sessions": 0,
-          "spend_usd": null,
           "survival": null,
           "surviving_changes": 0,
           "cost_per_surviving_change": null
