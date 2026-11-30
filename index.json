@@ -1,6 +1,68 @@
 {
-  "generated_at": "2026-11-29T12:03:38.517Z",
+  "generated_at": "2026-11-30T13:50:57.973Z",
   "reviews": [
+    {
+      "repo": "davodm/frame-inventory",
+      "slug": "davodm__frame-inventory",
+      "href": "/r/davodm/frame-inventory",
+      "outcome": "ok",
+      "generated_at": "2026-11-30T13:50:52.926Z",
+      "finished_at": "2026-11-30T13:50:57Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46432547253",
+      "label": "insufficient_data",
+      "sessions": 10,
+      "mature_sessions": 5,
+      "setups": [
+        {
+          "setup_id": "024ec333e94f",
+          "label": "Codex · gpt-5.6-sol (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-5.6-sol",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "1d8b720b0e90",
+          "label": "Codex · gpt-5.6-sol (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-5.6-sol",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "247cc446a8a5",
+          "label": "Codex · gpt-5.6-sol (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-5.6-sol",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "7b6bf46edb0b",
+          "label": "Codex · gpt-6.2-sol",
+          "harness": "Codex",
+          "model": "gpt-6.2-sol",
+          "sessions": 7,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.9268547544409613,
+          "surviving_changes": 1.8537095088819227,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "Icayon/CocinaDeProgramacion",
       "slug": "Icayon__CocinaDeProgramacion",
