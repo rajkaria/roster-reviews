@@ -1,6 +1,56 @@
 {
-  "generated_at": "2026-11-30T13:51:35.300Z",
+  "generated_at": "2026-12-01T21:16:44.033Z",
   "reviews": [
+    {
+      "repo": "Shinichi-Ohki/GuruGuruCapture",
+      "slug": "Shinichi-Ohki__GuruGuruCapture",
+      "href": "/r/Shinichi-Ohki/GuruGuruCapture",
+      "outcome": "ok",
+      "generated_at": "2026-12-01T21:16:40.732Z",
+      "finished_at": "2026-12-01T21:16:44Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46747010985",
+      "label": "insufficient_data",
+      "sessions": 3,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "9f7f45521251",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 21.072211199999998,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "bebc9592ace5",
+          "label": "Claude Code · glm-5.3",
+          "harness": "Claude Code",
+          "model": "glm-5.3",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "e9b48cc262bb",
+          "label": "Claude Code · claude-opus-4-6",
+          "harness": "Claude Code",
+          "model": "claude-opus-4-6",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "hslee16/Archy",
       "slug": "hslee16__Archy",
