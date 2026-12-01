@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-01T21:16:53.145Z",
+  "generated_at": "2026-12-01T21:16:54.939Z",
   "reviews": [
+    {
+      "repo": "DaduDev/Pit_Wall_AI",
+      "slug": "DaduDev__Pit_Wall_AI",
+      "href": "/r/DaduDev/Pit_Wall_AI",
+      "outcome": "ok",
+      "generated_at": "2026-12-01T21:16:49.755Z",
+      "finished_at": "2026-12-01T21:16:54Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46747033902",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 1,
+      "setups": [
+        {
+          "setup_id": "48f370d43d08",
+          "label": "Antigravity · unknown",
+          "harness": "Antigravity",
+          "model": "unknown",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.8188643829188175,
+          "surviving_changes": 0.8188643829188175,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "salim-b/home-assistant-apps-salim",
       "slug": "salim-b__home-assistant-apps-salim",
@@ -3059,32 +3085,6 @@
           "sessions": 2,
           "mature_sessions": 0,
           "spend_usd": 43.0373564,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "DaduDev/Pit_Wall_AI",
-      "slug": "DaduDev__Pit_Wall_AI",
-      "href": "/r/DaduDev/Pit_Wall_AI",
-      "outcome": "ok",
-      "generated_at": "2026-11-28T11:54:18.957Z",
-      "finished_at": "2026-11-28T11:54:23Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46142041200",
-      "label": "insufficient_data",
-      "sessions": 1,
-      "mature_sessions": 0,
-      "setups": [
-        {
-          "setup_id": "48f370d43d08",
-          "label": "Antigravity · unknown",
-          "harness": "Antigravity",
-          "model": "unknown",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": null,
           "survival": null,
           "surviving_changes": 0,
           "cost_per_surviving_change": null

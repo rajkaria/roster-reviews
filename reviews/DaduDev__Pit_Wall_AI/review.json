@@ -1,8 +1,8 @@
 {
-  "id": "DaduDev__Pit_Wall_AI-20261128115418",
+  "id": "DaduDev__Pit_Wall_AI-20261201211649",
   "repo": "DaduDev/Pit_Wall_AI",
-  "created_at": "2026-11-28T11:54:18.957Z",
-  "generated_at": "2026-11-28T11:54:18.957Z",
+  "created_at": "2026-12-01T21:16:49.755Z",
+  "generated_at": "2026-12-01T21:16:49.755Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -12,15 +12,15 @@
       "model": "unknown",
       "rules_hash": null,
       "sessions": 1,
-      "mature_sessions": 0,
+      "mature_sessions": 1,
       "spend_usd": null,
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": null,
-      "reverted": null,
-      "rework_human": null,
-      "surviving_changes": 0,
+      "survival": 0.8188643829188175,
+      "reverted": 0,
+      "rework_human": 0.20674064940402795,
+      "surviving_changes": 0.8188643829188175,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     }
