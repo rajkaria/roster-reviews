@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-01T21:16:54.939Z",
+  "generated_at": "2026-12-01T21:16:58.367Z",
   "reviews": [
+    {
+      "repo": "mostafasayed118/Quran-App",
+      "slug": "mostafasayed118__Quran-App",
+      "href": "/r/mostafasayed118/Quran-App",
+      "outcome": "ok",
+      "generated_at": "2026-12-01T21:16:45.167Z",
+      "finished_at": "2026-12-01T21:16:58Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46747027997",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "f8121b2c4166",
+          "label": "OpenCode 2 · unknown",
+          "harness": "OpenCode 2",
+          "model": "unknown",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "DaduDev/Pit_Wall_AI",
       "slug": "DaduDev__Pit_Wall_AI",
@@ -1733,32 +1759,6 @@
           "survival": 0.719720415942728,
           "surviving_changes": 10.076085823198191,
           "cost_per_surviving_change": 10.74301516475589
-        }
-      ]
-    },
-    {
-      "repo": "mostafasayed118/Quran-App",
-      "slug": "mostafasayed118__Quran-App",
-      "href": "/r/mostafasayed118/Quran-App",
-      "outcome": "ok",
-      "generated_at": "2026-11-29T12:03:01.074Z",
-      "finished_at": "2026-11-29T12:03:04Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260227160",
-      "label": "insufficient_data",
-      "sessions": 1,
-      "mature_sessions": 0,
-      "setups": [
-        {
-          "setup_id": "f8121b2c4166",
-          "label": "OpenCode 2 · unknown",
-          "harness": "OpenCode 2",
-          "model": "unknown",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": null,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
         }
       ]
     },
