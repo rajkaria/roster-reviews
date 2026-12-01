@@ -1,7 +1,7 @@
 # Review: TheFridey/ScaleSmiths
 
-- Review id: `TheFridey__ScaleSmiths-20261125130323`
-- Created: 2026-11-25T13:03:23.626Z
+- Review id: `TheFridey__ScaleSmiths-20261201211644`
+- Created: 2026-12-01T21:16:44.925Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -14,7 +14,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 | Setup | Harness · model | Sessions | Mature | Spend | Survival | Reverted | Rework (human) | Unattended | $/surviving change | Evidence |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
 | `041bb19d473b` | Claude Code · claude-opus-5-5 (rules d743ab) | 1 | 1 | $9.10 | 100.0% | 0.0% | 0.0% | 0.0% | $9.10 | A |
-| `df2a87745251` | Claude Code · claude-opus-5-5 (rules 9f6369) | 6 | 4 | $200.87 | 99.6% | 0.0% | 0.7% | 16.7% | $43.29 | A |
+| `df2a87745251` | Claude Code · claude-opus-5-5 (rules 9f6369) | 9 | 7 | $290.92 | 96.0% | 0.0% | 3.0% | 11.1% | $32.28 | A |
 
 ## Notes
 
