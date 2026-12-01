@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261127-003",
+  "job": "disc-20261201-001",
   "repo": "maximilianharr/mine",
   "outcome": "ok",
   "error": null,
-  "run_id": 45999434654,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/45999434654",
+  "run_id": 46747000368,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46747000368",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "4dcc4388c43fe053a6e198f0d510fba95cd6e068",
+  "target_head": "970a0991427d30880567c9ac45030dd06ef42d5b",
   "checkpoint_head": null,
-  "started_at": "2026-11-27T12:32:07Z",
-  "finished_at": "2026-11-27T12:32:17Z"
+  "started_at": "2026-12-01T21:16:32Z",
+  "finished_at": "2026-12-01T21:16:47Z"
 }
