@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-04T04:25:45.207Z",
+  "generated_at": "2026-12-04T04:25:49.468Z",
   "reviews": [
+    {
+      "repo": "blackgirlbytes/live-captions",
+      "slug": "blackgirlbytes__live-captions",
+      "href": "/r/blackgirlbytes/live-captions",
+      "outcome": "ok",
+      "generated_at": "2026-12-04T04:25:33.554Z",
+      "finished_at": "2026-12-04T04:25:49Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47266451468",
+      "label": "no_suspect",
+      "sessions": 22,
+      "mature_sessions": 15,
+      "setups": [
+        {
+          "setup_id": "13c50cfb184d",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 22,
+          "mature_sessions": 15,
+          "spend_usd": 119.8656514,
+          "survival": 0.7363420871102376,
+          "surviving_changes": 11.045131306653564,
+          "cost_per_surviving_change": 9.962506080277544
+        }
+      ]
+    },
     {
       "repo": "mostafasayed118/Quran-App",
       "slug": "mostafasayed118__Quran-App",
@@ -1336,32 +1362,6 @@
           "survival": 0.6786120054695907,
           "surviving_changes": 7.464732060165497,
           "cost_per_surviving_change": 1.8852701324805476
-        }
-      ]
-    },
-    {
-      "repo": "blackgirlbytes/live-captions",
-      "slug": "blackgirlbytes__live-captions",
-      "href": "/r/blackgirlbytes/live-captions",
-      "outcome": "ok",
-      "generated_at": "2026-12-01T21:16:47.555Z",
-      "finished_at": "2026-12-01T21:17:27Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46747037801",
-      "label": "no_suspect",
-      "sessions": 21,
-      "mature_sessions": 14,
-      "setups": [
-        {
-          "setup_id": "13c50cfb184d",
-          "label": "Claude Code · claude-opus-5-5",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 21,
-          "mature_sessions": 14,
-          "spend_usd": 119.6619112,
-          "survival": 0.7190075164219552,
-          "surviving_changes": 10.066105229907372,
-          "cost_per_surviving_change": 10.753666917606434
         }
       ]
     },

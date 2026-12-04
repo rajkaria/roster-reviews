@@ -1,7 +1,7 @@
 # Review: blackgirlbytes/live-captions
 
-- Review id: `blackgirlbytes__live-captions-20261201211647`
-- Created: 2026-12-01T21:16:47.555Z
+- Review id: `blackgirlbytes__live-captions-20261204042533`
+- Created: 2026-12-04T04:25:33.554Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `no_suspect`
@@ -13,7 +13,7 @@ No setup is flagged: no setup with ≥ 8 mature sessions has a difficulty-matche
 
 | Setup | Harness · model | Sessions | Mature | Spend | Survival | Reverted | Rework (human) | Unattended | $/surviving change | Evidence |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
-| `13c50cfb184d` | Claude Code · claude-opus-5-5 | 21 | 14 | $119.66 | 71.9% | 21.4% | 0.1% | 4.8% | $10.75 | A |
+| `13c50cfb184d` | Claude Code · claude-opus-5-5 | 22 | 15 | $119.87 | 73.6% | 20.0% | 0.1% | 4.5% | $9.96 | A |
 
 ## Notes
 
