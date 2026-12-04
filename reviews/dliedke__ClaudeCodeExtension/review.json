@@ -1,8 +1,8 @@
 {
-  "id": "dliedke__ClaudeCodeExtension-20261201211654",
+  "id": "dliedke__ClaudeCodeExtension-20261204042535",
   "repo": "dliedke/ClaudeCodeExtension",
-  "created_at": "2026-12-01T21:16:54.022Z",
-  "generated_at": "2026-12-01T21:16:54.022Z",
+  "created_at": "2026-12-04T04:25:35.235Z",
+  "generated_at": "2026-12-04T04:25:35.235Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -17,11 +17,11 @@
       "priced_sessions": 2,
       "spend_lower_bound": false,
       "unattended": 0.5,
-      "survival": 0.888103802672148,
+      "survival": 0.8702466598150052,
       "reverted": 0,
       "rework_human": 0.00862851952770209,
-      "surviving_changes": 1.776207605344296,
-      "cost_per_surviving_change": 2.55417642979893,
+      "surviving_changes": 1.7404933196300103,
+      "cost_per_surviving_change": 2.6065871950398583,
       "evidence_level": "A"
     },
     {
@@ -49,17 +49,17 @@
       "harness": "Claude Code",
       "model": "claude-opus-5-5",
       "rules_hash": "310cf4bb24984860a760d93461604f69e550a0479b8aa13e815820ea13cab5b0",
-      "sessions": 8,
-      "mature_sessions": 5,
-      "spend_usd": 13.6295798,
-      "priced_sessions": 8,
+      "sessions": 11,
+      "mature_sessions": 7,
+      "spend_usd": 16.3801546,
+      "priced_sessions": 11,
       "spend_lower_bound": false,
-      "unattended": 0.25,
-      "survival": 0.8927490996408357,
+      "unattended": 0.45454545454545453,
+      "survival": 0.9079113426210953,
       "reverted": 0,
-      "rework_human": 0.003076923076923077,
-      "surviving_changes": 4.463745498204179,
-      "cost_per_surviving_change": 1.9007132918786123,
+      "rework_human": 0.003025160168017311,
+      "surviving_changes": 6.355379398347667,
+      "cost_per_surviving_change": 2.0183277183003345,
       "evidence_level": "A"
     },
     {
@@ -93,21 +93,21 @@
       "priced_sessions": 11,
       "spend_lower_bound": false,
       "unattended": 0.5454545454545454,
-      "survival": 0.6786120054695907,
+      "survival": 0.6483089751665604,
       "reverted": 0.45454545454545453,
       "rework_human": 0.009090909090909092,
-      "surviving_changes": 7.464732060165497,
-      "cost_per_surviving_change": 1.8852701324805476,
+      "surviving_changes": 7.131398726832164,
+      "cost_per_surviving_change": 1.9733907665335908,
       "evidence_level": "A"
     }
   ],
-  "label": "no_suspect",
-  "suspect": null,
-  "odds_ratio": 6.466666666666668,
+  "label": "suspect",
+  "suspect": "c21942e249ae",
+  "odds_ratio": 7.490322580645161,
   "ci95": [
-    0.872089524016756,
-    47.951244254339116
+    1.007480011389777,
+    55.68838262580353
   ],
-  "p_value": 0.07119688460458042,
+  "p_value": 0.048641060552735794,
   "evidence_level": "A"
 }
