@@ -1,6 +1,80 @@
 {
-  "generated_at": "2026-12-04T04:25:49.468Z",
+  "generated_at": "2026-12-04T04:25:53.619Z",
   "reviews": [
+    {
+      "repo": "mostlyheath/sidelit",
+      "slug": "mostlyheath__sidelit",
+      "href": "/r/mostlyheath/sidelit",
+      "outcome": "ok",
+      "generated_at": "2026-12-04T04:25:28.399Z",
+      "finished_at": "2026-12-04T04:25:53Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47266441355",
+      "label": "insufficient_data",
+      "sessions": 6,
+      "mature_sessions": 6,
+      "setups": [
+        {
+          "setup_id": "1e8d475a1bb7",
+          "label": "Claude Code · claude-opus-5-5 (rules a62138)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": 2.1507546000000004,
+          "survival": 0.9663865546218487,
+          "surviving_changes": 0.9663865546218487,
+          "cost_per_surviving_change": 2.2255634556521744
+        },
+        {
+          "setup_id": "376c1d3a7a4d",
+          "label": "Claude Code · claude-opus-5-5 (rules b8e9ef)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": 24.1028726,
+          "survival": 0.8679974243399872,
+          "surviving_changes": 0.8679974243399872,
+          "cost_per_surviving_change": 27.768368804005934
+        },
+        {
+          "setup_id": "81bdde5bb22f",
+          "label": "Pi · gpt-6-astra (rules unknown)",
+          "harness": "Pi",
+          "model": "gpt-6-astra",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": 3.144246,
+          "survival": 0.8661971830985915,
+          "surviving_changes": 0.8661971830985915,
+          "cost_per_surviving_change": 3.6299425365853657
+        },
+        {
+          "setup_id": "9c1e2c07abb1",
+          "label": "Claude Code · claude-fable-5-2",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-2",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "f72833c4a72f",
+          "label": "Pi · gpt-6-astra (rules unknown)",
+          "harness": "Pi",
+          "model": "gpt-6-astra",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": 11.84995,
+          "survival": 0.8345588235294118,
+          "surviving_changes": 1.6691176470588236,
+          "cost_per_surviving_change": 7.099529515418502
+        }
+      ]
+    },
     {
       "repo": "blackgirlbytes/live-captions",
       "slug": "blackgirlbytes__live-captions",
