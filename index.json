@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-03T02:28:39.900Z",
+  "generated_at": "2026-12-04T04:25:35.490Z",
   "reviews": [
+    {
+      "repo": "DaduDev/Pit_Wall_AI",
+      "slug": "DaduDev__Pit_Wall_AI",
+      "href": "/r/DaduDev/Pit_Wall_AI",
+      "outcome": "ok",
+      "generated_at": "2026-12-04T04:25:29.785Z",
+      "finished_at": "2026-12-04T04:25:35Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47266453867",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 1,
+      "setups": [
+        {
+          "setup_id": "48f370d43d08",
+          "label": "Antigravity · unknown",
+          "harness": "Antigravity",
+          "model": "unknown",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.8188643829188175,
+          "surviving_changes": 0.8188643829188175,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "hslee16/Archy",
       "slug": "hslee16__Archy",
@@ -1787,32 +1813,6 @@
           "spend_usd": null,
           "survival": 0,
           "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "DaduDev/Pit_Wall_AI",
-      "slug": "DaduDev__Pit_Wall_AI",
-      "href": "/r/DaduDev/Pit_Wall_AI",
-      "outcome": "ok",
-      "generated_at": "2026-12-01T21:16:49.755Z",
-      "finished_at": "2026-12-01T21:16:54Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46747033902",
-      "label": "insufficient_data",
-      "sessions": 1,
-      "mature_sessions": 1,
-      "setups": [
-        {
-          "setup_id": "48f370d43d08",
-          "label": "Antigravity · unknown",
-          "harness": "Antigravity",
-          "model": "unknown",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0.8188643829188175,
-          "surviving_changes": 0.8188643829188175,
           "cost_per_surviving_change": null
         }
       ]
