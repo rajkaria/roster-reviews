@@ -1,8 +1,8 @@
 {
-  "id": "dliedke__ClaudeCodeExtension-20261204042535",
+  "id": "dliedke__ClaudeCodeExtension-20261205120522",
   "repo": "dliedke/ClaudeCodeExtension",
-  "created_at": "2026-12-04T04:25:35.235Z",
-  "generated_at": "2026-12-04T04:25:35.235Z",
+  "created_at": "2026-12-05T12:05:22.805Z",
+  "generated_at": "2026-12-05T12:05:22.805Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -50,16 +50,16 @@
       "model": "claude-opus-5-5",
       "rules_hash": "310cf4bb24984860a760d93461604f69e550a0479b8aa13e815820ea13cab5b0",
       "sessions": 11,
-      "mature_sessions": 7,
+      "mature_sessions": 10,
       "spend_usd": 16.3801546,
       "priced_sessions": 11,
       "spend_lower_bound": false,
       "unattended": 0.45454545454545453,
-      "survival": 0.9079113426210953,
+      "survival": 0.9074991016787539,
       "reverted": 0,
-      "rework_human": 0.003025160168017311,
-      "surviving_changes": 6.355379398347667,
-      "cost_per_surviving_change": 2.0183277183003345,
+      "rework_human": 0.006732996732996733,
+      "surviving_changes": 9.07499101678754,
+      "cost_per_surviving_change": 1.7479682316661156,
       "evidence_level": "A"
     },
     {
@@ -99,15 +99,53 @@
       "surviving_changes": 7.131398726832164,
       "cost_per_surviving_change": 1.9733907665335908,
       "evidence_level": "A"
+    },
+    {
+      "setup_id": "cd35caef5612",
+      "label": "Claude Code · claude-opus-5-5 (rules d76982)",
+      "harness": "Claude Code",
+      "model": "claude-opus-5-5",
+      "rules_hash": "d76982c6b860652971115b2c8bacdfd0c729811c373978dff9522414f2e46246",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "spend_usd": 1.0191352,
+      "priced_sessions": 1,
+      "spend_lower_bound": false,
+      "unattended": 1,
+      "survival": null,
+      "reverted": null,
+      "rework_human": null,
+      "surviving_changes": 0,
+      "cost_per_surviving_change": null,
+      "evidence_level": "A"
+    },
+    {
+      "setup_id": "d81809abbaa8",
+      "label": "Claude Code · claude-opus-5-5 (rules b2b202)",
+      "harness": "Claude Code",
+      "model": "claude-opus-5-5",
+      "rules_hash": "b2b2020c3690b965e87591fa67ebf26274b2f34f1cd7c66c61c366fcedc83cf7",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "spend_usd": 3.9700934,
+      "priced_sessions": 2,
+      "spend_lower_bound": false,
+      "unattended": 0,
+      "survival": null,
+      "reverted": null,
+      "rework_human": null,
+      "surviving_changes": 0,
+      "cost_per_surviving_change": null,
+      "evidence_level": "A"
     }
   ],
   "label": "suspect",
   "suspect": "c21942e249ae",
-  "odds_ratio": 7.490322580645161,
+  "odds_ratio": 9.078431372549021,
   "ci95": [
-    1.007480011389777,
-    55.68838262580353
+    1.2222075960193421,
+    67.43364748714748
   ],
-  "p_value": 0.048641060552735794,
+  "p_value": 0.03157912953531266,
   "evidence_level": "A"
 }
