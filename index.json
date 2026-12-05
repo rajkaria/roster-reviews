@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-05T12:05:32.917Z",
+  "generated_at": "2026-12-05T12:05:34.452Z",
   "reviews": [
+    {
+      "repo": "DaduDev/Pit_Wall_AI",
+      "slug": "DaduDev__Pit_Wall_AI",
+      "href": "/r/DaduDev/Pit_Wall_AI",
+      "outcome": "ok",
+      "generated_at": "2026-12-05T12:05:27.998Z",
+      "finished_at": "2026-12-05T12:05:34Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47517770358",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 1,
+      "setups": [
+        {
+          "setup_id": "48f370d43d08",
+          "label": "Antigravity · unknown",
+          "harness": "Antigravity",
+          "model": "unknown",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.8188643829188175,
+          "surviving_changes": 0.8188643829188175,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "QiuYi111/ontrop",
       "slug": "QiuYi111__ontrop",
@@ -817,32 +843,6 @@
           "spend_usd": null,
           "survival": 0.8671763506625892,
           "surviving_changes": 7.804587155963303,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "DaduDev/Pit_Wall_AI",
-      "slug": "DaduDev__Pit_Wall_AI",
-      "href": "/r/DaduDev/Pit_Wall_AI",
-      "outcome": "ok",
-      "generated_at": "2026-12-04T04:25:29.785Z",
-      "finished_at": "2026-12-04T04:25:35Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47266453867",
-      "label": "insufficient_data",
-      "sessions": 1,
-      "mature_sessions": 1,
-      "setups": [
-        {
-          "setup_id": "48f370d43d08",
-          "label": "Antigravity · unknown",
-          "harness": "Antigravity",
-          "model": "unknown",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0.8188643829188175,
-          "surviving_changes": 0.8188643829188175,
           "cost_per_surviving_change": null
         }
       ]
