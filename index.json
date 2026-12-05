@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-05T12:05:54.720Z",
+  "generated_at": "2026-12-05T12:06:01.072Z",
   "reviews": [
+    {
+      "repo": "jai-dewani/aiwritesblogs",
+      "slug": "jai-dewani__aiwritesblogs",
+      "href": "/r/jai-dewani/aiwritesblogs",
+      "outcome": "ok",
+      "generated_at": "2026-12-05T12:05:34.242Z",
+      "finished_at": "2026-12-05T12:06:01Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47517779660",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 2,
+      "setups": [
+        {
+          "setup_id": "66e99877fde1",
+          "label": "Antigravity · unknown",
+          "harness": "Antigravity",
+          "model": "unknown",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 2,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "dliedke/ClaudeCodeExtension",
       "slug": "dliedke__ClaudeCodeExtension",
@@ -1739,32 +1765,6 @@
           "survival": 0.7363420871102376,
           "surviving_changes": 11.045131306653564,
           "cost_per_surviving_change": 9.962506080277544
-        }
-      ]
-    },
-    {
-      "repo": "jai-dewani/aiwritesblogs",
-      "slug": "jai-dewani__aiwritesblogs",
-      "href": "/r/jai-dewani/aiwritesblogs",
-      "outcome": "ok",
-      "generated_at": "2026-12-04T04:25:37.015Z",
-      "finished_at": "2026-12-04T04:25:39Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47266458827",
-      "label": "insufficient_data",
-      "sessions": 2,
-      "mature_sessions": 2,
-      "setups": [
-        {
-          "setup_id": "66e99877fde1",
-          "label": "Antigravity · unknown",
-          "harness": "Antigravity",
-          "model": "unknown",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 2,
-          "cost_per_surviving_change": null
         }
       ]
     },
