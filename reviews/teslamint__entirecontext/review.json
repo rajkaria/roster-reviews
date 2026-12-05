@@ -1,8 +1,8 @@
 {
-  "id": "teslamint__entirecontext-20261204042536",
+  "id": "teslamint__entirecontext-20261205120532",
   "repo": "teslamint/entirecontext",
-  "created_at": "2026-12-04T04:25:36.382Z",
-  "generated_at": "2026-12-04T04:25:36.382Z",
+  "created_at": "2026-12-05T12:05:32.454Z",
+  "generated_at": "2026-12-05T12:05:32.454Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -17,10 +17,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.9869706840390879,
+      "survival": 0.9771986970684039,
       "reverted": 0,
       "rework_human": 0.009404388714733543,
-      "surviving_changes": 2.960912052117264,
+      "surviving_changes": 2.9315960912052117,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
@@ -150,11 +150,11 @@
       "priced_sessions": 7,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.9869706840390879,
+      "survival": 0.977198697068404,
       "reverted": 0,
       "rework_human": 0.009404388714733543,
-      "surviving_changes": 5.921824104234528,
-      "cost_per_surviving_change": 0.2604344493949395,
+      "surviving_changes": 5.863192182410424,
+      "cost_per_surviving_change": 0.26303879388888884,
       "evidence_level": "A"
     },
     {
