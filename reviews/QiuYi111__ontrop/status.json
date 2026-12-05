@@ -1,0 +1,13 @@
+{
+  "job": "disc-20261205-015",
+  "repo": "QiuYi111/ontrop",
+  "outcome": "ok",
+  "error": null,
+  "run_id": 47517772670,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47517772670",
+  "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
+  "target_head": "9ca6fcdd3a1811b9a0d7c1ca4c49a2b894a1214b",
+  "checkpoint_head": null,
+  "started_at": "2026-12-05T12:05:22Z",
+  "finished_at": "2026-12-05T12:05:32Z"
+}

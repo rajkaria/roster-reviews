@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-05T12:05:31.592Z",
+  "generated_at": "2026-12-05T12:05:32.917Z",
   "reviews": [
+    {
+      "repo": "QiuYi111/ontrop",
+      "slug": "QiuYi111__ontrop",
+      "href": "/r/QiuYi111/ontrop",
+      "outcome": "ok",
+      "generated_at": "2026-12-05T12:05:25.667Z",
+      "finished_at": "2026-12-05T12:05:32Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47517772670",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 1,
+      "setups": [
+        {
+          "setup_id": "66e99877fde1",
+          "label": "Antigravity · unknown",
+          "harness": "Antigravity",
+          "model": "unknown",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.6751246035342093,
+          "surviving_changes": 0.6751246035342093,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "135yshr/meow",
       "slug": "135yshr__meow",
