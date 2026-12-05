@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-05T12:05:39.685Z",
+  "generated_at": "2026-12-05T12:05:41.288Z",
   "reviews": [
+    {
+      "repo": "dai/o-sumo",
+      "slug": "dai__o-sumo",
+      "href": "/r/dai/o-sumo",
+      "outcome": "ok",
+      "generated_at": "2026-12-05T12:05:32.371Z",
+      "finished_at": "2026-12-05T12:05:41Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47517777990",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 1,
+      "setups": [
+        {
+          "setup_id": "edbf6459c017",
+          "label": "Claude Code · MiniMax-M4",
+          "harness": "Claude Code",
+          "model": "MiniMax-M4",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "maximilianharr/mine",
       "slug": "maximilianharr__mine",
