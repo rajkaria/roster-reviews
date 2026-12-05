@@ -1,6 +1,68 @@
 {
-  "generated_at": "2026-12-05T12:05:23.254Z",
+  "generated_at": "2026-12-05T12:05:26.765Z",
   "reviews": [
+    {
+      "repo": "cipherAman/Locian",
+      "slug": "cipherAman__Locian",
+      "href": "/r/cipherAman/Locian",
+      "outcome": "ok",
+      "generated_at": "2026-12-05T12:05:15.417Z",
+      "finished_at": "2026-12-05T12:05:26Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47517755165",
+      "label": "insufficient_data",
+      "sessions": 4,
+      "mature_sessions": 3,
+      "setups": [
+        {
+          "setup_id": "09dff1f7b203",
+          "label": "Antigravity · gemini-4-hydrogen-xhigh",
+          "harness": "Antigravity",
+          "model": "gemini-4-hydrogen-xhigh",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "50f535c0aba8",
+          "label": "Antigravity · gemini-3.8-flash-high",
+          "harness": "Antigravity",
+          "model": "gemini-3.8-flash-high",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "66e99877fde1",
+          "label": "Antigravity · unknown",
+          "harness": "Antigravity",
+          "model": "unknown",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.6688311688311688,
+          "surviving_changes": 0.6688311688311688,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "ddd2609af425",
+          "label": "Antigravity · claude-sonnet-4-6",
+          "harness": "Antigravity",
+          "model": "claude-sonnet-4-6",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.9314595660749507,
+          "surviving_changes": 0.9314595660749507,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "SahidGit/git-explore",
       "slug": "SahidGit__git-explore",
