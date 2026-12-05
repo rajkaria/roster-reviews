@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-05T12:05:26.765Z",
+  "generated_at": "2026-12-05T12:05:28.119Z",
   "reviews": [
+    {
+      "repo": "Arthur-Portier/Game-Life",
+      "slug": "Arthur-Portier__Game-Life",
+      "href": "/r/Arthur-Portier/Game-Life",
+      "outcome": "ok",
+      "generated_at": "2026-12-05T12:05:20.961Z",
+      "finished_at": "2026-12-05T12:05:28Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47517763303",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "518d4e106433",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": 25.571803199999998,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "cipherAman/Locian",
       "slug": "cipherAman__Locian",
