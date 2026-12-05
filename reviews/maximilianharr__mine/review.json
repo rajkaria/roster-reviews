@@ -1,8 +1,8 @@
 {
-  "id": "maximilianharr__mine-20261201211638",
+  "id": "maximilianharr__mine-20261205120527",
   "repo": "maximilianharr/mine",
-  "created_at": "2026-12-01T21:16:38.433Z",
-  "generated_at": "2026-12-01T21:16:38.433Z",
+  "created_at": "2026-12-05T12:05:27.924Z",
+  "generated_at": "2026-12-05T12:05:27.924Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -17,10 +17,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0.11764705882352941,
-      "survival": 0.493857688465557,
+      "survival": 0.4901359370717431,
       "reverted": 0.5882352941176471,
       "rework_human": 0,
-      "surviving_changes": 8.395580703914469,
+      "surviving_changes": 8.332310930219633,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
@@ -30,17 +30,17 @@
       "harness": "Claude Code",
       "model": "claude-opus-5-5",
       "rules_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "sessions": 11,
-      "mature_sessions": 9,
-      "spend_usd": 38.0727624,
-      "priced_sessions": 11,
+      "sessions": 12,
+      "mature_sessions": 11,
+      "spend_usd": 40.0521612,
+      "priced_sessions": 12,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.8710002239582454,
-      "reverted": 0.1111111111111111,
+      "survival": 0.8837595415273345,
+      "reverted": 0.09090909090909091,
       "rework_human": 0,
-      "surviving_changes": 7.839002015624208,
-      "cost_per_surviving_change": 4.142037179641483,
+      "surviving_changes": 9.72135495680068,
+      "cost_per_surviving_change": 3.946345048656224,
       "evidence_level": "A"
     },
     {
@@ -63,13 +63,13 @@
       "evidence_level": "A"
     }
   ],
-  "label": "no_suspect",
-  "suspect": null,
-  "odds_ratio": 20.555555555555557,
+  "label": "suspect",
+  "suspect": "057d7b99dfc3",
+  "odds_ratio": 24.900000000000002,
   "ci95": [
-    1.0460431644959267,
-    403.93253217341424
+    1.2227670220140694,
+    507.0548917640551
   ],
-  "p_value": 0.0700040606306061,
+  "p_value": 0.04838768321243149,
   "evidence_level": "A"
 }
