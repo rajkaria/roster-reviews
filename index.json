@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-05T12:05:21.005Z",
+  "generated_at": "2026-12-05T12:05:23.254Z",
   "reviews": [
+    {
+      "repo": "SahidGit/git-explore",
+      "slug": "SahidGit__git-explore",
+      "href": "/r/SahidGit/git-explore",
+      "outcome": "ok",
+      "generated_at": "2026-12-05T12:05:19.453Z",
+      "finished_at": "2026-12-05T12:05:23Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47517759085",
+      "label": "insufficient_data",
+      "sessions": 16,
+      "mature_sessions": 2,
+      "setups": [
+        {
+          "setup_id": "66e99877fde1",
+          "label": "Antigravity · unknown",
+          "harness": "Antigravity",
+          "model": "unknown",
+          "sessions": 16,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.9151670951156813,
+          "surviving_changes": 1.8303341902313626,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "Syati/dot.d",
       "slug": "Syati__dot.d",
@@ -8951,32 +8977,6 @@
           "spend_usd": null,
           "survival": null,
           "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "SahidGit/git-explore",
-      "slug": "SahidGit__git-explore",
-      "href": "/r/SahidGit/git-explore",
-      "outcome": "ok",
-      "generated_at": "2026-11-20T11:48:11.344Z",
-      "finished_at": "2026-11-20T11:48:26Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/44730521776",
-      "label": "insufficient_data",
-      "sessions": 4,
-      "mature_sessions": 2,
-      "setups": [
-        {
-          "setup_id": "66e99877fde1",
-          "label": "Antigravity · unknown",
-          "harness": "Antigravity",
-          "model": "unknown",
-          "sessions": 4,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 0.9151670951156813,
-          "surviving_changes": 1.8303341902313626,
           "cost_per_surviving_change": null
         }
       ]
