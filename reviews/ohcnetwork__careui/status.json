@@ -1,0 +1,13 @@
+{
+  "job": "disc-20261205-017",
+  "repo": "ohcnetwork/careui",
+  "outcome": "ok",
+  "error": null,
+  "run_id": 47517776374,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47517776374",
+  "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
+  "target_head": "f06d245b42dd5c58839dfeb0f2def2e7e40715a0",
+  "checkpoint_head": null,
+  "started_at": "2026-12-05T12:05:25Z",
+  "finished_at": "2026-12-05T12:05:38Z"
+}
