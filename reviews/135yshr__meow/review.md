@@ -1,7 +1,7 @@
 # Review: 135yshr/meow
 
-- Review id: `135yshr__meow-20261130135102`
-- Created: 2026-11-30T13:51:02.158Z
+- Review id: `135yshr__meow-20261205120523`
+- Created: 2026-12-05T12:05:23.952Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `no_suspect`
@@ -16,7 +16,7 @@ No setup is flagged: no setup with ≥ 8 mature sessions has a difficulty-matche
 | `8936cf987a58` | Claude Code · claude-opus-4-7 | 1 | 1 | unknown (0/1 priced) | 100.0% | 0.0% | 1.1% | 0.0% | — | A |
 | `ab91f254d447` | Claude Code · claude-opus-4-6[1m] | 1 | 1 | unknown (0/1 priced) | 62.5% | 0.0% | 0.0% | 0.0% | — | A |
 | `d358ae17c46f` | Claude Code · claude-opus-4-7[1m] | 1 | 1 | unknown (0/1 priced) | 100.0% | 0.0% | 1.1% | 0.0% | — | A |
-| `e9b48cc262bb` | Claude Code · claude-opus-4-6 | 13 | 13 | unknown (0/13 priced) | 93.3% | 0.0% | 7.6% | 0.0% | — | A |
+| `e9b48cc262bb` | Claude Code · claude-opus-4-6 | 13 | 13 | unknown (0/13 priced) | 73.8% | 0.0% | 7.6% | 0.0% | — | A |
 
 ## Notes
 

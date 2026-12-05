@@ -14,7 +14,7 @@
   {
     "session_id": "fc996c60-fb21-4123-b967-4f406da4bc25",
     "status": "mature",
-    "survival": 1,
+    "survival": 0,
     "reverted": false,
     "rework_human": 0,
     "rework_agent": 0,
@@ -26,7 +26,7 @@
   {
     "session_id": "23837998-67c4-4f01-a942-9f92a184d9cd",
     "status": "mature",
-    "survival": 0.7441860465116279,
+    "survival": 0.7209302325581395,
     "reverted": false,
     "rework_human": 0.14285714285714285,
     "rework_agent": 0,
@@ -50,7 +50,7 @@
   {
     "session_id": "a79addbb-d50e-4275-b0d9-c3f03173dc52",
     "status": "mature",
-    "survival": 1,
+    "survival": 0,
     "reverted": false,
     "rework_human": 0,
     "rework_agent": 0,
@@ -86,7 +86,7 @@
   {
     "session_id": "cf1f74ed-8276-4e10-a98c-331a5c9f909f",
     "status": "mature",
-    "survival": 0.9027777777777778,
+    "survival": 0.8333333333333334,
     "reverted": false,
     "rework_human": 0.04597701149425287,
     "rework_agent": 0,
@@ -110,7 +110,7 @@
   {
     "session_id": "97d97c60-69cb-4441-9cab-261ff339a7e5",
     "status": "mature",
-    "survival": 1,
+    "survival": 0.6237623762376238,
     "reverted": false,
     "rework_human": 0,
     "rework_agent": 0,
@@ -122,7 +122,7 @@
   {
     "session_id": "8712a14c-cff1-43c5-b59f-2c9a8b2edbd9",
     "status": "mature",
-    "survival": 0.6699029126213593,
+    "survival": 0.6213592233009708,
     "reverted": false,
     "rework_human": 0,
     "rework_agent": 0,
@@ -146,7 +146,7 @@
   {
     "session_id": "439a9c5b-68f9-4831-918b-dff81901957d",
     "status": "mature",
-    "survival": 0.9397590361445783,
+    "survival": 0.9156626506024096,
     "reverted": false,
     "rework_human": 0.21428571428571427,
     "rework_agent": 0,
