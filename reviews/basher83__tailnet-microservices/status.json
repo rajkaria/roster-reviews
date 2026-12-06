@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261130-011",
+  "job": "disc-20261206-004",
   "repo": "basher83/tailnet-microservices",
   "outcome": "ok",
   "error": null,
-  "run_id": 46432578246,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46432578246",
+  "run_id": 47646947904,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47646947904",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "4723b3cd1d59cc008d5d6a11cb39016199c3fcbb",
-  "checkpoint_head": "46550f6e41c2be7c7916c8bce61a139cc0d30e66",
-  "started_at": "2026-11-30T13:51:00Z",
-  "finished_at": "2026-11-30T13:51:29Z"
+  "target_head": "e007dbd3a62ee8356eacabd3e51077490af01ab8",
+  "checkpoint_head": "0f34726ed9bfdf57c89c7353b4aaadd9decee057",
+  "started_at": "2026-12-06T12:01:52Z",
+  "finished_at": "2026-12-06T12:02:07Z"
 }
