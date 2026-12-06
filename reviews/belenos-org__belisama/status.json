@@ -1,0 +1,13 @@
+{
+  "job": "disc-20261206-002",
+  "repo": "belenos-org/belisama",
+  "outcome": "ok",
+  "error": null,
+  "run_id": 47646944251,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47646944251",
+  "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
+  "target_head": "35fa4d88eec64bd555ff94514eeee907f9f20c97",
+  "checkpoint_head": null,
+  "started_at": "2026-12-06T12:01:48Z",
+  "finished_at": "2026-12-06T12:01:58Z"
+}

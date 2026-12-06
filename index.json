@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-05T12:06:26.050Z",
+  "generated_at": "2026-12-06T12:01:58.672Z",
   "reviews": [
+    {
+      "repo": "belenos-org/belisama",
+      "slug": "belenos-org__belisama",
+      "href": "/r/belenos-org/belisama",
+      "outcome": "ok",
+      "generated_at": "2026-12-06T12:01:52.631Z",
+      "finished_at": "2026-12-06T12:01:58Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47646944251",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 1,
+      "setups": [
+        {
+          "setup_id": "13c50cfb184d",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": 0.6105842,
+          "survival": 0.9875776397515528,
+          "surviving_changes": 0.9875776397515528,
+          "cost_per_surviving_change": 0.6182645044025158
+        }
+      ]
+    },
     {
       "repo": "elviskahoro/mojo-tui",
       "slug": "elviskahoro__mojo-tui",
