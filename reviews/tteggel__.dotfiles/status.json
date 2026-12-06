@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261205-003",
+  "job": "disc-20261206-014",
   "repo": "tteggel/.dotfiles",
   "outcome": "ok",
   "error": null,
-  "run_id": 47517748498,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47517748498",
+  "run_id": 47646965735,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47646965735",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "a7c0f038ae80cac8386113029e27a08300e5f066",
+  "target_head": "ee6aa9d7084032ca53140948f0ce2eb0207e6d2c",
   "checkpoint_head": null,
-  "started_at": "2026-12-05T12:05:10Z",
-  "finished_at": "2026-12-05T12:06:05Z"
+  "started_at": "2026-12-06T12:02:01Z",
+  "finished_at": "2026-12-06T12:02:16Z"
 }
