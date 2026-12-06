@@ -1,7 +1,7 @@
 # Review: elviskahoro/mojo-tui
 
-- Review id: `elviskahoro__mojo-tui-20261205120510`
-- Created: 2026-12-05T12:05:10.286Z
+- Review id: `elviskahoro__mojo-tui-20261206120150`
+- Created: 2026-12-06T12:01:50.716Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `no_suspect`
@@ -22,7 +22,7 @@ No setup is flagged: no setup with ≥ 8 mature sessions has a difficulty-matche
 | `8f888535ce0d` | Pi · accounts/fireworks/routers/glm-5p3-fast (rules unknown) | 3 | 3 | unknown (0/3 priced) | 33.1% | 0.0% | 0.0% | 100.0% | — | A |
 | `90edd71ee0df` | Claude Code · claude-haiku-4-5-20251001 (rules 51fca8) | 1 | 1 | unknown (0/1 priced) | 100.0% | 0.0% | 0.0% | 100.0% | — | A |
 | `bc46aec6f3d6` | Claude Code · claude-sonnet-5-5 (rules 207494) | 4 | 4 | $0.92 | 43.3% | 0.0% | 0.0% | 0.0% | $0.53 | A |
-| `be640b4bb931` | Claude Code · claude-sonnet-5-5 (rules 140164) | 4 | 4 | $101.83 | 48.5% | 0.0% | 0.0% | 0.0% | $52.44 | A |
+| `be640b4bb931` | Claude Code · claude-sonnet-5-5 (rules 140164) | 4 | 4 | $125.09 | 48.5% | 0.0% | 0.0% | 0.0% | $64.41 | A |
 
 ## Notes
 

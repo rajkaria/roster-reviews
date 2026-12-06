@@ -1,6 +1,140 @@
 {
-  "generated_at": "2026-12-06T12:02:50.076Z",
+  "generated_at": "2026-12-06T12:03:18.966Z",
   "reviews": [
+    {
+      "repo": "elviskahoro/mojo-tui",
+      "slug": "elviskahoro__mojo-tui",
+      "href": "/r/elviskahoro/mojo-tui",
+      "outcome": "ok",
+      "generated_at": "2026-12-06T12:01:50.716Z",
+      "finished_at": "2026-12-06T12:03:18Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47646942242",
+      "label": "no_suspect",
+      "sessions": 56,
+      "mature_sessions": 56,
+      "setups": [
+        {
+          "setup_id": "0ed56a30f37c",
+          "label": "Claude Code · claude-sonnet-5-5 (rules b0d6f4)",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5-5",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": 0.2965191,
+          "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "46f65ade0cac",
+          "label": "Claude Code · claude-haiku-4-5-20251001 (rules 207494)",
+          "harness": "Claude Code",
+          "model": "claude-haiku-4-5-20251001",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "49139388240c",
+          "label": "Pi · accounts/fireworks/routers/glm-5p3-fast (rules unknown)",
+          "harness": "Pi",
+          "model": "accounts/fireworks/routers/glm-5p3-fast",
+          "sessions": 37,
+          "mature_sessions": 37,
+          "spend_usd": null,
+          "survival": 0.7483161036057974,
+          "surviving_changes": 27.6876958334145,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "6596118f3306",
+          "label": "Pi · accounts/fireworks/routers/glm-5p3-fast (rules unknown)",
+          "harness": "Pi",
+          "model": "accounts/fireworks/routers/glm-5p3-fast",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "7cf8b57c3691",
+          "label": "Pi · accounts/fireworks/routers/glm-5p3-fast (rules unknown)",
+          "harness": "Pi",
+          "model": "accounts/fireworks/routers/glm-5p3-fast",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "87e05436c11b",
+          "label": "Claude Code · claude-sonnet-5-5 (rules f70b93)",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5-5",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": 0.6592889000000001,
+          "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "8f888535ce0d",
+          "label": "Pi · accounts/fireworks/routers/glm-5p3-fast (rules unknown)",
+          "harness": "Pi",
+          "model": "accounts/fireworks/routers/glm-5p3-fast",
+          "sessions": 3,
+          "mature_sessions": 3,
+          "spend_usd": null,
+          "survival": 0.3314239426025574,
+          "surviving_changes": 0.9942718278076723,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "90edd71ee0df",
+          "label": "Claude Code · claude-haiku-4-5-20251001 (rules 51fca8)",
+          "harness": "Claude Code",
+          "model": "claude-haiku-4-5-20251001",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "bc46aec6f3d6",
+          "label": "Claude Code · claude-sonnet-5-5 (rules 207494)",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5-5",
+          "sessions": 4,
+          "mature_sessions": 4,
+          "spend_usd": 0.9182274000000001,
+          "survival": 0.43258426966292135,
+          "surviving_changes": 1.7303370786516854,
+          "cost_per_surviving_change": 0.5306638870129871
+        },
+        {
+          "setup_id": "be640b4bb931",
+          "label": "Claude Code · claude-sonnet-5-5 (rules 140164)",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5-5",
+          "sessions": 4,
+          "mature_sessions": 4,
+          "spend_usd": 125.0922544,
+          "survival": 0.4854948805460751,
+          "surviving_changes": 1.9419795221843004,
+          "cost_per_surviving_change": 64.41481641335676
+        }
+      ]
+    },
     {
       "repo": "jai-dewani/aiwritesblogs",
       "slug": "jai-dewani__aiwritesblogs",
@@ -1807,140 +1941,6 @@
           "survival": 0.9875776397515528,
           "surviving_changes": 0.9875776397515528,
           "cost_per_surviving_change": 0.6182645044025158
-        }
-      ]
-    },
-    {
-      "repo": "elviskahoro/mojo-tui",
-      "slug": "elviskahoro__mojo-tui",
-      "href": "/r/elviskahoro/mojo-tui",
-      "outcome": "ok",
-      "generated_at": "2026-12-05T12:05:10.286Z",
-      "finished_at": "2026-12-05T12:06:26Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47517742128",
-      "label": "no_suspect",
-      "sessions": 56,
-      "mature_sessions": 56,
-      "setups": [
-        {
-          "setup_id": "0ed56a30f37c",
-          "label": "Claude Code · claude-sonnet-5-5 (rules b0d6f4)",
-          "harness": "Claude Code",
-          "model": "claude-sonnet-5-5",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": 0.2965191,
-          "survival": 0,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "46f65ade0cac",
-          "label": "Claude Code · claude-haiku-4-5-20251001 (rules 207494)",
-          "harness": "Claude Code",
-          "model": "claude-haiku-4-5-20251001",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "49139388240c",
-          "label": "Pi · accounts/fireworks/routers/glm-5p3-fast (rules unknown)",
-          "harness": "Pi",
-          "model": "accounts/fireworks/routers/glm-5p3-fast",
-          "sessions": 37,
-          "mature_sessions": 37,
-          "spend_usd": null,
-          "survival": 0.7483161036057974,
-          "surviving_changes": 27.6876958334145,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "6596118f3306",
-          "label": "Pi · accounts/fireworks/routers/glm-5p3-fast (rules unknown)",
-          "harness": "Pi",
-          "model": "accounts/fireworks/routers/glm-5p3-fast",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "7cf8b57c3691",
-          "label": "Pi · accounts/fireworks/routers/glm-5p3-fast (rules unknown)",
-          "harness": "Pi",
-          "model": "accounts/fireworks/routers/glm-5p3-fast",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 0,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "87e05436c11b",
-          "label": "Claude Code · claude-sonnet-5-5 (rules f70b93)",
-          "harness": "Claude Code",
-          "model": "claude-sonnet-5-5",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": 0.6592889000000001,
-          "survival": 0,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "8f888535ce0d",
-          "label": "Pi · accounts/fireworks/routers/glm-5p3-fast (rules unknown)",
-          "harness": "Pi",
-          "model": "accounts/fireworks/routers/glm-5p3-fast",
-          "sessions": 3,
-          "mature_sessions": 3,
-          "spend_usd": null,
-          "survival": 0.3314239426025574,
-          "surviving_changes": 0.9942718278076723,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "90edd71ee0df",
-          "label": "Claude Code · claude-haiku-4-5-20251001 (rules 51fca8)",
-          "harness": "Claude Code",
-          "model": "claude-haiku-4-5-20251001",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "bc46aec6f3d6",
-          "label": "Claude Code · claude-sonnet-5-5 (rules 207494)",
-          "harness": "Claude Code",
-          "model": "claude-sonnet-5-5",
-          "sessions": 4,
-          "mature_sessions": 4,
-          "spend_usd": 0.9182274000000001,
-          "survival": 0.43258426966292135,
-          "surviving_changes": 1.7303370786516854,
-          "cost_per_surviving_change": 0.5306638870129871
-        },
-        {
-          "setup_id": "be640b4bb931",
-          "label": "Claude Code · claude-sonnet-5-5 (rules 140164)",
-          "harness": "Claude Code",
-          "model": "claude-sonnet-5-5",
-          "sessions": 4,
-          "mature_sessions": 4,
-          "spend_usd": 101.8337056,
-          "survival": 0.4854948805460751,
-          "surviving_changes": 1.9419795221843004,
-          "cost_per_surviving_change": 52.43809444780317
         }
       ]
     },
