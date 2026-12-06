@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-06T12:02:04.149Z",
+  "generated_at": "2026-12-06T12:02:05.807Z",
   "reviews": [
+    {
+      "repo": "yeonzeop/rvc-controller",
+      "slug": "yeonzeop__rvc-controller",
+      "href": "/r/yeonzeop/rvc-controller",
+      "outcome": "ok",
+      "generated_at": "2026-12-06T12:01:59.986Z",
+      "finished_at": "2026-12-06T12:02:05Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47646958730",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "a6515b166874",
+          "label": "Codex · gpt-6-astra",
+          "harness": "Codex",
+          "model": "gpt-6-astra",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 3.366724,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "n1s/1nabiji",
       "slug": "n1s__1nabiji",
