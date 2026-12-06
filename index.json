@@ -1,6 +1,68 @@
 {
-  "generated_at": "2026-12-06T12:02:07.643Z",
+  "generated_at": "2026-12-06T12:02:09.083Z",
   "reviews": [
+    {
+      "repo": "135yshr/meow",
+      "slug": "135yshr__meow",
+      "href": "/r/135yshr/meow",
+      "outcome": "ok",
+      "generated_at": "2026-12-06T12:01:58.099Z",
+      "finished_at": "2026-12-06T12:02:09Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47646953375",
+      "label": "no_suspect",
+      "sessions": 16,
+      "mature_sessions": 16,
+      "setups": [
+        {
+          "setup_id": "8936cf987a58",
+          "label": "Claude Code · claude-opus-4-7",
+          "harness": "Claude Code",
+          "model": "claude-opus-4-7",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "ab91f254d447",
+          "label": "Claude Code · claude-opus-4-6[1m]",
+          "harness": "Claude Code",
+          "model": "claude-opus-4-6[1m]",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.625,
+          "surviving_changes": 0.625,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "d358ae17c46f",
+          "label": "Claude Code · claude-opus-4-7[1m]",
+          "harness": "Claude Code",
+          "model": "claude-opus-4-7[1m]",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "e9b48cc262bb",
+          "label": "Claude Code · claude-opus-4-6",
+          "harness": "Claude Code",
+          "model": "claude-opus-4-6",
+          "sessions": 13,
+          "mature_sessions": 13,
+          "spend_usd": null,
+          "survival": 0.5519253174623565,
+          "surviving_changes": 7.175029127010635,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "basher83/tailnet-microservices",
       "slug": "basher83__tailnet-microservices",
@@ -2078,68 +2140,6 @@
           "spend_usd": null,
           "survival": 0.6751246035342093,
           "surviving_changes": 0.6751246035342093,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "135yshr/meow",
-      "slug": "135yshr__meow",
-      "href": "/r/135yshr/meow",
-      "outcome": "ok",
-      "generated_at": "2026-12-05T12:05:23.952Z",
-      "finished_at": "2026-12-05T12:05:31Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47517765104",
-      "label": "no_suspect",
-      "sessions": 16,
-      "mature_sessions": 16,
-      "setups": [
-        {
-          "setup_id": "8936cf987a58",
-          "label": "Claude Code · claude-opus-4-7",
-          "harness": "Claude Code",
-          "model": "claude-opus-4-7",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "ab91f254d447",
-          "label": "Claude Code · claude-opus-4-6[1m]",
-          "harness": "Claude Code",
-          "model": "claude-opus-4-6[1m]",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0.625,
-          "surviving_changes": 0.625,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "d358ae17c46f",
-          "label": "Claude Code · claude-opus-4-7[1m]",
-          "harness": "Claude Code",
-          "model": "claude-opus-4-7[1m]",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "e9b48cc262bb",
-          "label": "Claude Code · claude-opus-4-6",
-          "harness": "Claude Code",
-          "model": "claude-opus-4-6",
-          "sessions": 13,
-          "mature_sessions": 13,
-          "spend_usd": null,
-          "survival": 0.7377708904438519,
-          "surviving_changes": 9.591021575770075,
           "cost_per_surviving_change": null
         }
       ]

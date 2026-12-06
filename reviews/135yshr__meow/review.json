@@ -1,8 +1,8 @@
 {
-  "id": "135yshr__meow-20261205120523",
+  "id": "135yshr__meow-20261206120158",
   "repo": "135yshr/meow",
-  "created_at": "2026-12-05T12:05:23.952Z",
-  "generated_at": "2026-12-05T12:05:23.952Z",
+  "created_at": "2026-12-06T12:01:58.099Z",
+  "generated_at": "2026-12-06T12:01:58.099Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -74,10 +74,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.7377708904438519,
+      "survival": 0.5519253174623565,
       "reverted": 0,
       "rework_human": 0.07621839745251723,
-      "surviving_changes": 9.591021575770075,
+      "surviving_changes": 7.175029127010635,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     }

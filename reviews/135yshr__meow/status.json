@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261205-011",
+  "job": "disc-20261206-007",
   "repo": "135yshr/meow",
   "outcome": "ok",
   "error": null,
-  "run_id": 47517765104,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47517765104",
+  "run_id": 47646953375,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47646953375",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "baaffab5a2e3eaedcb9cd38135c682a45b14bc5f",
+  "target_head": "e1eb7dbc3b78fcaf217bb29e655ab9c4ae6f3961",
   "checkpoint_head": "3f8af0d7b8d2c3ebb6f4160b1f5ad0df763c5e18",
-  "started_at": "2026-12-05T12:05:19Z",
-  "finished_at": "2026-12-05T12:05:31Z"
+  "started_at": "2026-12-06T12:01:53Z",
+  "finished_at": "2026-12-06T12:02:09Z"
 }
