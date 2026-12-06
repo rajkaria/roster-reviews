@@ -1,6 +1,56 @@
 {
-  "generated_at": "2026-12-06T12:02:00.606Z",
+  "generated_at": "2026-12-06T12:02:04.149Z",
   "reviews": [
+    {
+      "repo": "n1s/1nabiji",
+      "slug": "n1s__1nabiji",
+      "href": "/r/n1s/1nabiji",
+      "outcome": "ok",
+      "generated_at": "2026-12-06T12:01:57.787Z",
+      "finished_at": "2026-12-06T12:02:04Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47646951661",
+      "label": "insufficient_data",
+      "sessions": 3,
+      "mature_sessions": 2,
+      "setups": [
+        {
+          "setup_id": "92bbce70639e",
+          "label": "Pi · deepseek-v4.1-flash-sg",
+          "harness": "Pi",
+          "model": "deepseek-v4.1-flash-sg",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "f2cf008d960c",
+          "label": "Pi · deepseek-v4.1-flash (rules unknown)",
+          "harness": "Pi",
+          "model": "deepseek-v4.1-flash",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.33962264150943394,
+          "surviving_changes": 0.33962264150943394,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "fd8a6e2ba760",
+          "label": "Pi · deepseek-v4.1-flash (rules unknown)",
+          "harness": "Pi",
+          "model": "deepseek-v4.1-flash",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "CalNicklin/household",
       "slug": "CalNicklin__household",
