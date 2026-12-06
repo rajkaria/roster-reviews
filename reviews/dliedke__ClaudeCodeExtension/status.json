@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261205-009",
+  "job": "disc-20261206-012",
   "repo": "dliedke/ClaudeCodeExtension",
   "outcome": "ok",
   "error": null,
-  "run_id": 47517761192,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47517761192",
+  "run_id": 47646962067,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47646962067",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "0ea16b14e3b3ff6e5341d073e03286793062f383",
+  "target_head": "348e84beee3dbbf202c9169f653de6a9e6698b79",
   "checkpoint_head": null,
-  "started_at": "2026-12-05T12:05:17Z",
-  "finished_at": "2026-12-05T12:05:54Z"
+  "started_at": "2026-12-06T12:02:01Z",
+  "finished_at": "2026-12-06T12:02:32Z"
 }

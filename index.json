@@ -1,6 +1,104 @@
 {
-  "generated_at": "2026-12-06T12:02:30.158Z",
+  "generated_at": "2026-12-06T12:02:32.550Z",
   "reviews": [
+    {
+      "repo": "dliedke/ClaudeCodeExtension",
+      "slug": "dliedke__ClaudeCodeExtension",
+      "href": "/r/dliedke/ClaudeCodeExtension",
+      "outcome": "ok",
+      "generated_at": "2026-12-06T12:02:10.740Z",
+      "finished_at": "2026-12-06T12:02:32Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47646962067",
+      "label": "suspect",
+      "sessions": 31,
+      "mature_sessions": 27,
+      "setups": [
+        {
+          "setup_id": "14190b0359e6",
+          "label": "Claude Code · claude-opus-5-5 (rules 986646)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": 4.5367476,
+          "survival": 0.8702466598150052,
+          "surviving_changes": 1.7404933196300103,
+          "cost_per_surviving_change": 2.6065871950398583
+        },
+        {
+          "setup_id": "1a1d47e1a4b7",
+          "label": "Claude Code · claude-opus-5-5 (rules efbc66)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": 1.3314606,
+          "survival": 0.7551020408163265,
+          "surviving_changes": 1.510204081632653,
+          "cost_per_surviving_change": 0.8816428297297297
+        },
+        {
+          "setup_id": "1bb6b2827c6a",
+          "label": "Claude Code · claude-opus-5-5 (rules 310cf4)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 11,
+          "mature_sessions": 11,
+          "spend_usd": 16.3801546,
+          "survival": 0.9159082742534127,
+          "surviving_changes": 10.07499101678754,
+          "cost_per_surviving_change": 1.6258232461653246
+        },
+        {
+          "setup_id": "85dc97fef881",
+          "label": "Claude Code · claude-haiku-5-5",
+          "harness": "Claude Code",
+          "model": "claude-haiku-5-5",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": 0.013038085,
+          "survival": 0.9368421052631579,
+          "surviving_changes": 0.9368421052631579,
+          "cost_per_surviving_change": 0.01391705702247191
+        },
+        {
+          "setup_id": "c21942e249ae",
+          "label": "Claude Code · claude-opus-5-5 (rules b8008c)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 11,
+          "mature_sessions": 11,
+          "spend_usd": 14.073036399999998,
+          "survival": 0.6483089751665604,
+          "surviving_changes": 7.131398726832164,
+          "cost_per_surviving_change": 1.9733907665335908
+        },
+        {
+          "setup_id": "cd35caef5612",
+          "label": "Claude Code · claude-opus-5-5 (rules d76982)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": 1.7440446,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "d81809abbaa8",
+          "label": "Claude Code · claude-opus-5-5 (rules b2b202)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": 3.9700934,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "thorgas/Youmotion",
       "slug": "thorgas__Youmotion",
@@ -1829,104 +1927,6 @@
           "spend_usd": null,
           "survival": 1,
           "surviving_changes": 2,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "dliedke/ClaudeCodeExtension",
-      "slug": "dliedke__ClaudeCodeExtension",
-      "href": "/r/dliedke/ClaudeCodeExtension",
-      "outcome": "ok",
-      "generated_at": "2026-12-05T12:05:22.805Z",
-      "finished_at": "2026-12-05T12:05:54Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47517761192",
-      "label": "suspect",
-      "sessions": 30,
-      "mature_sessions": 26,
-      "setups": [
-        {
-          "setup_id": "14190b0359e6",
-          "label": "Claude Code · claude-opus-5-5 (rules 986646)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": 4.5367476,
-          "survival": 0.8702466598150052,
-          "surviving_changes": 1.7404933196300103,
-          "cost_per_surviving_change": 2.6065871950398583
-        },
-        {
-          "setup_id": "1a1d47e1a4b7",
-          "label": "Claude Code · claude-opus-5-5 (rules efbc66)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": 1.3314606,
-          "survival": 0.7551020408163265,
-          "surviving_changes": 1.510204081632653,
-          "cost_per_surviving_change": 0.8816428297297297
-        },
-        {
-          "setup_id": "1bb6b2827c6a",
-          "label": "Claude Code · claude-opus-5-5 (rules 310cf4)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 11,
-          "mature_sessions": 10,
-          "spend_usd": 16.3801546,
-          "survival": 0.9074991016787539,
-          "surviving_changes": 9.07499101678754,
-          "cost_per_surviving_change": 1.7479682316661156
-        },
-        {
-          "setup_id": "85dc97fef881",
-          "label": "Claude Code · claude-haiku-5-5",
-          "harness": "Claude Code",
-          "model": "claude-haiku-5-5",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": 0.013038085,
-          "survival": 0.9368421052631579,
-          "surviving_changes": 0.9368421052631579,
-          "cost_per_surviving_change": 0.01391705702247191
-        },
-        {
-          "setup_id": "c21942e249ae",
-          "label": "Claude Code · claude-opus-5-5 (rules b8008c)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 11,
-          "mature_sessions": 11,
-          "spend_usd": 14.073036399999998,
-          "survival": 0.6483089751665604,
-          "surviving_changes": 7.131398726832164,
-          "cost_per_surviving_change": 1.9733907665335908
-        },
-        {
-          "setup_id": "cd35caef5612",
-          "label": "Claude Code · claude-opus-5-5 (rules d76982)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": 1.0191352,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "d81809abbaa8",
-          "label": "Claude Code · claude-opus-5-5 (rules b2b202)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 2,
-          "mature_sessions": 0,
-          "spend_usd": 3.9700934,
-          "survival": null,
-          "surviving_changes": 0,
           "cost_per_surviving_change": null
         }
       ]
