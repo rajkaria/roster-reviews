@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261204-008",
+  "job": "disc-20261206-016",
   "repo": "tedkulp/drops",
   "outcome": "ok",
   "error": null,
-  "run_id": 47266461517,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47266461517",
+  "run_id": 47646969253,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47646969253",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "ccad6a74ab9bcf15a770c853fc63bfc064266996",
+  "target_head": "8b61a461972c44586e346204a6770cb1831f424a",
   "checkpoint_head": null,
-  "started_at": "2026-12-04T04:25:30Z",
-  "finished_at": "2026-12-04T04:25:37Z"
+  "started_at": "2026-12-06T12:02:03Z",
+  "finished_at": "2026-12-06T12:02:19Z"
 }
