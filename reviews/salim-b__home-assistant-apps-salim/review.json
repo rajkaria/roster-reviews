@@ -1,8 +1,8 @@
 {
-  "id": "salim-b__home-assistant-apps-salim-20261201211640",
+  "id": "salim-b__home-assistant-apps-salim-20261207133835",
   "repo": "salim-b/home-assistant-apps-salim",
-  "created_at": "2026-12-01T21:16:40.054Z",
-  "generated_at": "2026-12-01T21:16:40.054Z",
+  "created_at": "2026-12-07T13:38:35.097Z",
+  "generated_at": "2026-12-07T13:38:35.097Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -17,10 +17,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.9333333333333333,
+      "survival": 0.8,
       "reverted": 0,
       "rework_human": 0.06666666666666667,
-      "surviving_changes": 0.9333333333333333,
+      "surviving_changes": 0.8,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
@@ -36,10 +36,29 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.8173951926477439,
+      "survival": 0.676249334050184,
       "reverted": 0.125,
       "rework_human": 0.011363636363636364,
-      "surviving_changes": 6.539161541181951,
+      "surviving_changes": 5.409994672401472,
+      "cost_per_surviving_change": null,
+      "evidence_level": "A"
+    },
+    {
+      "setup_id": "a59602a945ab",
+      "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
+      "harness": "Goose",
+      "model": "z-ai/glm-5.3-flash",
+      "rules_hash": null,
+      "sessions": 4,
+      "mature_sessions": 4,
+      "spend_usd": null,
+      "priced_sessions": 0,
+      "spend_lower_bound": false,
+      "unattended": 0,
+      "survival": 0.7526178010471204,
+      "reverted": 0,
+      "rework_human": 0,
+      "surviving_changes": 3.0104712041884816,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
@@ -55,10 +74,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.987037037037037,
+      "survival": 0.9740740740740741,
       "reverted": 0,
       "rework_human": 0.02127659574468085,
-      "surviving_changes": 1.974074074074074,
+      "surviving_changes": 1.9481481481481482,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
@@ -80,15 +99,34 @@
       "surviving_changes": 0,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
+    },
+    {
+      "setup_id": "ee3fc6fab411",
+      "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
+      "harness": "Goose",
+      "model": "z-ai/glm-5.3-flash",
+      "rules_hash": null,
+      "sessions": 6,
+      "mature_sessions": 6,
+      "spend_usd": null,
+      "priced_sessions": 0,
+      "spend_lower_bound": false,
+      "unattended": 0.8333333333333334,
+      "survival": 0.6521739130434783,
+      "reverted": 0.5,
+      "rework_human": 0.4056088838697535,
+      "surviving_changes": 3.9130434782608696,
+      "cost_per_surviving_change": null,
+      "evidence_level": "A"
     }
   ],
   "label": "no_suspect",
   "suspect": null,
-  "odds_ratio": 0.452991452991453,
+  "odds_ratio": 0.1509433962264151,
   "ci95": [
-    0.04338800827824532,
-    4.72944632921063
+    0.005043861499340465,
+    4.5171559265344134
   ],
-  "p_value": 1,
+  "p_value": 0.6887820340562482,
   "evidence_level": "A"
 }
