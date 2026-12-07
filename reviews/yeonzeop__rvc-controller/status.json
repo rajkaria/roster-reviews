@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261206-010",
+  "job": "disc-20261207-004",
   "repo": "yeonzeop/rvc-controller",
   "outcome": "ok",
   "error": null,
-  "run_id": 47646958730,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47646958730",
+  "run_id": 47832720823,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47832720823",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "2b4ecb23c0446fe8c5d222915d26e0cf1dc2588d",
+  "target_head": "fc9005f921f33b0950b9e389210103f08bac67a9",
   "checkpoint_head": null,
-  "started_at": "2026-12-06T12:01:56Z",
-  "finished_at": "2026-12-06T12:02:05Z"
+  "started_at": "2026-12-07T13:38:18Z",
+  "finished_at": "2026-12-07T13:39:06Z"
 }

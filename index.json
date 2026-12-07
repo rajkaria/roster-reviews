@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-07T13:38:59.776Z",
+  "generated_at": "2026-12-07T13:39:06.873Z",
   "reviews": [
+    {
+      "repo": "yeonzeop/rvc-controller",
+      "slug": "yeonzeop__rvc-controller",
+      "href": "/r/yeonzeop/rvc-controller",
+      "outcome": "ok",
+      "generated_at": "2026-12-07T13:38:24.807Z",
+      "finished_at": "2026-12-07T13:39:06Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47832720823",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "a6515b166874",
+          "label": "Codex · gpt-6-astra (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-6-astra",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 3.366724,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "fd97efdb4373",
+          "label": "Codex · gpt-6-astra (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-6-astra",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 4.444934,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "fcitx5-vinput/fcitx5-vinput",
       "slug": "fcitx5-vinput__fcitx5-vinput",
@@ -3068,32 +3106,6 @@
           "spend_usd": null,
           "survival": 0.5519253174623565,
           "surviving_changes": 7.175029127010635,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "yeonzeop/rvc-controller",
-      "slug": "yeonzeop__rvc-controller",
-      "href": "/r/yeonzeop/rvc-controller",
-      "outcome": "ok",
-      "generated_at": "2026-12-06T12:01:59.986Z",
-      "finished_at": "2026-12-06T12:02:05Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47646958730",
-      "label": "insufficient_data",
-      "sessions": 1,
-      "mature_sessions": 0,
-      "setups": [
-        {
-          "setup_id": "a6515b166874",
-          "label": "Codex · gpt-6-astra",
-          "harness": "Codex",
-          "model": "gpt-6-astra",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": 3.366724,
-          "survival": null,
-          "surviving_changes": 0,
           "cost_per_surviving_change": null
         }
       ]
