@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261206-009",
+  "job": "disc-20261207-011",
   "repo": "fcitx5-vinput/fcitx5-vinput",
   "outcome": "ok",
   "error": null,
-  "run_id": 47646956807,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47646956807",
+  "run_id": 47832749666,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47832749666",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "08e84dd175f61c6aa42fee7b26009f16f3cd0bf4",
+  "target_head": "a23b2f40d76e8e592106a058c6e0699b51b24c79",
   "checkpoint_head": null,
-  "started_at": "2026-12-06T12:01:58Z",
-  "finished_at": "2026-12-06T12:02:35Z"
+  "started_at": "2026-12-07T13:38:27Z",
+  "finished_at": "2026-12-07T13:38:59Z"
 }

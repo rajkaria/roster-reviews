@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-07T13:38:54.350Z",
+  "generated_at": "2026-12-07T13:38:59.776Z",
   "reviews": [
+    {
+      "repo": "fcitx5-vinput/fcitx5-vinput",
+      "slug": "fcitx5-vinput__fcitx5-vinput",
+      "href": "/r/fcitx5-vinput/fcitx5-vinput",
+      "outcome": "ok",
+      "generated_at": "2026-12-07T13:38:31.235Z",
+      "finished_at": "2026-12-07T13:38:59Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47832749666",
+      "label": "insufficient_data",
+      "sessions": 0,
+      "mature_sessions": 0,
+      "setups": []
+    },
     {
       "repo": "babamba2/superclaude-for-sap",
       "slug": "babamba2__superclaude-for-sap",
@@ -1734,19 +1747,6 @@
           "cost_per_surviving_change": 0
         }
       ]
-    },
-    {
-      "repo": "fcitx5-vinput/fcitx5-vinput",
-      "slug": "fcitx5-vinput__fcitx5-vinput",
-      "href": "/r/fcitx5-vinput/fcitx5-vinput",
-      "outcome": "ok",
-      "generated_at": "2026-12-06T12:02:07.537Z",
-      "finished_at": "2026-12-06T12:02:35Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47646956807",
-      "label": "insufficient_data",
-      "sessions": 0,
-      "mature_sessions": 0,
-      "setups": []
     },
     {
       "repo": "dliedke/ClaudeCodeExtension",
