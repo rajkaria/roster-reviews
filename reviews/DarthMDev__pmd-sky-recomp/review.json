@@ -1,8 +1,8 @@
 {
-  "id": "DarthMDev__pmd-sky-recomp-20261129120307",
+  "id": "DarthMDev__pmd-sky-recomp-20261207133818",
   "repo": "DarthMDev/pmd-sky-recomp",
-  "created_at": "2026-11-29T12:03:07.318Z",
-  "generated_at": "2026-11-29T12:03:07.318Z",
+  "created_at": "2026-12-07T13:38:18.769Z",
+  "generated_at": "2026-12-07T13:38:18.769Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -36,10 +36,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0.5,
-      "survival": 0.9637280701754386,
+      "survival": 0.9703947368421053,
       "reverted": 0,
       "rework_human": 0.04167039256013592,
-      "surviving_changes": 1.9274561403508772,
+      "surviving_changes": 1.9407894736842106,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
@@ -57,7 +57,7 @@
       "unattended": 0,
       "survival": 0.8221313139899724,
       "reverted": 0,
-      "rework_human": 0.16977620426116624,
+      "rework_human": 0.17019443930926328,
       "surviving_changes": 4.9327878839398345,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
@@ -74,10 +74,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.9767636149677688,
+      "survival": 0.9738189742139407,
       "reverted": 0,
-      "rework_human": 0.012683240784773647,
-      "surviving_changes": 1.9535272299355375,
+      "rework_human": 0.021221998548304626,
+      "surviving_changes": 1.9476379484278814,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     }

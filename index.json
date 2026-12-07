@@ -1,6 +1,68 @@
 {
-  "generated_at": "2026-12-07T13:38:20.904Z",
+  "generated_at": "2026-12-07T13:38:25.071Z",
   "reviews": [
+    {
+      "repo": "DarthMDev/pmd-sky-recomp",
+      "slug": "DarthMDev__pmd-sky-recomp",
+      "href": "/r/DarthMDev/pmd-sky-recomp",
+      "outcome": "ok",
+      "generated_at": "2026-12-07T13:38:18.769Z",
+      "finished_at": "2026-12-07T13:38:25Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47832710305",
+      "label": "insufficient_data",
+      "sessions": 11,
+      "mature_sessions": 11,
+      "setups": [
+        {
+          "setup_id": "2c0dd9b5d259",
+          "label": "Antigravity · gemini-4-hydrogen-medium",
+          "harness": "Antigravity",
+          "model": "gemini-4-hydrogen-medium",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.9247311827956989,
+          "surviving_changes": 0.9247311827956989,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "64bbc9f14c5d",
+          "label": "Codex · gpt-6-luna",
+          "harness": "Codex",
+          "model": "gpt-6-luna",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.9703947368421053,
+          "surviving_changes": 1.9407894736842106,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "7ca3385bdc7b",
+          "label": "Codex · gpt-6.1-sol",
+          "harness": "Codex",
+          "model": "gpt-6.1-sol",
+          "sessions": 6,
+          "mature_sessions": 6,
+          "spend_usd": null,
+          "survival": 0.8221313139899724,
+          "surviving_changes": 4.9327878839398345,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "a0009372acd1",
+          "label": "Antigravity · gemini-pro-orchestrator-g1-pro",
+          "harness": "Antigravity",
+          "model": "gemini-pro-orchestrator-g1-pro",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.9738189742139407,
+          "surviving_changes": 1.9476379484278814,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "basher83/Omni-Scale",
       "slug": "basher83__Omni-Scale",
@@ -4351,68 +4413,6 @@
           "spend_usd": 0.5625586,
           "survival": null,
           "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "DarthMDev/pmd-sky-recomp",
-      "slug": "DarthMDev__pmd-sky-recomp",
-      "href": "/r/DarthMDev/pmd-sky-recomp",
-      "outcome": "ok",
-      "generated_at": "2026-11-29T12:03:07.318Z",
-      "finished_at": "2026-11-29T12:03:19Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260228892",
-      "label": "insufficient_data",
-      "sessions": 11,
-      "mature_sessions": 11,
-      "setups": [
-        {
-          "setup_id": "2c0dd9b5d259",
-          "label": "Antigravity · gemini-4-hydrogen-medium",
-          "harness": "Antigravity",
-          "model": "gemini-4-hydrogen-medium",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0.9247311827956989,
-          "surviving_changes": 0.9247311827956989,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "64bbc9f14c5d",
-          "label": "Codex · gpt-6-luna",
-          "harness": "Codex",
-          "model": "gpt-6-luna",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 0.9637280701754386,
-          "surviving_changes": 1.9274561403508772,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "7ca3385bdc7b",
-          "label": "Codex · gpt-6.1-sol",
-          "harness": "Codex",
-          "model": "gpt-6.1-sol",
-          "sessions": 6,
-          "mature_sessions": 6,
-          "spend_usd": null,
-          "survival": 0.8221313139899724,
-          "surviving_changes": 4.9327878839398345,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "a0009372acd1",
-          "label": "Antigravity · gemini-pro-orchestrator-g1-pro",
-          "harness": "Antigravity",
-          "model": "gemini-pro-orchestrator-g1-pro",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 0.9767636149677688,
-          "surviving_changes": 1.9535272299355375,
           "cost_per_surviving_change": null
         }
       ]

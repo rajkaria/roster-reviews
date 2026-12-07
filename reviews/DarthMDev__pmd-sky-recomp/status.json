@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261129-024",
+  "job": "disc-20261207-002",
   "repo": "DarthMDev/pmd-sky-recomp",
   "outcome": "ok",
   "error": null,
-  "run_id": 46260228892,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260228892",
+  "run_id": 47832710305,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47832710305",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "0356b33ea79451ad5203f74d48d50d441115fb8a",
+  "target_head": "bc1b9bd6b3b402b09203d6aebeba2468d439fa4f",
   "checkpoint_head": null,
-  "started_at": "2026-11-29T12:03:03Z",
-  "finished_at": "2026-11-29T12:03:19Z"
+  "started_at": "2026-12-07T13:38:14Z",
+  "finished_at": "2026-12-07T13:38:25Z"
 }
