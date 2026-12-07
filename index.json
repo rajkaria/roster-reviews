@@ -1,6 +1,56 @@
 {
-  "generated_at": "2026-12-07T13:38:32.702Z",
+  "generated_at": "2026-12-07T13:38:35.992Z",
   "reviews": [
+    {
+      "repo": "greysquirr3l/protocol-droid",
+      "slug": "greysquirr3l__protocol-droid",
+      "href": "/r/greysquirr3l/protocol-droid",
+      "outcome": "ok",
+      "generated_at": "2026-12-07T13:38:28.744Z",
+      "finished_at": "2026-12-07T13:38:35Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47832742211",
+      "label": "insufficient_data",
+      "sessions": 3,
+      "mature_sessions": 1,
+      "setups": [
+        {
+          "setup_id": "2cb1533d2e24",
+          "label": "Copilot CLI · minimax/MiniMax-M3.1-Flash",
+          "harness": "Copilot CLI",
+          "model": "minimax/MiniMax-M3.1-Flash",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "474d5c8d5fb8",
+          "label": "Copilot CLI · unknown",
+          "harness": "Copilot CLI",
+          "model": "unknown",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "cd0a2267d9cd",
+          "label": "Claude Code · claude-sonnet-5-5",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5-5",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": 3.8375890999999998,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": 3.8375890999999998
+        }
+      ]
+    },
     {
       "repo": "basher83/mothership-gitops",
       "slug": "basher83__mothership-gitops",
@@ -16991,32 +17041,6 @@
           "spend_usd": null,
           "survival": 0.6366424751693426,
           "surviving_changes": 14.006134453725537,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "greysquirr3l/protocol-droid",
-      "slug": "greysquirr3l__protocol-droid",
-      "href": "/r/greysquirr3l/protocol-droid",
-      "outcome": "ok",
-      "generated_at": "2026-11-05T11:02:31.648Z",
-      "finished_at": "2026-11-05T11:02:56Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/42015634900",
-      "label": "insufficient_data",
-      "sessions": 1,
-      "mature_sessions": 0,
-      "setups": [
-        {
-          "setup_id": "cd0a2267d9cd",
-          "label": "Claude Code · claude-sonnet-5-5",
-          "harness": "Claude Code",
-          "model": "claude-sonnet-5-5",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": 3.8375890999999998,
-          "survival": null,
-          "surviving_changes": 0,
           "cost_per_surviving_change": null
         }
       ]
