@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-07T13:38:41.039Z",
+  "generated_at": "2026-12-07T13:38:46.023Z",
   "reviews": [
+    {
+      "repo": "thorgas/Youmotion",
+      "slug": "thorgas__Youmotion",
+      "href": "/r/thorgas/Youmotion",
+      "outcome": "ok",
+      "generated_at": "2026-12-07T13:38:36.557Z",
+      "finished_at": "2026-12-07T13:38:46Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47832765495",
+      "label": "insufficient_data",
+      "sessions": 4,
+      "mature_sessions": 4,
+      "setups": [
+        {
+          "setup_id": "1397f4e990fa",
+          "label": "Codex · gpt-6.1-sol (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-6.1-sol",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.45723684210526316,
+          "surviving_changes": 0.9144736842105263,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "e5bc8d6ee769",
+          "label": "Codex · gpt-6.1-sol (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-6.1-sol",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.9685598377281948,
+          "surviving_changes": 1.9371196754563895,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "jai-dewani/aiwritesblogs",
       "slug": "jai-dewani__aiwritesblogs",
@@ -1090,44 +1128,6 @@
           "spend_usd": 3.9700934,
           "survival": null,
           "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "thorgas/Youmotion",
-      "slug": "thorgas__Youmotion",
-      "href": "/r/thorgas/Youmotion",
-      "outcome": "ok",
-      "generated_at": "2026-12-06T12:02:19.298Z",
-      "finished_at": "2026-12-06T12:02:30Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47646973141",
-      "label": "insufficient_data",
-      "sessions": 4,
-      "mature_sessions": 4,
-      "setups": [
-        {
-          "setup_id": "1397f4e990fa",
-          "label": "Codex · gpt-6.1-sol (rules unknown)",
-          "harness": "Codex",
-          "model": "gpt-6.1-sol",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 0.45723684210526316,
-          "surviving_changes": 0.9144736842105263,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "e5bc8d6ee769",
-          "label": "Codex · gpt-6.1-sol (rules unknown)",
-          "harness": "Codex",
-          "model": "gpt-6.1-sol",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 0.9685598377281948,
-          "surviving_changes": 1.9371196754563895,
           "cost_per_surviving_change": null
         }
       ]
