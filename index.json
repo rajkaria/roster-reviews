@@ -1,6 +1,104 @@
 {
-  "generated_at": "2026-12-07T13:38:25.071Z",
+  "generated_at": "2026-12-07T13:38:27.368Z",
   "reviews": [
+    {
+      "repo": "mvwi/wt",
+      "slug": "mvwi__wt",
+      "href": "/r/mvwi/wt",
+      "outcome": "ok",
+      "generated_at": "2026-12-07T13:38:21.325Z",
+      "finished_at": "2026-12-07T13:38:27Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47832724799",
+      "label": "insufficient_data",
+      "sessions": 11,
+      "mature_sessions": 10,
+      "setups": [
+        {
+          "setup_id": "4d6c1f68cf06",
+          "label": "Claude Code · claude-opus-5-5 (rules 9e064e)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": 3.9564904000000003,
+          "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "6aae10aff4db",
+          "label": "Claude Code · claude-fable-5-1",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-1",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "9c1e2c07abb1",
+          "label": "Claude Code · claude-fable-5-2",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-2",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "b68688912c39",
+          "label": "Claude Code · claude-opus-5-5 (rules 5e3647)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": 0.6405576,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": 0.6405576
+        },
+        {
+          "setup_id": "ba43704eea7f",
+          "label": "Claude Code · claude-opus-4-7[1m]",
+          "harness": "Claude Code",
+          "model": "claude-opus-4-7[1m]",
+          "sessions": 3,
+          "mature_sessions": 3,
+          "spend_usd": null,
+          "survival": 0.6019375361480624,
+          "surviving_changes": 1.8058126084441875,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "c5ac09abfe58",
+          "label": "Claude Code · claude-opus-5-5[1m]",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5[1m]",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": 0.874664,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": 0.874664
+        },
+        {
+          "setup_id": "d11c53d2c986",
+          "label": "Claude Code · claude-opus-5-5 (rules 2af989)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 3,
+          "mature_sessions": 3,
+          "spend_usd": 16.400685600000003,
+          "survival": 0.9833333333333334,
+          "surviving_changes": 2.95,
+          "cost_per_surviving_change": 5.5595544406779664
+        }
+      ]
+    },
     {
       "repo": "DarthMDev/pmd-sky-recomp",
       "slug": "DarthMDev__pmd-sky-recomp",
@@ -15005,80 +15103,6 @@
           "survival": null,
           "surviving_changes": 0,
           "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "mvwi/wt",
-      "slug": "mvwi__wt",
-      "href": "/r/mvwi/wt",
-      "outcome": "ok",
-      "generated_at": "2026-11-10T11:19:10.295Z",
-      "finished_at": "2026-11-10T11:19:15Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/42806464903",
-      "label": "insufficient_data",
-      "sessions": 9,
-      "mature_sessions": 8,
-      "setups": [
-        {
-          "setup_id": "6aae10aff4db",
-          "label": "Claude Code · claude-fable-5-1",
-          "harness": "Claude Code",
-          "model": "claude-fable-5-1",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": null,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "b68688912c39",
-          "label": "Claude Code · claude-opus-5-5 (rules 5e3647)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": 0.6405576,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": 0.6405576
-        },
-        {
-          "setup_id": "ba43704eea7f",
-          "label": "Claude Code · claude-opus-4-7[1m]",
-          "harness": "Claude Code",
-          "model": "claude-opus-4-7[1m]",
-          "sessions": 3,
-          "mature_sessions": 3,
-          "spend_usd": null,
-          "survival": 0.5982745324850588,
-          "surviving_changes": 1.7948235974551765,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "c5ac09abfe58",
-          "label": "Claude Code · claude-opus-5-5[1m]",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5[1m]",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": 0.874664,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": 0.874664
-        },
-        {
-          "setup_id": "d11c53d2c986",
-          "label": "Claude Code · claude-opus-5-5 (rules 2af989)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 3,
-          "mature_sessions": 3,
-          "spend_usd": 16.400685600000003,
-          "survival": 0.9833333333333334,
-          "surviving_changes": 2.95,
-          "cost_per_surviving_change": 5.5595544406779664
         }
       ]
     },
