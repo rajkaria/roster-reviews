@@ -1,7 +1,7 @@
 # Review: basher83/Omni-Scale
 
-- Review id: `basher83__Omni-Scale-20261107101916`
-- Created: 2026-11-07T10:19:16.843Z
+- Review id: `basher83__Omni-Scale-20261207133818`
+- Created: 2026-12-07T13:38:18.915Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -13,7 +13,8 @@ No suspect call: no setup has ≥ 8 mature sessions.
 
 | Setup | Harness · model | Sessions | Mature | Spend | Survival | Reverted | Rework (human) | Unattended | $/surviving change | Evidence |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
-| `3d09a20eb142` | Pi · claude-opus-5-5 | 1 | 0 | $0.25 | too young | too young | too young | 0.0% | — | A |
+| `13c50cfb184d` | Claude Code · claude-opus-5-5 | 1 | 0 | $13.28 | too young | too young | too young | 0.0% | — | A |
+| `3d09a20eb142` | Pi · claude-opus-5-5 | 1 | 1 | $0.25 | 100.0% | 0.0% | 0.0% | 0.0% | $0.25 | A |
 | `a46f6e49a98b` | Claude Code · claude-fable-5 | 1 | 1 | unknown (0/1 priced) | 100.0% | 0.0% | 0.0% | 0.0% | — | A |
 
 ## Notes
