@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-08T14:33:53.500Z",
+  "generated_at": "2026-12-08T14:33:55.584Z",
   "reviews": [
+    {
+      "repo": "entireio/jenkins-plugin",
+      "slug": "entireio__jenkins-plugin",
+      "href": "/r/entireio/jenkins-plugin",
+      "outcome": "ok",
+      "generated_at": "2026-12-08T14:33:51.380Z",
+      "finished_at": "2026-12-08T14:33:55Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48082837360",
+      "label": "no_suspect",
+      "sessions": 10,
+      "mature_sessions": 8,
+      "setups": [
+        {
+          "setup_id": "518d4e106433",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 10,
+          "mature_sessions": 8,
+          "spend_usd": 48.57356300000001,
+          "survival": 0.7897463606518,
+          "surviving_changes": 6.3179708852144,
+          "cost_per_surviving_change": 5.570104554036066
+        }
+      ]
+    },
     {
       "repo": "4less/todoto",
       "slug": "4less__todoto",
