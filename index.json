@@ -1,6 +1,80 @@
 {
-  "generated_at": "2026-12-08T14:34:02.694Z",
+  "generated_at": "2026-12-08T14:34:06.455Z",
   "reviews": [
+    {
+      "repo": "JustEthanCodes/rustix",
+      "slug": "JustEthanCodes__rustix",
+      "href": "/r/JustEthanCodes/rustix",
+      "outcome": "ok",
+      "generated_at": "2026-12-08T14:33:40.622Z",
+      "finished_at": "2026-12-08T14:34:06Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48082833291",
+      "label": "insufficient_data",
+      "sessions": 8,
+      "mature_sessions": 7,
+      "setups": [
+        {
+          "setup_id": "487c3712ff83",
+          "label": "Zed · unknown",
+          "harness": "Zed",
+          "model": "unknown",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "4e4c3bd1afe5",
+          "label": "OpenCode · inkling-2-small-free",
+          "harness": "OpenCode",
+          "model": "inkling-2-small-free",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.048102189781021897,
+          "surviving_changes": 0.048102189781021897,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "66c101991bbb",
+          "label": "OpenCode · beam-free (rules unknown)",
+          "harness": "OpenCode",
+          "model": "beam-free",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "87db64f46e8a",
+          "label": "Devin · swe-2-flash-medium",
+          "harness": "Devin",
+          "model": "swe-2-flash-medium",
+          "sessions": 4,
+          "mature_sessions": 3,
+          "spend_usd": null,
+          "survival": 0.953798311861395,
+          "surviving_changes": 2.861394935584185,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "da09f2ca076d",
+          "label": "OpenCode · beam-free (rules unknown)",
+          "harness": "OpenCode",
+          "model": "beam-free",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.7909379968203497,
+          "surviving_changes": 0.7909379968203497,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "jai-dewani/aiwritesblogs",
       "slug": "jai-dewani__aiwritesblogs",
@@ -3411,80 +3485,6 @@
           "survival": 0.9875776397515528,
           "surviving_changes": 0.9875776397515528,
           "cost_per_surviving_change": 0.6182645044025158
-        }
-      ]
-    },
-    {
-      "repo": "JustEthanCodes/rustix",
-      "slug": "JustEthanCodes__rustix",
-      "href": "/r/JustEthanCodes/rustix",
-      "outcome": "ok",
-      "generated_at": "2026-12-05T12:05:23.227Z",
-      "finished_at": "2026-12-05T12:06:03Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47517766812",
-      "label": "insufficient_data",
-      "sessions": 7,
-      "mature_sessions": 4,
-      "setups": [
-        {
-          "setup_id": "487c3712ff83",
-          "label": "Zed · unknown",
-          "harness": "Zed",
-          "model": "unknown",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "4e4c3bd1afe5",
-          "label": "OpenCode · inkling-2-small-free",
-          "harness": "OpenCode",
-          "model": "inkling-2-small-free",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0.048321167883211676,
-          "surviving_changes": 0.048321167883211676,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "66c101991bbb",
-          "label": "OpenCode · beam-free (rules unknown)",
-          "harness": "OpenCode",
-          "model": "beam-free",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "87db64f46e8a",
-          "label": "Devin · swe-2-flash-medium",
-          "harness": "Devin",
-          "model": "swe-2-flash-medium",
-          "sessions": 3,
-          "mature_sessions": 0,
-          "spend_usd": null,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "da09f2ca076d",
-          "label": "OpenCode · beam-free (rules unknown)",
-          "harness": "OpenCode",
-          "model": "beam-free",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0.7909379968203497,
-          "surviving_changes": 0.7909379968203497,
-          "cost_per_surviving_change": null
         }
       ]
     },
