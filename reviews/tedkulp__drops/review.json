@@ -1,8 +1,8 @@
 {
-  "id": "tedkulp__drops-20261206120206",
+  "id": "tedkulp__drops-20261208143356",
   "repo": "tedkulp/drops",
-  "created_at": "2026-12-06T12:02:06.797Z",
-  "generated_at": "2026-12-06T12:02:06.797Z",
+  "created_at": "2026-12-08T14:33:56.697Z",
+  "generated_at": "2026-12-08T14:33:56.697Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -36,10 +36,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.8671763506625892,
+      "survival": 0.8636425416241931,
       "reverted": 0,
-      "rework_human": 0.026688582855983738,
-      "surviving_changes": 7.804587155963303,
+      "rework_human": 0.039517766665343755,
+      "surviving_changes": 7.772782874617738,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     }

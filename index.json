@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-08T14:33:57.473Z",
+  "generated_at": "2026-12-08T14:33:59.396Z",
   "reviews": [
+    {
+      "repo": "tedkulp/drops",
+      "slug": "tedkulp__drops",
+      "href": "/r/tedkulp/drops",
+      "outcome": "ok",
+      "generated_at": "2026-12-08T14:33:56.697Z",
+      "finished_at": "2026-12-08T14:33:59Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48082881355",
+      "label": "no_suspect",
+      "sessions": 10,
+      "mature_sessions": 10,
+      "setups": [
+        {
+          "setup_id": "078ed681503b",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": 0.6080148000000001,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": 0.6080148000000001
+        },
+        {
+          "setup_id": "89c76a3a0112",
+          "label": "Claude Code · claude-opus-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5",
+          "sessions": 9,
+          "mature_sessions": 9,
+          "spend_usd": null,
+          "survival": 0.8636425416241931,
+          "surviving_changes": 7.772782874617738,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "babamba2/abap-mcp-adt-powerup",
       "slug": "babamba2__abap-mcp-adt-powerup",
@@ -2950,44 +2988,6 @@
           "spend_usd": null,
           "survival": 0,
           "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "tedkulp/drops",
-      "slug": "tedkulp__drops",
-      "href": "/r/tedkulp/drops",
-      "outcome": "ok",
-      "generated_at": "2026-12-06T12:02:06.797Z",
-      "finished_at": "2026-12-06T12:02:19Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47646969253",
-      "label": "no_suspect",
-      "sessions": 10,
-      "mature_sessions": 10,
-      "setups": [
-        {
-          "setup_id": "078ed681503b",
-          "label": "Claude Code · claude-opus-5-5",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": 0.6080148000000001,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": 0.6080148000000001
-        },
-        {
-          "setup_id": "89c76a3a0112",
-          "label": "Claude Code · claude-opus-5",
-          "harness": "Claude Code",
-          "model": "claude-opus-5",
-          "sessions": 9,
-          "mature_sessions": 9,
-          "spend_usd": null,
-          "survival": 0.8671763506625892,
-          "surviving_changes": 7.804587155963303,
           "cost_per_surviving_change": null
         }
       ]

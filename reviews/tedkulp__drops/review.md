@@ -1,7 +1,7 @@
 # Review: tedkulp/drops
 
-- Review id: `tedkulp__drops-20261206120206`
-- Created: 2026-12-06T12:02:06.797Z
+- Review id: `tedkulp__drops-20261208143356`
+- Created: 2026-12-08T14:33:56.697Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `no_suspect`
@@ -14,7 +14,7 @@ No setup is flagged: no setup with ≥ 8 mature sessions has a difficulty-matche
 | Setup | Harness · model | Sessions | Mature | Spend | Survival | Reverted | Rework (human) | Unattended | $/surviving change | Evidence |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
 | `078ed681503b` | Claude Code · claude-opus-5-5 | 1 | 1 | $0.61 | 100.0% | 0.0% | 0.0% | 0.0% | $0.61 | A |
-| `89c76a3a0112` | Claude Code · claude-opus-5 | 9 | 9 | unknown (0/9 priced) | 86.7% | 0.0% | 2.7% | 0.0% | — | A |
+| `89c76a3a0112` | Claude Code · claude-opus-5 | 9 | 9 | unknown (0/9 priced) | 86.4% | 0.0% | 4.0% | 0.0% | — | A |
 
 ## Notes
 
