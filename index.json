@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-08T14:33:59.396Z",
+  "generated_at": "2026-12-08T14:34:00.987Z",
   "reviews": [
+    {
+      "repo": "dai/o-sumo",
+      "slug": "dai__o-sumo",
+      "href": "/r/dai/o-sumo",
+      "outcome": "ok",
+      "generated_at": "2026-12-08T14:33:50.729Z",
+      "finished_at": "2026-12-08T14:34:00Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48082864119",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 1,
+      "setups": [
+        {
+          "setup_id": "edbf6459c017",
+          "label": "Claude Code · MiniMax-M4",
+          "harness": "Claude Code",
+          "model": "MiniMax-M4",
+          "sessions": 2,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "tedkulp/drops",
       "slug": "tedkulp__drops",
@@ -3533,32 +3559,6 @@
           "survival": 0.8345588235294118,
           "surviving_changes": 1.6691176470588236,
           "cost_per_surviving_change": 7.099529515418502
-        }
-      ]
-    },
-    {
-      "repo": "dai/o-sumo",
-      "slug": "dai__o-sumo",
-      "href": "/r/dai/o-sumo",
-      "outcome": "ok",
-      "generated_at": "2026-12-05T12:05:32.371Z",
-      "finished_at": "2026-12-05T12:05:41Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47517777990",
-      "label": "insufficient_data",
-      "sessions": 1,
-      "mature_sessions": 1,
-      "setups": [
-        {
-          "setup_id": "edbf6459c017",
-          "label": "Claude Code · MiniMax-M4",
-          "harness": "Claude Code",
-          "model": "MiniMax-M4",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
         }
       ]
     },

@@ -8,7 +8,19 @@
     "rework_agent": 0,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": 0,
+    "difficulty": 0.5,
+    "tercile": 2
+  },
+  {
+    "session_id": "0208a3da-abdb-41c7-a182-bd53763a7cc4",
+    "status": "too_young",
+    "survival": null,
+    "reverted": null,
+    "rework_human": null,
+    "rework_agent": null,
+    "unattended": false,
+    "tests_at_commit": null,
+    "difficulty": -0.5,
     "tercile": 1
   }
 ]
