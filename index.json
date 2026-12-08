@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-08T14:33:55.584Z",
+  "generated_at": "2026-12-08T14:33:57.473Z",
   "reviews": [
+    {
+      "repo": "babamba2/abap-mcp-adt-powerup",
+      "slug": "babamba2__abap-mcp-adt-powerup",
+      "href": "/r/babamba2/abap-mcp-adt-powerup",
+      "outcome": "ok",
+      "generated_at": "2026-12-08T14:33:53.126Z",
+      "finished_at": "2026-12-08T14:33:57Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48082859981",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 1,
+      "setups": [
+        {
+          "setup_id": "206c0e2840de",
+          "label": "Claude Code · claude-opus-4-7",
+          "harness": "Claude Code",
+          "model": "claude-opus-4-7",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.7578451882845189,
+          "surviving_changes": 0.7578451882845189,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "entireio/jenkins-plugin",
       "slug": "entireio__jenkins-plugin",
@@ -5319,32 +5345,6 @@
           "spend_usd": null,
           "survival": 1,
           "surviving_changes": 1,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "babamba2/abap-mcp-adt-powerup",
-      "slug": "babamba2__abap-mcp-adt-powerup",
-      "href": "/r/babamba2/abap-mcp-adt-powerup",
-      "outcome": "ok",
-      "generated_at": "2026-11-30T13:51:03.020Z",
-      "finished_at": "2026-11-30T13:51:09Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46432564628",
-      "label": "insufficient_data",
-      "sessions": 1,
-      "mature_sessions": 1,
-      "setups": [
-        {
-          "setup_id": "206c0e2840de",
-          "label": "Claude Code · claude-opus-4-7",
-          "harness": "Claude Code",
-          "model": "claude-opus-4-7",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0.7578451882845189,
-          "surviving_changes": 0.7578451882845189,
           "cost_per_surviving_change": null
         }
       ]

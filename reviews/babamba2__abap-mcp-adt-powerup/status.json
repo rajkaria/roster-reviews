@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261130-007",
+  "job": "disc-20261208-007",
   "repo": "babamba2/abap-mcp-adt-powerup",
   "outcome": "ok",
   "error": null,
-  "run_id": 46432564628,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46432564628",
+  "run_id": 48082859981,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48082859981",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "17775ad6720b5d08df3ab558914d8cf839f108cc",
+  "target_head": "cc186ab0a4a54675ef4ce684ece44426d74c2733",
   "checkpoint_head": "c85067302dd05acbc71ef4df35dc2e3cd07a22aa",
-  "started_at": "2026-11-30T13:50:56Z",
-  "finished_at": "2026-11-30T13:51:09Z"
+  "started_at": "2026-12-08T14:33:46Z",
+  "finished_at": "2026-12-08T14:33:57Z"
 }
