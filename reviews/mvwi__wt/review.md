@@ -1,7 +1,7 @@
 # Review: mvwi/wt
 
-- Review id: `mvwi__wt-20261207133821`
-- Created: 2026-12-07T13:38:21.325Z
+- Review id: `mvwi__wt-20261208143346`
+- Created: 2026-12-08T14:33:46.868Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -13,6 +13,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 
 | Setup | Harness · model | Sessions | Mature | Spend | Survival | Reverted | Rework (human) | Unattended | $/surviving change | Evidence |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
+| `13c50cfb184d` | Claude Code · claude-opus-5-5 (rules e3b0c4) | 2 | 0 | $34.83 | too young | too young | too young | 0.0% | — | A |
 | `4d6c1f68cf06` | Claude Code · claude-opus-5-5 (rules 9e064e) | 1 | 1 | $3.96 | 0.0% | 0.0% | 0.0% | 0.0% | — | A |
 | `6aae10aff4db` | Claude Code · claude-fable-5-1 | 1 | 1 | unknown (0/1 priced) | 100.0% | 0.0% | 0.0% | 0.0% | — | A |
 | `9c1e2c07abb1` | Claude Code · claude-fable-5-2 | 1 | 0 | unknown (0/1 priced) | too young | too young | too young | 0.0% | — | A |
@@ -23,7 +24,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 
 ## Notes
 
-- 1 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
+- 3 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
 - 5 sessions have no price (unknown model, or a price that depends on prompt size)
 - 0 sessions have no setup because their rules hash is unknown
 - suspect call: no setup has ≥ 8 mature sessions
