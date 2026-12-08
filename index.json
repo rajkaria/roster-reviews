@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-08T14:34:06.455Z",
+  "generated_at": "2026-12-08T14:34:11.245Z",
   "reviews": [
+    {
+      "repo": "aaishikasb/aaishikasb",
+      "slug": "aaishikasb__aaishikasb",
+      "href": "/r/aaishikasb/aaishikasb",
+      "outcome": "ok",
+      "generated_at": "2026-12-08T14:33:54.522Z",
+      "finished_at": "2026-12-08T14:34:11Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48082867512",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "f93769548e98",
+          "label": "Codex · gpt-6.2-astra",
+          "harness": "Codex",
+          "model": "gpt-6.2-astra",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "JustEthanCodes/rustix",
       "slug": "JustEthanCodes__rustix",
