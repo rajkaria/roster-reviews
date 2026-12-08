@@ -1,6 +1,56 @@
 {
-  "generated_at": "2026-12-07T13:39:06.873Z",
+  "generated_at": "2026-12-08T14:33:47.360Z",
   "reviews": [
+    {
+      "repo": "oozoofrog/oozoofrog.github.io",
+      "slug": "oozoofrog__oozoofrog.github.io",
+      "href": "/r/oozoofrog/oozoofrog.github.io",
+      "outcome": "ok",
+      "generated_at": "2026-12-08T14:33:44.358Z",
+      "finished_at": "2026-12-08T14:33:47Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48082841800",
+      "label": "insufficient_data",
+      "sessions": 8,
+      "mature_sessions": 5,
+      "setups": [
+        {
+          "setup_id": "6cf2dd6003fe",
+          "label": "Claude Code · claude-opus-5-5 (rules 05efeb)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": 1.2770098,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "e9b48cc262bb",
+          "label": "Claude Code · claude-opus-4-6",
+          "harness": "Claude Code",
+          "model": "claude-opus-4-6",
+          "sessions": 5,
+          "mature_sessions": 5,
+          "spend_usd": null,
+          "survival": 0.6744109669771834,
+          "surviving_changes": 3.3720548348859167,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "fece32a8a893",
+          "label": "Claude Code · claude-opus-5-5 (rules 4baf68)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 5.5852444000000006,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "yeonzeop/rvc-controller",
       "slug": "yeonzeop__rvc-controller",
