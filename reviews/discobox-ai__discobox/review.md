@@ -1,7 +1,7 @@
 # Review: discobox-ai/discobox
 
-- Review id: `discobox-ai__discobox-20261207133829`
-- Created: 2026-12-07T13:38:29.678Z
+- Review id: `discobox-ai__discobox-20261209165415`
+- Created: 2026-12-09T16:54:15.544Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -14,7 +14,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 | Setup | Harness · model | Sessions | Mature | Spend | Survival | Reverted | Rework (human) | Unattended | $/surviving change | Evidence |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
 | `1b2bd7ae0b54` | Claude Code · claude-opus-5-5 (rules 68a616) | 1 | 0 | $2.52 | too young | too young | too young | 0.0% | — | A |
-| `371d1555855f` | Claude Code · claude-opus-5-5 (rules 1dc7b0) | 1 | 0 | $4.47 | too young | too young | too young | 0.0% | — | A |
+| `371d1555855f` | Claude Code · claude-opus-5-5 (rules 1dc7b0) | 3 | 2 | $9.36 | 50.0% | 0.0% | 0.0% | 0.0% | $7.28 | A |
 | `453f115aa07d` | Claude Code · claude-opus-5-5 (rules e36c78) | 11 | 0 | $16.65 | too young | too young | too young | 18.2% | — | A |
 | `4a8dd0fcff77` | Claude Code · claude-opus-5-5 (rules c4a696) | 6 | 0 | $4.39 | too young | too young | too young | 33.3% | — | A |
 | `4e0a57bb63b2` | Claude Code · claude-opus-5-5 (rules dc46bd) | 9 | 0 | $10.41 | too young | too young | too young | 22.2% | — | A |
