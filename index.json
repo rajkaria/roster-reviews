@@ -1,6 +1,56 @@
 {
-  "generated_at": "2026-12-09T16:54:52.197Z",
+  "generated_at": "2026-12-09T16:54:58.881Z",
   "reviews": [
+    {
+      "repo": "maximilianharr/mine",
+      "slug": "maximilianharr__mine",
+      "href": "/r/maximilianharr/mine",
+      "outcome": "ok",
+      "generated_at": "2026-12-09T16:54:11.324Z",
+      "finished_at": "2026-12-09T16:54:58Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48354860526",
+      "label": "suspect",
+      "sessions": 33,
+      "mature_sessions": 32,
+      "setups": [
+        {
+          "setup_id": "057d7b99dfc3",
+          "label": "Claude Code · claude-opus-5 (rules unknown)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5",
+          "sessions": 17,
+          "mature_sessions": 17,
+          "spend_usd": null,
+          "survival": 0.49001157443028065,
+          "surviving_changes": 8.33019676531477,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "13c50cfb184d",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 15,
+          "mature_sessions": 14,
+          "spend_usd": 43.313864,
+          "survival": 0.888559275299045,
+          "surviving_changes": 12.43982985418663,
+          "cost_per_surviving_change": 3.310741262762461
+        },
+        {
+          "setup_id": "3304daa5678d",
+          "label": "Claude Code · claude-opus-5 (rules e3b0c4)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.75,
+          "surviving_changes": 0.75,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "entireio/git-sync",
       "slug": "entireio__git-sync",
@@ -4077,56 +4127,6 @@
           "survival": 0.8345588235294118,
           "surviving_changes": 1.6691176470588236,
           "cost_per_surviving_change": 7.099529515418502
-        }
-      ]
-    },
-    {
-      "repo": "maximilianharr/mine",
-      "slug": "maximilianharr__mine",
-      "href": "/r/maximilianharr/mine",
-      "outcome": "ok",
-      "generated_at": "2026-12-05T12:05:27.924Z",
-      "finished_at": "2026-12-05T12:05:39Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47517768489",
-      "label": "suspect",
-      "sessions": 30,
-      "mature_sessions": 29,
-      "setups": [
-        {
-          "setup_id": "057d7b99dfc3",
-          "label": "Claude Code · claude-opus-5 (rules unknown)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5",
-          "sessions": 17,
-          "mature_sessions": 17,
-          "spend_usd": null,
-          "survival": 0.4901359370717431,
-          "surviving_changes": 8.332310930219633,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "13c50cfb184d",
-          "label": "Claude Code · claude-opus-5-5",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 12,
-          "mature_sessions": 11,
-          "spend_usd": 40.0521612,
-          "survival": 0.8837595415273345,
-          "surviving_changes": 9.72135495680068,
-          "cost_per_surviving_change": 3.946345048656224
-        },
-        {
-          "setup_id": "3304daa5678d",
-          "label": "Claude Code · claude-opus-5 (rules e3b0c4)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0.75,
-          "surviving_changes": 0.75,
-          "cost_per_surviving_change": null
         }
       ]
     },
