@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-09T16:54:33.233Z",
+  "generated_at": "2026-12-09T16:54:35.717Z",
   "reviews": [
+    {
+      "repo": "mikeaxle/StudyBuddyAndroid",
+      "slug": "mikeaxle__StudyBuddyAndroid",
+      "href": "/r/mikeaxle/StudyBuddyAndroid",
+      "outcome": "ok",
+      "generated_at": "2026-12-09T16:54:15.600Z",
+      "finished_at": "2026-12-09T16:54:35Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48354864899",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "518d4e106433",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 15.718299,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "jai-dewani/aiwritesblogs",
       "slug": "jai-dewani__aiwritesblogs",
