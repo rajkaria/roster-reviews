@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-09T16:54:15.841Z",
+  "generated_at": "2026-12-09T16:54:19.891Z",
   "reviews": [
+    {
+      "repo": "eddy147/vim",
+      "slug": "eddy147__vim",
+      "href": "/r/eddy147/vim",
+      "outcome": "ok",
+      "generated_at": "2026-12-09T16:54:18.832Z",
+      "finished_at": "2026-12-09T16:54:19Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48354869190",
+      "label": "insufficient_data",
+      "sessions": 5,
+      "mature_sessions": 3,
+      "setups": [
+        {
+          "setup_id": "c68be915baa9",
+          "label": "Codex · gpt-6.1-terra",
+          "harness": "Codex",
+          "model": "gpt-6.1-terra",
+          "sessions": 5,
+          "mature_sessions": 3,
+          "spend_usd": null,
+          "survival": 0.8787878787878788,
+          "surviving_changes": 2.6363636363636362,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "oozoofrog/oozoofrog.github.io",
       "slug": "oozoofrog__oozoofrog.github.io",
@@ -7385,32 +7411,6 @@
           "spend_usd": null,
           "survival": 0.7727272727272728,
           "surviving_changes": 4.636363636363637,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "eddy147/vim",
-      "slug": "eddy147__vim",
-      "href": "/r/eddy147/vim",
-      "outcome": "ok",
-      "generated_at": "2026-11-26T12:43:37.909Z",
-      "finished_at": "2026-11-26T12:44:03Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/45822315666",
-      "label": "insufficient_data",
-      "sessions": 4,
-      "mature_sessions": 2,
-      "setups": [
-        {
-          "setup_id": "c68be915baa9",
-          "label": "Codex · gpt-6.1-terra",
-          "harness": "Codex",
-          "model": "gpt-6.1-terra",
-          "sessions": 4,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 0.8181818181818181,
-          "surviving_changes": 1.6363636363636362,
           "cost_per_surviving_change": null
         }
       ]

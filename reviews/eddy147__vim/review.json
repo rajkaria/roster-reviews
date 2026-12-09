@@ -1,8 +1,8 @@
 {
-  "id": "eddy147__vim-20261126124337",
+  "id": "eddy147__vim-20261209165418",
   "repo": "eddy147/vim",
-  "created_at": "2026-11-26T12:43:37.909Z",
-  "generated_at": "2026-11-26T12:43:37.909Z",
+  "created_at": "2026-12-09T16:54:18.832Z",
+  "generated_at": "2026-12-09T16:54:18.832Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -11,16 +11,16 @@
       "harness": "Codex",
       "model": "gpt-6.1-terra",
       "rules_hash": null,
-      "sessions": 4,
-      "mature_sessions": 2,
+      "sessions": 5,
+      "mature_sessions": 3,
       "spend_usd": null,
       "priced_sessions": 0,
       "spend_lower_bound": false,
-      "unattended": 0.25,
-      "survival": 0.8181818181818181,
+      "unattended": 0.2,
+      "survival": 0.8787878787878788,
       "reverted": 0,
       "rework_human": 0,
-      "surviving_changes": 1.6363636363636362,
+      "surviving_changes": 2.6363636363636362,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     }
