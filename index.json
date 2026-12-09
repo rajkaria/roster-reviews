@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-09T16:54:30.086Z",
+  "generated_at": "2026-12-09T16:54:33.233Z",
   "reviews": [
+    {
+      "repo": "jai-dewani/aiwritesblogs",
+      "slug": "jai-dewani__aiwritesblogs",
+      "href": "/r/jai-dewani/aiwritesblogs",
+      "outcome": "ok",
+      "generated_at": "2026-12-09T16:54:25.749Z",
+      "finished_at": "2026-12-09T16:54:33Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48354913081",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 2,
+      "setups": [
+        {
+          "setup_id": "66e99877fde1",
+          "label": "Antigravity · unknown",
+          "harness": "Antigravity",
+          "model": "unknown",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 2,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "open-source-fitness/open-fit",
       "slug": "open-source-fitness__open-fit",
@@ -1221,32 +1247,6 @@
           "spend_usd": null,
           "survival": 0.7909379968203497,
           "surviving_changes": 0.7909379968203497,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "jai-dewani/aiwritesblogs",
-      "slug": "jai-dewani__aiwritesblogs",
-      "href": "/r/jai-dewani/aiwritesblogs",
-      "outcome": "ok",
-      "generated_at": "2026-12-08T14:33:55.697Z",
-      "finished_at": "2026-12-08T14:34:02Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48082876663",
-      "label": "insufficient_data",
-      "sessions": 2,
-      "mature_sessions": 2,
-      "setups": [
-        {
-          "setup_id": "66e99877fde1",
-          "label": "Antigravity · unknown",
-          "harness": "Antigravity",
-          "model": "unknown",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 2,
           "cost_per_surviving_change": null
         }
       ]
