@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261207-012",
+  "job": "disc-20261209-001",
   "repo": "salim-b/home-assistant-apps-salim",
   "outcome": "ok",
   "error": null,
-  "run_id": 47832753402,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47832753402",
+  "run_id": 48354843652,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48354843652",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "3760fe8035bc58357394644ae53837796cd498d4",
+  "target_head": "e2b93977173ae4ad1827299fb410525eacc0f738",
   "checkpoint_head": null,
-  "started_at": "2026-12-07T13:38:29Z",
-  "finished_at": "2026-12-07T13:38:51Z"
+  "started_at": "2026-12-09T16:54:05Z",
+  "finished_at": "2026-12-09T16:54:22Z"
 }

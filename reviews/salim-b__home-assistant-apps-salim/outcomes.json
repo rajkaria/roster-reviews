@@ -14,7 +14,7 @@
   {
     "session_id": "20261117_1",
     "status": "mature",
-    "survival": 1,
+    "survival": 0.5,
     "reverted": false,
     "rework_human": 0,
     "rework_agent": 0,
@@ -74,7 +74,7 @@
   {
     "session_id": "20261125_5",
     "status": "mature",
-    "survival": 0.8238636363636364,
+    "survival": 0.6477272727272727,
     "reverted": false,
     "rework_human": 0,
     "rework_agent": 0.18571428571428572,
@@ -98,7 +98,7 @@
   {
     "session_id": "20261129_3",
     "status": "mature",
-    "survival": 0.12121212121212122,
+    "survival": 0.030303030303030304,
     "reverted": true,
     "rework_human": 0,
     "rework_agent": 0.7272727272727273,
@@ -110,7 +110,7 @@
   {
     "session_id": "20261129_10",
     "status": "mature",
-    "survival": 0.8571428571428571,
+    "survival": 0.14285714285714285,
     "reverted": false,
     "rework_human": 0,
     "rework_agent": 0.14285714285714285,
@@ -122,7 +122,7 @@
   {
     "session_id": "20261129_11",
     "status": "mature",
-    "survival": 0.9097222222222222,
+    "survival": 0.9004629629629629,
     "reverted": false,
     "rework_human": 0,
     "rework_agent": 0.13347457627118645,
@@ -134,7 +134,7 @@
   {
     "session_id": "20261129_13",
     "status": "mature",
-    "survival": 0.4146341463414634,
+    "survival": 0.36585365853658536,
     "reverted": false,
     "rework_human": 0,
     "rework_agent": 0,

@@ -1,8 +1,8 @@
 {
-  "id": "salim-b__home-assistant-apps-salim-20261207133835",
+  "id": "salim-b__home-assistant-apps-salim-20261209165411",
   "repo": "salim-b/home-assistant-apps-salim",
-  "created_at": "2026-12-07T13:38:35.097Z",
-  "generated_at": "2026-12-07T13:38:35.097Z",
+  "created_at": "2026-12-09T16:54:11.507Z",
+  "generated_at": "2026-12-09T16:54:11.507Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -36,10 +36,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.676249334050184,
+      "survival": 0.5463279695632706,
       "reverted": 0.125,
       "rework_human": 0.011363636363636364,
-      "surviving_changes": 5.409994672401472,
+      "surviving_changes": 4.3706237565061645,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
@@ -74,10 +74,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.9740740740740741,
+      "survival": 0.7240740740740741,
       "reverted": 0,
       "rework_human": 0.02127659574468085,
-      "surviving_changes": 1.9481481481481482,
+      "surviving_changes": 1.4481481481481482,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },

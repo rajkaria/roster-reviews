@@ -1,6 +1,92 @@
 {
-  "generated_at": "2026-12-09T16:54:19.891Z",
+  "generated_at": "2026-12-09T16:54:22.793Z",
   "reviews": [
+    {
+      "repo": "salim-b/home-assistant-apps-salim",
+      "slug": "salim-b__home-assistant-apps-salim",
+      "href": "/r/salim-b/home-assistant-apps-salim",
+      "outcome": "ok",
+      "generated_at": "2026-12-09T16:54:11.507Z",
+      "finished_at": "2026-12-09T16:54:22Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48354843652",
+      "label": "no_suspect",
+      "sessions": 22,
+      "mature_sessions": 22,
+      "setups": [
+        {
+          "setup_id": "1edab85422f5",
+          "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
+          "harness": "Goose",
+          "model": "z-ai/glm-5.3-flash",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.8,
+          "surviving_changes": 0.8,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "4e558439c16a",
+          "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
+          "harness": "Goose",
+          "model": "z-ai/glm-5.3-flash",
+          "sessions": 8,
+          "mature_sessions": 8,
+          "spend_usd": null,
+          "survival": 0.5463279695632706,
+          "surviving_changes": 4.3706237565061645,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "a59602a945ab",
+          "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
+          "harness": "Goose",
+          "model": "z-ai/glm-5.3-flash",
+          "sessions": 4,
+          "mature_sessions": 4,
+          "spend_usd": null,
+          "survival": 0.7526178010471204,
+          "surviving_changes": 3.0104712041884816,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "c68942a24c6f",
+          "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
+          "harness": "Goose",
+          "model": "z-ai/glm-5.3-flash",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.7240740740740741,
+          "surviving_changes": 1.4481481481481482,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "d01ee604bcf3",
+          "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
+          "harness": "Goose",
+          "model": "z-ai/glm-5.3-flash",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "ee3fc6fab411",
+          "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
+          "harness": "Goose",
+          "model": "z-ai/glm-5.3-flash",
+          "sessions": 6,
+          "mature_sessions": 6,
+          "spend_usd": null,
+          "survival": 0.6521739130434783,
+          "surviving_changes": 3.9130434782608696,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "eddy147/vim",
       "slug": "eddy147__vim",
@@ -1075,92 +1161,6 @@
       "sessions": 0,
       "mature_sessions": 0,
       "setups": []
-    },
-    {
-      "repo": "salim-b/home-assistant-apps-salim",
-      "slug": "salim-b__home-assistant-apps-salim",
-      "href": "/r/salim-b/home-assistant-apps-salim",
-      "outcome": "ok",
-      "generated_at": "2026-12-07T13:38:35.097Z",
-      "finished_at": "2026-12-07T13:38:51Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47832753402",
-      "label": "no_suspect",
-      "sessions": 22,
-      "mature_sessions": 22,
-      "setups": [
-        {
-          "setup_id": "1edab85422f5",
-          "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
-          "harness": "Goose",
-          "model": "z-ai/glm-5.3-flash",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0.8,
-          "surviving_changes": 0.8,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "4e558439c16a",
-          "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
-          "harness": "Goose",
-          "model": "z-ai/glm-5.3-flash",
-          "sessions": 8,
-          "mature_sessions": 8,
-          "spend_usd": null,
-          "survival": 0.676249334050184,
-          "surviving_changes": 5.409994672401472,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "a59602a945ab",
-          "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
-          "harness": "Goose",
-          "model": "z-ai/glm-5.3-flash",
-          "sessions": 4,
-          "mature_sessions": 4,
-          "spend_usd": null,
-          "survival": 0.7526178010471204,
-          "surviving_changes": 3.0104712041884816,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "c68942a24c6f",
-          "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
-          "harness": "Goose",
-          "model": "z-ai/glm-5.3-flash",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 0.9740740740740741,
-          "surviving_changes": 1.9481481481481482,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "d01ee604bcf3",
-          "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
-          "harness": "Goose",
-          "model": "z-ai/glm-5.3-flash",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "ee3fc6fab411",
-          "label": "Goose · z-ai/glm-5.3-flash (rules unknown)",
-          "harness": "Goose",
-          "model": "z-ai/glm-5.3-flash",
-          "sessions": 6,
-          "mature_sessions": 6,
-          "spend_usd": null,
-          "survival": 0.6521739130434783,
-          "surviving_changes": 3.9130434782608696,
-          "cost_per_surviving_change": null
-        }
-      ]
     },
     {
       "repo": "discobox-ai/discobox",
