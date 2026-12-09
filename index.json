@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-09T16:54:27.910Z",
+  "generated_at": "2026-12-09T16:54:30.086Z",
   "reviews": [
+    {
+      "repo": "open-source-fitness/open-fit",
+      "slug": "open-source-fitness__open-fit",
+      "href": "/r/open-source-fitness/open-fit",
+      "outcome": "ok",
+      "generated_at": "2026-12-09T16:54:22.742Z",
+      "finished_at": "2026-12-09T16:54:30Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48354895972",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "b164054f9345",
+          "label": "Codex · gpt-6.2-sol",
+          "harness": "Codex",
+          "model": "gpt-6.2-sol",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "amjadsaadeh/doorbell-detector",
       "slug": "amjadsaadeh__doorbell-detector",
@@ -8103,19 +8129,6 @@
       "generated_at": "2026-11-24T13:51:39.549Z",
       "finished_at": "2026-11-24T13:52:22Z",
       "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/45407775452",
-      "label": "insufficient_data",
-      "sessions": 0,
-      "mature_sessions": 0,
-      "setups": []
-    },
-    {
-      "repo": "open-source-fitness/open-fit",
-      "slug": "open-source-fitness__open-fit",
-      "href": "/r/open-source-fitness/open-fit",
-      "outcome": "ok",
-      "generated_at": "2026-11-24T13:51:48.794Z",
-      "finished_at": "2026-11-24T13:52:00Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/45407806558",
       "label": "insufficient_data",
       "sessions": 0,
       "mature_sessions": 0,
