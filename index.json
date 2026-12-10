@@ -1,6 +1,56 @@
 {
-  "generated_at": "2026-12-10T18:23:53.745Z",
+  "generated_at": "2026-12-10T18:23:58.990Z",
   "reviews": [
+    {
+      "repo": "JesseVent/supabasehire.me",
+      "slug": "JesseVent__supabasehire.me",
+      "href": "/r/JesseVent/supabasehire.me",
+      "outcome": "ok",
+      "generated_at": "2026-12-10T18:23:50.559Z",
+      "finished_at": "2026-12-10T18:23:58Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48615656322",
+      "label": "insufficient_data",
+      "sessions": 3,
+      "mature_sessions": 1,
+      "setups": [
+        {
+          "setup_id": "9c1e2c07abb1",
+          "label": "Claude Code · claude-fable-5-2",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-2",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "b4d75eff2a8c",
+          "label": "Claude Code · claude-opus-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.8,
+          "surviving_changes": 0.8,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "b501485c7711",
+          "label": "Claude Code · claude-opus-5[1m]",
+          "harness": "Claude Code",
+          "model": "claude-opus-5[1m]",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "jai-dewani/aiwritesblogs",
       "slug": "jai-dewani__aiwritesblogs",
