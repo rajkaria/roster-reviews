@@ -1,8 +1,8 @@
 {
-  "id": "maximilianharr__mine-20261209165411",
+  "id": "maximilianharr__mine-20261210182344",
   "repo": "maximilianharr/mine",
-  "created_at": "2026-12-09T16:54:11.324Z",
-  "generated_at": "2026-12-09T16:54:11.324Z",
+  "created_at": "2026-12-10T18:23:44.398Z",
+  "generated_at": "2026-12-10T18:23:44.398Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -17,10 +17,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0.11764705882352941,
-      "survival": 0.49001157443028065,
+      "survival": 0.4899427749806762,
       "reverted": 0.5882352941176471,
       "rework_human": 0,
-      "surviving_changes": 8.33019676531477,
+      "surviving_changes": 8.329027174671495,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
@@ -30,17 +30,17 @@
       "harness": "Claude Code",
       "model": "claude-opus-5-5",
       "rules_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "sessions": 15,
-      "mature_sessions": 14,
-      "spend_usd": 43.313864,
-      "priced_sessions": 15,
+      "sessions": 16,
+      "mature_sessions": 15,
+      "spend_usd": 46.4710692,
+      "priced_sessions": 16,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.888559275299045,
-      "reverted": 0.07142857142857142,
+      "survival": 0.8928472956892309,
+      "reverted": 0.06666666666666667,
       "rework_human": 0,
-      "surviving_changes": 12.43982985418663,
-      "cost_per_surviving_change": 3.310741262762461,
+      "surviving_changes": 13.392709435338464,
+      "cost_per_surviving_change": 3.234137514079903,
       "evidence_level": "A"
     },
     {
@@ -55,21 +55,21 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.75,
+      "survival": 0.6982758620689655,
       "reverted": 0,
       "rework_human": 0,
-      "surviving_changes": 0.75,
+      "surviving_changes": 0.6982758620689655,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     }
   ],
   "label": "suspect",
   "suspect": "057d7b99dfc3",
-  "odds_ratio": 34.272727272727266,
+  "odds_ratio": 39.10909090909092,
   "ci95": [
-    1.6482257374029166,
-    712.6571367351501
+    1.5875458259127295,
+    963.449978432067
   ],
-  "p_value": 0.017861438038764627,
+  "p_value": 0.020748338887462126,
   "evidence_level": "A"
 }
