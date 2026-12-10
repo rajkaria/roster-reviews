@@ -1,7 +1,7 @@
 # Review: chrisdoc/hevy-mcp
 
-- Review id: `chrisdoc__hevy-mcp-20261107101919`
-- Created: 2026-11-07T10:19:19.640Z
+- Review id: `chrisdoc__hevy-mcp-20261210182347`
+- Created: 2026-12-10T18:23:47.968Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`

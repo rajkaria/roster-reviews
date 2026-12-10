@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-10T18:23:46.538Z",
+  "generated_at": "2026-12-10T18:23:50.262Z",
   "reviews": [
+    {
+      "repo": "chrisdoc/hevy-mcp",
+      "slug": "chrisdoc__hevy-mcp",
+      "href": "/r/chrisdoc/hevy-mcp",
+      "outcome": "ok",
+      "generated_at": "2026-12-10T18:23:47.968Z",
+      "finished_at": "2026-12-10T18:23:50Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48615652710",
+      "label": "insufficient_data",
+      "sessions": 0,
+      "mature_sessions": 0,
+      "setups": []
+    },
     {
       "repo": "Zverolinka-IT/animal-helper",
       "slug": "Zverolinka-IT__animal-helper",
@@ -16990,19 +17003,6 @@
           "cost_per_surviving_change": null
         }
       ]
-    },
-    {
-      "repo": "chrisdoc/hevy-mcp",
-      "slug": "chrisdoc__hevy-mcp",
-      "href": "/r/chrisdoc/hevy-mcp",
-      "outcome": "ok",
-      "generated_at": "2026-11-07T10:19:19.640Z",
-      "finished_at": "2026-11-07T10:19:21Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/42363438744",
-      "label": "insufficient_data",
-      "sessions": 0,
-      "mature_sessions": 0,
-      "setups": []
     },
     {
       "repo": "grzywek/powerpilot",
