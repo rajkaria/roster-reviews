@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-09T16:56:50.824Z",
+  "generated_at": "2026-12-10T18:23:46.538Z",
   "reviews": [
+    {
+      "repo": "Zverolinka-IT/animal-helper",
+      "slug": "Zverolinka-IT__animal-helper",
+      "href": "/r/Zverolinka-IT/animal-helper",
+      "outcome": "ok",
+      "generated_at": "2026-12-10T18:23:42.307Z",
+      "finished_at": "2026-12-10T18:23:46Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48615637472",
+      "label": "insufficient_data",
+      "sessions": 6,
+      "mature_sessions": 3,
+      "setups": [
+        {
+          "setup_id": "2b77a7e17ad5",
+          "label": "Codex · gpt-6.2-sol",
+          "harness": "Codex",
+          "model": "gpt-6.2-sol",
+          "sessions": 5,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.9968789013732834,
+          "surviving_changes": 1.9937578027465668,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "7ca3385bdc7b",
+          "label": "Codex · gpt-6.1-sol",
+          "harness": "Codex",
+          "model": "gpt-6.1-sol",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "gkeyllorg/gkeyll",
       "slug": "gkeyllorg__gkeyll",
@@ -2231,44 +2269,6 @@
           "label": "Codex · gpt-5.6-sol",
           "harness": "Codex",
           "model": "gpt-5.6-sol",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "Zverolinka-IT/animal-helper",
-      "slug": "Zverolinka-IT__animal-helper",
-      "href": "/r/Zverolinka-IT/animal-helper",
-      "outcome": "ok",
-      "generated_at": "2026-12-07T13:38:24.717Z",
-      "finished_at": "2026-12-07T13:38:30Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47832732404",
-      "label": "insufficient_data",
-      "sessions": 2,
-      "mature_sessions": 1,
-      "setups": [
-        {
-          "setup_id": "2b77a7e17ad5",
-          "label": "Codex · gpt-6.2-sol",
-          "harness": "Codex",
-          "model": "gpt-6.2-sol",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": null,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "7ca3385bdc7b",
-          "label": "Codex · gpt-6.1-sol",
-          "harness": "Codex",
-          "model": "gpt-6.1-sol",
           "sessions": 1,
           "mature_sessions": 1,
           "spend_usd": null,
