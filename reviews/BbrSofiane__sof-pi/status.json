@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261129-025",
+  "job": "disc-20261210-008",
   "repo": "BbrSofiane/sof-pi",
   "outcome": "ok",
   "error": null,
-  "run_id": 46260230905,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46260230905",
+  "run_id": 48615659694,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48615659694",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "4b9037e7f69795741fd7d0e1ec7b0c8758613c73",
+  "target_head": "ca3de75d5f81b54fd3265e968fd9fe2bc8b20b61",
   "checkpoint_head": "8d79c4263fff3e011a7142eba2869ecdc1422a7a",
-  "started_at": "2026-11-29T12:02:59Z",
-  "finished_at": "2026-11-29T12:03:29Z"
+  "started_at": "2026-12-10T18:23:48Z",
+  "finished_at": "2026-12-10T18:24:04Z"
 }
