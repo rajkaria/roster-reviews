@@ -1,8 +1,8 @@
 {
-  "id": "Dimkox__Getzilla-20261208143401",
+  "id": "Dimkox__Getzilla-20261210182346",
   "repo": "Dimkox/Getzilla",
-  "created_at": "2026-12-08T14:34:01.120Z",
-  "generated_at": "2026-12-08T14:34:01.120Z",
+  "created_at": "2026-12-10T18:23:46.765Z",
+  "generated_at": "2026-12-10T18:23:46.765Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -30,15 +30,15 @@
       "harness": "Codex",
       "model": "gpt-6.2-sol",
       "rules_hash": null,
-      "sessions": 1,
-      "mature_sessions": 0,
+      "sessions": 3,
+      "mature_sessions": 1,
       "spend_usd": null,
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": null,
-      "reverted": null,
-      "rework_human": null,
+      "survival": 0,
+      "reverted": 0,
+      "rework_human": 0.0010857763300760044,
       "surviving_changes": 0,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
