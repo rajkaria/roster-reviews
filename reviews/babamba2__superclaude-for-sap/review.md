@@ -1,7 +1,7 @@
 # Review: babamba2/superclaude-for-sap
 
-- Review id: `babamba2__superclaude-for-sap-20261209165424`
-- Created: 2026-12-09T16:54:24.691Z
+- Review id: `babamba2__superclaude-for-sap-20261210182352`
+- Created: 2026-12-10T18:23:52.642Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -36,6 +36,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 | `a374448a951f` | Claude Code · claude-opus-5-5 (rules c0935b) | 2 | 2 | $34.30 | 93.8% | 0.0% | 0.0% | 100.0% | $18.28 | A |
 | `a381cc570203` | Claude Code · claude-opus-4-7 (rules unknown) | 2 | 2 | unknown (0/2 priced) | 50.0% | 0.0% | 0.5% | 50.0% | — | A |
 | `a97033b1fcc6` | Claude Code · claude-opus-5-5 (rules 4814d0) | 1 | 1 | $2.64 | 66.7% | 0.0% | 0.0% | 100.0% | $3.96 | A |
+| `acdcfa809318` | Claude Code · claude-sonnet-5-5 | 1 | 0 | $2.28 | too young | too young | too young | 100.0% | — | A |
 | `b42e183a7af4` | Claude Code · claude-opus-5-5 (rules 35bedb) | 1 | 1 | $2.87 | 100.0% | 0.0% | 0.0% | 100.0% | $2.87 | A |
 | `b84cde69171a` | Claude Code · claude-opus-4-8[1m] | 1 | 1 | unknown (0/1 priced) | 93.8% | 0.0% | 0.5% | 0.0% | — | A |
 | `c4595f0cb476` | Claude Code · claude-fable-5 | 1 | 1 | unknown (0/1 priced) | 86.3% | 0.0% | 2.4% | 0.0% | — | A |
@@ -52,7 +53,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 
 ## Notes
 
-- 5 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
+- 6 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
 - 16 sessions have no price (unknown model, or a price that depends on prompt size)
 - 4 sessions have no setup because their rules hash is unknown
 - suspect call: no setup has ≥ 8 mature sessions
