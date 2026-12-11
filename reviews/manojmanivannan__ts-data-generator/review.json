@@ -1,0 +1,34 @@
+{
+  "id": "manojmanivannan__ts-data-generator-20261211194302",
+  "repo": "manojmanivannan/ts-data-generator",
+  "created_at": "2026-12-11T19:43:02.250Z",
+  "generated_at": "2026-12-11T19:43:02.250Z",
+  "has_entire_data": true,
+  "setups": [
+    {
+      "setup_id": "74f2ae1c3022",
+      "label": "Claude Code · deepseek-v4.1-flash[1m]",
+      "harness": "Claude Code",
+      "model": "deepseek-v4.1-flash[1m]",
+      "rules_hash": null,
+      "sessions": 2,
+      "mature_sessions": 0,
+      "spend_usd": null,
+      "priced_sessions": 0,
+      "spend_lower_bound": false,
+      "unattended": 0.5,
+      "survival": null,
+      "reverted": null,
+      "rework_human": null,
+      "surviving_changes": 0,
+      "cost_per_surviving_change": null,
+      "evidence_level": "A"
+    }
+  ],
+  "label": "insufficient_data",
+  "suspect": null,
+  "odds_ratio": null,
+  "ci95": null,
+  "p_value": null,
+  "evidence_level": "A"
+}

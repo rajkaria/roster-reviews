@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-10T18:25:33.278Z",
+  "generated_at": "2026-12-11T19:43:03.734Z",
   "reviews": [
+    {
+      "repo": "manojmanivannan/ts-data-generator",
+      "slug": "manojmanivannan__ts-data-generator",
+      "href": "/r/manojmanivannan/ts-data-generator",
+      "outcome": "ok",
+      "generated_at": "2026-12-11T19:43:02.250Z",
+      "finished_at": "2026-12-11T19:43:03Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48861121897",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "74f2ae1c3022",
+          "label": "Claude Code · deepseek-v4.1-flash[1m]",
+          "harness": "Claude Code",
+          "model": "deepseek-v4.1-flash[1m]",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "elviskahoro/mojo-tui",
       "slug": "elviskahoro__mojo-tui",
