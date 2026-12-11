@@ -1,6 +1,80 @@
 {
-  "generated_at": "2026-12-11T19:43:08.656Z",
+  "generated_at": "2026-12-11T19:43:10.554Z",
   "reviews": [
+    {
+      "repo": "oozoofrog/oozoofrog.github.io",
+      "slug": "oozoofrog__oozoofrog.github.io",
+      "href": "/r/oozoofrog/oozoofrog.github.io",
+      "outcome": "ok",
+      "generated_at": "2026-12-11T19:43:00.846Z",
+      "finished_at": "2026-12-11T19:43:10Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48861118786",
+      "label": "insufficient_data",
+      "sessions": 19,
+      "mature_sessions": 5,
+      "setups": [
+        {
+          "setup_id": "6cf2dd6003fe",
+          "label": "Claude Code · claude-opus-5-5 (rules 05efeb)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 9,
+          "mature_sessions": 0,
+          "spend_usd": 8.875329599999999,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "8bfbe6f01cc6",
+          "label": "Claude Code · claude-sonnet-5-5 (rules 05efeb)",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 0.5158602999999999,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "ba8612ade741",
+          "label": "Claude Code · claude-sonnet-5-5 (rules 044338)",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5-5",
+          "sessions": 3,
+          "mature_sessions": 0,
+          "spend_usd": 0.8722443,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "e9b48cc262bb",
+          "label": "Claude Code · claude-opus-4-6",
+          "harness": "Claude Code",
+          "model": "claude-opus-4-6",
+          "sessions": 5,
+          "mature_sessions": 5,
+          "spend_usd": null,
+          "survival": 0.6744109669771834,
+          "surviving_changes": 3.3720548348859167,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "fece32a8a893",
+          "label": "Claude Code · claude-opus-5-5 (rules 4baf68)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 5.5852444000000006,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "basher83/tailnet-microservices",
       "slug": "basher83__tailnet-microservices",
@@ -2308,56 +2382,6 @@
           "spend_usd": null,
           "survival": 0.8787878787878788,
           "surviving_changes": 2.6363636363636362,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "oozoofrog/oozoofrog.github.io",
-      "slug": "oozoofrog__oozoofrog.github.io",
-      "href": "/r/oozoofrog/oozoofrog.github.io",
-      "outcome": "ok",
-      "generated_at": "2026-12-09T16:54:10.335Z",
-      "finished_at": "2026-12-09T16:54:15Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48354856184",
-      "label": "insufficient_data",
-      "sessions": 13,
-      "mature_sessions": 5,
-      "setups": [
-        {
-          "setup_id": "6cf2dd6003fe",
-          "label": "Claude Code · claude-opus-5-5 (rules 05efeb)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 7,
-          "mature_sessions": 0,
-          "spend_usd": 6.301691,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "e9b48cc262bb",
-          "label": "Claude Code · claude-opus-4-6",
-          "harness": "Claude Code",
-          "model": "claude-opus-4-6",
-          "sessions": 5,
-          "mature_sessions": 5,
-          "spend_usd": null,
-          "survival": 0.6744109669771834,
-          "surviving_changes": 3.3720548348859167,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "fece32a8a893",
-          "label": "Claude Code · claude-opus-5-5 (rules 4baf68)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": 5.5852444000000006,
-          "survival": null,
-          "surviving_changes": 0,
           "cost_per_surviving_change": null
         }
       ]

@@ -1,7 +1,7 @@
 # Review: oozoofrog/oozoofrog.github.io
 
-- Review id: `oozoofrog__oozoofrog.github.io-20261209165410`
-- Created: 2026-12-09T16:54:10.335Z
+- Review id: `oozoofrog__oozoofrog.github.io-20261211194300`
+- Created: 2026-12-11T19:43:00.846Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -13,13 +13,15 @@ No suspect call: no setup has ≥ 8 mature sessions.
 
 | Setup | Harness · model | Sessions | Mature | Spend | Survival | Reverted | Rework (human) | Unattended | $/surviving change | Evidence |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
-| `6cf2dd6003fe` | Claude Code · claude-opus-5-5 (rules 05efeb) | 7 | 0 | $6.30 | too young | too young | too young | 0.0% | — | A |
+| `6cf2dd6003fe` | Claude Code · claude-opus-5-5 (rules 05efeb) | 9 | 0 | $8.88 | too young | too young | too young | 0.0% | — | A |
+| `8bfbe6f01cc6` | Claude Code · claude-sonnet-5-5 (rules 05efeb) | 1 | 0 | $0.52 | too young | too young | too young | 0.0% | — | A |
+| `ba8612ade741` | Claude Code · claude-sonnet-5-5 (rules 044338) | 3 | 0 | $0.87 | too young | too young | too young | 0.0% | — | A |
 | `e9b48cc262bb` | Claude Code · claude-opus-4-6 | 5 | 5 | unknown (0/5 priced) | 67.4% | 0.0% | 6.3% | 0.0% | — | A |
 | `fece32a8a893` | Claude Code · claude-opus-5-5 (rules 4baf68) | 1 | 0 | $5.59 | too young | too young | too young | 0.0% | — | A |
 
 ## Notes
 
-- 9 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
+- 15 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
 - 6 sessions have no price (unknown model, or a price that depends on prompt size)
 - 1 sessions have no setup because their rules hash is unknown
 - suspect call: no setup has ≥ 8 mature sessions
