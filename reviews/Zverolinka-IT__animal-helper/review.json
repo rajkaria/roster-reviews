@@ -1,8 +1,8 @@
 {
-  "id": "Zverolinka-IT__animal-helper-20261210182342",
+  "id": "Zverolinka-IT__animal-helper-20261211194306",
   "repo": "Zverolinka-IT/animal-helper",
-  "created_at": "2026-12-10T18:23:42.307Z",
-  "generated_at": "2026-12-10T18:23:42.307Z",
+  "created_at": "2026-12-11T19:43:06.789Z",
+  "generated_at": "2026-12-11T19:43:06.789Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -12,15 +12,15 @@
       "model": "gpt-6.2-sol",
       "rules_hash": null,
       "sessions": 5,
-      "mature_sessions": 2,
+      "mature_sessions": 5,
       "spend_usd": null,
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0.6,
-      "survival": 0.9968789013732834,
+      "survival": 0.9627617231740775,
       "reverted": 0,
       "rework_human": 0,
-      "surviving_changes": 1.9937578027465668,
+      "surviving_changes": 4.813808615870387,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
