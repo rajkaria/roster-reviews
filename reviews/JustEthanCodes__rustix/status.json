@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261208-001",
+  "job": "disc-20261211-003",
   "repo": "JustEthanCodes/rustix",
   "outcome": "ok",
   "error": null,
-  "run_id": 48082833291,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48082833291",
+  "run_id": 48861115540,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48861115540",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "cf7a8bdcb28b019957aed350c247281f1556ac1d",
+  "target_head": "9f8476cedd50d62644bcd4ced695f3d1df55f3ed",
   "checkpoint_head": null,
-  "started_at": "2026-12-08T14:33:37Z",
-  "finished_at": "2026-12-08T14:34:06Z"
+  "started_at": "2026-12-11T19:43:00Z",
+  "finished_at": "2026-12-11T19:43:28Z"
 }
