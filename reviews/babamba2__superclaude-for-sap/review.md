@@ -1,7 +1,7 @@
 # Review: babamba2/superclaude-for-sap
 
-- Review id: `babamba2__superclaude-for-sap-20261210182352`
-- Created: 2026-12-10T18:23:52.642Z
+- Review id: `babamba2__superclaude-for-sap-20261211194307`
+- Created: 2026-12-11T19:43:07.316Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -17,10 +17,11 @@ No suspect call: no setup has ≥ 8 mature sessions.
 | `1a3f1e9f9aac` | Claude Code · claude-opus-5-5 (rules 09cf05) | 2 | 2 | $25.38 | 95.4% | 0.0% | 0.0% | 100.0% | $13.30 | A |
 | `29f95bf9096c` | Claude Code · claude-opus-5-5 (rules d0c54e) | 2 | 2 | $21.98 | 99.9% | 0.0% | 1.0% | 100.0% | $11.01 | A |
 | `2ab480f03440` | Claude Code · claude-opus-5-5 (rules 11abd9) | 2 | 2 | $5.12 | 98.3% | 0.0% | 0.0% | 100.0% | $2.60 | A |
-| `34178e793e1f` | Claude Code · claude-opus-5-5 (rules 9c3f80) | 1 | 1 | $5.92 | 94.2% | 0.0% | 0.0% | 100.0% | $6.29 | A |
+| `34178e793e1f` | Claude Code · claude-opus-5-5 (rules 9c3f80) | 1 | 1 | $5.92 | 93.5% | 0.0% | 1.1% | 100.0% | $6.34 | A |
 | `35a858eada45` | Claude Code · claude-opus-5-5 (rules 780b79) | 1 | 1 | $28.15 | 89.7% | 0.0% | 0.0% | 100.0% | $31.37 | A |
 | `3a5df6d57f00` | Claude Code · claude-opus-5-5 (rules unknown) | 1 | 1 | $1.82 | 86.9% | 0.0% | 3.0% | 100.0% | $2.09 | A |
 | `3b31141fafbc` | Claude Code · claude-opus-5-5 (rules 82b763) | 2 | 2 | $6.61 | 99.5% | 0.0% | 1.9% | 100.0% | $3.32 | A |
+| `420661d3115a` | Claude Code · claude-sonnet-5-5 (rules 0d0e15) | 1 | 0 | $1.07 | too young | too young | too young | 100.0% | — | A |
 | `4962478318ca` | Claude Code · claude-opus-4-7[1m] | 1 | 1 | unknown (0/1 priced) | 84.1% | 0.0% | 0.0% | 0.0% | — | A |
 | `4a839e7d7075` | Claude Code · claude-opus-5-5 (rules 0e8c56) | 1 | 1 | $15.67 | 99.6% | 0.0% | 0.0% | 100.0% | $15.72 | A |
 | `4ef94cabe7ac` | Claude Code · claude-opus-5-5 (rules 9cf8ef) | 1 | 1 | $54.35 | 91.2% | 0.0% | 0.7% | 100.0% | $59.60 | A |
@@ -36,7 +37,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 | `a374448a951f` | Claude Code · claude-opus-5-5 (rules c0935b) | 2 | 2 | $34.30 | 93.8% | 0.0% | 0.0% | 100.0% | $18.28 | A |
 | `a381cc570203` | Claude Code · claude-opus-4-7 (rules unknown) | 2 | 2 | unknown (0/2 priced) | 50.0% | 0.0% | 0.5% | 50.0% | — | A |
 | `a97033b1fcc6` | Claude Code · claude-opus-5-5 (rules 4814d0) | 1 | 1 | $2.64 | 66.7% | 0.0% | 0.0% | 100.0% | $3.96 | A |
-| `acdcfa809318` | Claude Code · claude-sonnet-5-5 | 1 | 0 | $2.28 | too young | too young | too young | 100.0% | — | A |
+| `acdcfa809318` | Claude Code · claude-sonnet-5-5 (rules 791c42) | 1 | 1 | $2.28 | 0.0% | 0.0% | 0.0% | 100.0% | — | A |
 | `b42e183a7af4` | Claude Code · claude-opus-5-5 (rules 35bedb) | 1 | 1 | $2.87 | 100.0% | 0.0% | 0.0% | 100.0% | $2.87 | A |
 | `b84cde69171a` | Claude Code · claude-opus-4-8[1m] | 1 | 1 | unknown (0/1 priced) | 93.8% | 0.0% | 0.5% | 0.0% | — | A |
 | `c4595f0cb476` | Claude Code · claude-fable-5 | 1 | 1 | unknown (0/1 priced) | 86.3% | 0.0% | 2.4% | 0.0% | — | A |
