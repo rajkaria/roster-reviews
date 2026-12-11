@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261208-013",
+  "job": "disc-20261211-011",
   "repo": "thorgas/Youmotion",
   "outcome": "ok",
   "error": null,
-  "run_id": 48082885457,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48082885457",
+  "run_id": 48861142143,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48861142143",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "be570f7bdc8d6bf5a7b5bc07c7d03982a35a55e1",
+  "target_head": "4debf5978a1d9fbe297a5fb6e740087a00aa4934",
   "checkpoint_head": null,
-  "started_at": "2026-12-08T14:33:53Z",
-  "finished_at": "2026-12-08T14:34:19Z"
+  "started_at": "2026-12-11T19:43:06Z",
+  "finished_at": "2026-12-11T19:43:36Z"
 }

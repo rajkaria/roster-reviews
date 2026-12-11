@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-11T19:43:34.839Z",
+  "generated_at": "2026-12-11T19:43:36.552Z",
   "reviews": [
+    {
+      "repo": "thorgas/Youmotion",
+      "slug": "thorgas__Youmotion",
+      "href": "/r/thorgas/Youmotion",
+      "outcome": "ok",
+      "generated_at": "2026-12-11T19:43:12.103Z",
+      "finished_at": "2026-12-11T19:43:36Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48861142143",
+      "label": "insufficient_data",
+      "sessions": 4,
+      "mature_sessions": 4,
+      "setups": [
+        {
+          "setup_id": "1397f4e990fa",
+          "label": "Codex · gpt-6.1-sol (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-6.1-sol",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.45723684210526316,
+          "surviving_changes": 0.9144736842105263,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "e5bc8d6ee769",
+          "label": "Codex · gpt-6.1-sol (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-6.1-sol",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.9685598377281948,
+          "surviving_changes": 1.9371196754563895,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "dhamnaik-lab/Eod-Charting-Platform",
       "slug": "dhamnaik-lab__Eod-Charting-Platform",
@@ -2628,44 +2666,6 @@
           "spend_usd": null,
           "survival": 0.8787878787878788,
           "surviving_changes": 2.6363636363636362,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "thorgas/Youmotion",
-      "slug": "thorgas__Youmotion",
-      "href": "/r/thorgas/Youmotion",
-      "outcome": "ok",
-      "generated_at": "2026-12-08T14:33:58.100Z",
-      "finished_at": "2026-12-08T14:34:19Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48082885457",
-      "label": "insufficient_data",
-      "sessions": 4,
-      "mature_sessions": 4,
-      "setups": [
-        {
-          "setup_id": "1397f4e990fa",
-          "label": "Codex · gpt-6.1-sol (rules unknown)",
-          "harness": "Codex",
-          "model": "gpt-6.1-sol",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 0.45723684210526316,
-          "surviving_changes": 0.9144736842105263,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "e5bc8d6ee769",
-          "label": "Codex · gpt-6.1-sol (rules unknown)",
-          "harness": "Codex",
-          "model": "gpt-6.1-sol",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 0.9685598377281948,
-          "surviving_changes": 1.9371196754563895,
           "cost_per_surviving_change": null
         }
       ]
