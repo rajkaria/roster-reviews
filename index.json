@@ -1,6 +1,80 @@
 {
-  "generated_at": "2026-12-11T19:43:28.558Z",
+  "generated_at": "2026-12-11T19:43:34.839Z",
   "reviews": [
+    {
+      "repo": "dhamnaik-lab/Eod-Charting-Platform",
+      "slug": "dhamnaik-lab__Eod-Charting-Platform",
+      "href": "/r/dhamnaik-lab/Eod-Charting-Platform",
+      "outcome": "ok",
+      "generated_at": "2026-12-11T19:43:07.843Z",
+      "finished_at": "2026-12-11T19:43:34Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48861128419",
+      "label": "no_suspect",
+      "sessions": 42,
+      "mature_sessions": 42,
+      "setups": [
+        {
+          "setup_id": "25f730b7a487",
+          "label": "Codex · gpt-6-astra (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-6-astra",
+          "sessions": 3,
+          "mature_sessions": 3,
+          "spend_usd": 58.618428,
+          "survival": 0.9513258263712313,
+          "surviving_changes": 2.853977479113694,
+          "cost_per_surviving_change": 20.53920482168767
+        },
+        {
+          "setup_id": "48ebb3a00cb7",
+          "label": "Codex · gpt-6.1-sol (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-6.1-sol",
+          "sessions": 16,
+          "mature_sessions": 16,
+          "spend_usd": null,
+          "survival": 0.6688362452576637,
+          "surviving_changes": 10.70137992412262,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "5dc636f481a1",
+          "label": "Codex · gpt-6.2-sol",
+          "harness": "Codex",
+          "model": "gpt-6.2-sol",
+          "sessions": 11,
+          "mature_sessions": 11,
+          "spend_usd": null,
+          "survival": 0.6617270326572653,
+          "surviving_changes": 7.278997359229918,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "68830acd34e2",
+          "label": "Codex · gpt-6-astra (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-6-astra",
+          "sessions": 3,
+          "mature_sessions": 3,
+          "spend_usd": 72.242956,
+          "survival": 0.6956521739130435,
+          "surviving_changes": 2.0869565217391304,
+          "cost_per_surviving_change": 34.616416416666674
+        },
+        {
+          "setup_id": "963ffd7d7f5f",
+          "label": "Codex · gpt-6.1-sol (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-6.1-sol",
+          "sessions": 9,
+          "mature_sessions": 9,
+          "spend_usd": null,
+          "survival": 0.9480963793386142,
+          "surviving_changes": 8.532867414047528,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "JustEthanCodes/rustix",
       "slug": "JustEthanCodes__rustix",
@@ -7919,44 +7993,6 @@
           "survival": 0.7727272727272728,
           "surviving_changes": 4.636363636363637,
           "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "dhamnaik-lab/Eod-Charting-Platform",
-      "slug": "dhamnaik-lab__Eod-Charting-Platform",
-      "href": "/r/dhamnaik-lab/Eod-Charting-Platform",
-      "outcome": "ok",
-      "generated_at": "2026-11-26T12:43:36.192Z",
-      "finished_at": "2026-11-26T12:43:51Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/45822318724",
-      "label": "no_suspect",
-      "sessions": 19,
-      "mature_sessions": 19,
-      "setups": [
-        {
-          "setup_id": "48ebb3a00cb7",
-          "label": "Codex · gpt-6.1-sol",
-          "harness": "Codex",
-          "model": "gpt-6.1-sol",
-          "sessions": 16,
-          "mature_sessions": 16,
-          "spend_usd": null,
-          "survival": 0.8878370211855222,
-          "surviving_changes": 14.205392338968355,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "68830acd34e2",
-          "label": "Codex · gpt-6-astra",
-          "harness": "Codex",
-          "model": "gpt-6-astra",
-          "sessions": 3,
-          "mature_sessions": 3,
-          "spend_usd": 72.242956,
-          "survival": 0.9371980676328503,
-          "surviving_changes": 2.8115942028985508,
-          "cost_per_surviving_change": 25.694659608247424
         }
       ]
     },
