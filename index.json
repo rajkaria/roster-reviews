@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-12T18:23:33.609Z",
+  "generated_at": "2026-12-12T18:23:44.490Z",
   "reviews": [
+    {
+      "repo": "aqs-devs/eSparkBiz",
+      "slug": "aqs-devs__eSparkBiz",
+      "href": "/r/aqs-devs/eSparkBiz",
+      "outcome": "ok",
+      "generated_at": "2026-12-12T18:23:19.749Z",
+      "finished_at": "2026-12-12T18:23:44Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49009587598",
+      "label": "insufficient_data",
+      "sessions": 6,
+      "mature_sessions": 6,
+      "setups": [
+        {
+          "setup_id": "f5e5e5ebaeae",
+          "label": "Codex · gpt-5.6-luna",
+          "harness": "Codex",
+          "model": "gpt-5.6-luna",
+          "sessions": 6,
+          "mature_sessions": 6,
+          "spend_usd": null,
+          "survival": 0.9824561403508771,
+          "surviving_changes": 5.894736842105263,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "newsdayads/tigeriq-ai-lab",
       "slug": "newsdayads__tigeriq-ai-lab",
