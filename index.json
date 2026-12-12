@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-12T18:23:44.490Z",
+  "generated_at": "2026-12-12T18:23:47.109Z",
   "reviews": [
+    {
+      "repo": "fcitx5-vinput/fcitx5-vinput",
+      "slug": "fcitx5-vinput__fcitx5-vinput",
+      "href": "/r/fcitx5-vinput/fcitx5-vinput",
+      "outcome": "ok",
+      "generated_at": "2026-12-12T18:23:17.579Z",
+      "finished_at": "2026-12-12T18:23:47Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49009583798",
+      "label": "insufficient_data",
+      "sessions": 0,
+      "mature_sessions": 0,
+      "setups": []
+    },
     {
       "repo": "aqs-devs/eSparkBiz",
       "slug": "aqs-devs__eSparkBiz",
@@ -3207,19 +3220,6 @@
           "cost_per_surviving_change": null
         }
       ]
-    },
-    {
-      "repo": "fcitx5-vinput/fcitx5-vinput",
-      "slug": "fcitx5-vinput__fcitx5-vinput",
-      "href": "/r/fcitx5-vinput/fcitx5-vinput",
-      "outcome": "ok",
-      "generated_at": "2026-12-07T13:38:31.235Z",
-      "finished_at": "2026-12-07T13:38:59Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47832749666",
-      "label": "insufficient_data",
-      "sessions": 0,
-      "mature_sessions": 0,
-      "setups": []
     },
     {
       "repo": "greysquirr3l/protocol-droid",

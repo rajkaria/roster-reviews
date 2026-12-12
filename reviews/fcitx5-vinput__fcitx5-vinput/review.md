@@ -1,7 +1,7 @@
 # Review: fcitx5-vinput/fcitx5-vinput
 
-- Review id: `fcitx5-vinput__fcitx5-vinput-20261207133831`
-- Created: 2026-12-07T13:38:31.235Z
+- Review id: `fcitx5-vinput__fcitx5-vinput-20261212182317`
+- Created: 2026-12-12T18:23:17.579Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
