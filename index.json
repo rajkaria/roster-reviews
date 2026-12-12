@@ -1,6 +1,68 @@
 {
-  "generated_at": "2026-12-11T19:43:36.552Z",
+  "generated_at": "2026-12-12T18:23:19.459Z",
   "reviews": [
+    {
+      "repo": "rajatvig/dotfiles",
+      "slug": "rajatvig__dotfiles",
+      "href": "/r/rajatvig/dotfiles",
+      "outcome": "ok",
+      "generated_at": "2026-12-12T18:23:17.330Z",
+      "finished_at": "2026-12-12T18:23:19Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49009585929",
+      "label": "no_suspect",
+      "sessions": 16,
+      "mature_sessions": 13,
+      "setups": [
+        {
+          "setup_id": "0894fa896d2c",
+          "label": "Claude Code · claude-fable-5-2 (rules 073509)",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-2",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.9,
+          "surviving_changes": 1.8,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "9c1e2c07abb1",
+          "label": "Claude Code · claude-fable-5-2 (rules e3b0c4)",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-2",
+          "sessions": 12,
+          "mature_sessions": 9,
+          "spend_usd": null,
+          "survival": 0.872180088071561,
+          "surviving_changes": 7.849620792644049,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "c0e52d1377ae",
+          "label": "Claude Code · claude-fable-5-2 (rules f12f95)",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-2",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "cadaacfff36d",
+          "label": "Claude Code · claude-fable-5-1",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-1",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.9303030303030303,
+          "surviving_changes": 0.9303030303030303,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "thorgas/Youmotion",
       "slug": "thorgas__Youmotion",
