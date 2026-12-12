@@ -1,8 +1,8 @@
 {
-  "id": "feniix__pi-extensions-20261114103349",
+  "id": "feniix__pi-extensions-20261212182321",
   "repo": "feniix/pi-extensions",
-  "created_at": "2026-11-14T10:33:49.227Z",
-  "generated_at": "2026-11-14T10:33:49.227Z",
+  "created_at": "2026-12-12T18:23:21.542Z",
+  "generated_at": "2026-12-12T18:23:21.542Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -36,10 +36,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0.4,
-      "survival": 0.7621706728246037,
+      "survival": 0.7452713341030754,
       "reverted": 0,
-      "rework_human": 0.028533315355401247,
-      "surviving_changes": 3.8108533641230187,
+      "rework_human": 0.05735871218079806,
+      "surviving_changes": 3.7263566705153774,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
