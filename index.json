@@ -1,6 +1,92 @@
 {
-  "generated_at": "2026-12-12T18:23:25.798Z",
+  "generated_at": "2026-12-12T18:23:27.828Z",
   "reviews": [
+    {
+      "repo": "basher83/mothership-gitops",
+      "slug": "basher83__mothership-gitops",
+      "href": "/r/basher83/mothership-gitops",
+      "outcome": "ok",
+      "generated_at": "2026-12-12T18:23:19.010Z",
+      "finished_at": "2026-12-12T18:23:27Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49009589369",
+      "label": "insufficient_data",
+      "sessions": 10,
+      "mature_sessions": 9,
+      "setups": [
+        {
+          "setup_id": "13c50cfb184d",
+          "label": "Claude Code · claude-opus-5-5 (rules e3b0c4)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 5,
+          "mature_sessions": 4,
+          "spend_usd": 24.4398898,
+          "survival": 0.8611111111111112,
+          "surviving_changes": 3.4444444444444446,
+          "cost_per_surviving_change": 6.5997504
+        },
+        {
+          "setup_id": "6f06b406f813",
+          "label": "Codex · gpt-6.1-sol",
+          "harness": "Codex",
+          "model": "gpt-6.1-sol",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "8a9c8f4738c1",
+          "label": "Claude Code · claude-opus-5-5 (rules 24c050)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": 1.5114619999999999,
+          "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "9c1e2c07abb1",
+          "label": "Claude Code · claude-fable-5-2",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-2",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.021760633036597428,
+          "surviving_changes": 0.021760633036597428,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "ea17200c83a3",
+          "label": "Pi · claude-opus-5-5",
+          "harness": "Pi",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": 1.8973938000000001,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": 1.8973938000000001
+        },
+        {
+          "setup_id": "f30a8fb79354",
+          "label": "Codex · gpt-5.6-sol",
+          "harness": "Codex",
+          "model": "gpt-5.6-sol",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "basher83/Zammad-MCP",
       "slug": "basher83__Zammad-MCP",
@@ -1328,92 +1414,6 @@
           "survival": 0.7244897959183674,
           "surviving_changes": 0.7244897959183674,
           "cost_per_surviving_change": 2.3235559830985912
-        }
-      ]
-    },
-    {
-      "repo": "basher83/mothership-gitops",
-      "slug": "basher83__mothership-gitops",
-      "href": "/r/basher83/mothership-gitops",
-      "outcome": "ok",
-      "generated_at": "2026-12-11T19:43:00.764Z",
-      "finished_at": "2026-12-11T19:43:05Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48861109030",
-      "label": "insufficient_data",
-      "sessions": 10,
-      "mature_sessions": 7,
-      "setups": [
-        {
-          "setup_id": "13c50cfb184d",
-          "label": "Claude Code · claude-opus-5-5 (rules e3b0c4)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 5,
-          "mature_sessions": 2,
-          "spend_usd": 24.4398898,
-          "survival": 1,
-          "surviving_changes": 2,
-          "cost_per_surviving_change": 2.2278255
-        },
-        {
-          "setup_id": "6f06b406f813",
-          "label": "Codex · gpt-6.1-sol",
-          "harness": "Codex",
-          "model": "gpt-6.1-sol",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "8a9c8f4738c1",
-          "label": "Claude Code · claude-opus-5-5 (rules 24c050)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": 1.5114619999999999,
-          "survival": 0,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "9c1e2c07abb1",
-          "label": "Claude Code · claude-fable-5-2",
-          "harness": "Claude Code",
-          "model": "claude-fable-5-2",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0.021760633036597428,
-          "surviving_changes": 0.021760633036597428,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "ea17200c83a3",
-          "label": "Pi · claude-opus-5-5",
-          "harness": "Pi",
-          "model": "claude-opus-5-5",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": 1.8973938000000001,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": 1.8973938000000001
-        },
-        {
-          "setup_id": "f30a8fb79354",
-          "label": "Codex · gpt-5.6-sol",
-          "harness": "Codex",
-          "model": "gpt-5.6-sol",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": null
         }
       ]
     },
