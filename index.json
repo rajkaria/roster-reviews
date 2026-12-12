@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-12T18:23:21.676Z",
+  "generated_at": "2026-12-12T18:23:23.243Z",
   "reviews": [
+    {
+      "repo": "jai-dewani/aiwritesblogs",
+      "slug": "jai-dewani__aiwritesblogs",
+      "href": "/r/jai-dewani/aiwritesblogs",
+      "outcome": "ok",
+      "generated_at": "2026-12-12T18:23:21.880Z",
+      "finished_at": "2026-12-12T18:23:23Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49009596556",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 2,
+      "setups": [
+        {
+          "setup_id": "66e99877fde1",
+          "label": "Antigravity · unknown",
+          "harness": "Antigravity",
+          "model": "unknown",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 2,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "BbrSofiane/sof-pi",
       "slug": "BbrSofiane__sof-pi",
@@ -948,32 +974,6 @@
           "survival": 0.89375,
           "surviving_changes": 0.89375,
           "cost_per_surviving_change": 6.162087832167832
-        }
-      ]
-    },
-    {
-      "repo": "jai-dewani/aiwritesblogs",
-      "slug": "jai-dewani__aiwritesblogs",
-      "href": "/r/jai-dewani/aiwritesblogs",
-      "outcome": "ok",
-      "generated_at": "2026-12-11T19:43:09.810Z",
-      "finished_at": "2026-12-11T19:43:15Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48861138931",
-      "label": "insufficient_data",
-      "sessions": 2,
-      "mature_sessions": 2,
-      "setups": [
-        {
-          "setup_id": "66e99877fde1",
-          "label": "Antigravity · unknown",
-          "harness": "Antigravity",
-          "model": "unknown",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 2,
-          "cost_per_surviving_change": null
         }
       ]
     },
