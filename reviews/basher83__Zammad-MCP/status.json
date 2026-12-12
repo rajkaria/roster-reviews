@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261211-009",
+  "job": "disc-20261212-007",
   "repo": "basher83/Zammad-MCP",
   "outcome": "ok",
   "error": null,
-  "run_id": 48861135825,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48861135825",
+  "run_id": 49009592922,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49009592922",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "7572872cf2d6352cab956da8f5f9ab195fe9451c",
+  "target_head": "f6e13f414bcc98e17dd6ef26d0994a2663872679",
   "checkpoint_head": null,
-  "started_at": "2026-12-11T19:43:05Z",
-  "finished_at": "2026-12-11T19:43:18Z"
+  "started_at": "2026-12-12T18:23:18Z",
+  "finished_at": "2026-12-12T18:23:25Z"
 }
