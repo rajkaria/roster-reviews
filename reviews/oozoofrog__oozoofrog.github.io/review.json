@@ -1,8 +1,8 @@
 {
-  "id": "oozoofrog__oozoofrog.github.io-20261211194300",
+  "id": "oozoofrog__oozoofrog.github.io-20261213175425",
   "repo": "oozoofrog/oozoofrog.github.io",
-  "created_at": "2026-12-11T19:43:00.846Z",
-  "generated_at": "2026-12-11T19:43:00.846Z",
+  "created_at": "2026-12-13T17:54:25.045Z",
+  "generated_at": "2026-12-13T17:54:25.045Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -78,6 +78,25 @@
       "reverted": 0,
       "rework_human": 0.06250905495439735,
       "surviving_changes": 3.3720548348859167,
+      "cost_per_surviving_change": null,
+      "evidence_level": "A"
+    },
+    {
+      "setup_id": "f91ddd9ce9fa",
+      "label": "Claude Code · claude-sonnet-5-5 (rules 01eb13)",
+      "harness": "Claude Code",
+      "model": "claude-sonnet-5-5",
+      "rules_hash": "01eb13a2579de3246f9ff1c90099c3c517367a9a604e7749c4896ca6fb59c12f",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "spend_usd": 0.4011035,
+      "priced_sessions": 2,
+      "spend_lower_bound": false,
+      "unattended": 0,
+      "survival": null,
+      "reverted": null,
+      "rework_human": null,
+      "surviving_changes": 0,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
