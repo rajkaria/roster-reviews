@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261127-009",
+  "job": "disc-20261213-009",
   "repo": "lcv-leo/lcv-leo",
   "outcome": "ok",
   "error": null,
-  "run_id": 45999451902,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/45999451902",
+  "run_id": 49143380003,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49143380003",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "011437cca48b978ee6c728004db318784a4d6dfd",
+  "target_head": "a5f27ebf4a32107771ed76a5253f62fce0a17193",
   "checkpoint_head": null,
-  "started_at": "2026-11-27T12:32:17Z",
-  "finished_at": "2026-11-27T12:32:37Z"
+  "started_at": "2026-12-13T17:54:27Z",
+  "finished_at": "2026-12-13T17:55:03Z"
 }

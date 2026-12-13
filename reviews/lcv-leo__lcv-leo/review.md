@@ -1,7 +1,7 @@
 # Review: lcv-leo/lcv-leo
 
-- Review id: `lcv-leo__lcv-leo-20261127123227`
-- Created: 2026-11-27T12:32:27.384Z
+- Review id: `lcv-leo__lcv-leo-20261213175436`
+- Created: 2026-12-13T17:54:36.533Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -13,10 +13,11 @@ No suspect call: no setup has ≥ 8 mature sessions.
 
 | Setup | Harness · model | Sessions | Mature | Spend | Survival | Reverted | Rework (human) | Unattended | $/surviving change | Evidence |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
+| `03d2e6d0ff58` | Codex · gpt-6.2-sol (rules unknown) | 1 | 0 | unknown (0/1 priced) | too young | too young | too young | 100.0% | — | A |
 | `06f16daa03a5` | Claude Code · claude-opus-5-5 (rules 1d72cc) | 1 | 0 | $0.65 | too young | too young | too young | 100.0% | — | A |
 | `0e3b48380496` | Claude Code · claude-opus-5-5 (rules a536eb) | 1 | 0 | $0.70 | too young | too young | too young | 100.0% | — | A |
-| `13c50cfb184d` | Claude Code · claude-opus-5-5 (rules e3b0c4) | 6 | 5 | $5.76 | 86.4% | 20.0% | 0.0% | 83.3% | $1.15 | A |
-| `14a672a2528c` | Codex · gpt-6.2-sol | 2 | 0 | unknown (0/2 priced) | too young | too young | too young | 50.0% | — | A |
+| `13c50cfb184d` | Claude Code · claude-opus-5-5 (rules e3b0c4) | 7 | 6 | $6.83 | 88.6% | 16.7% | 0.0% | 85.7% | $1.08 | A |
+| `14a672a2528c` | Codex · gpt-6.2-sol (rules unknown) | 2 | 2 | unknown (0/2 priced) | 83.3% | 0.0% | 0.0% | 50.0% | — | A |
 | `21e4552c32a6` | Codex · gpt-5.6-sol | 1 | 1 | unknown (0/1 priced) | 60.0% | 0.0% | 16.7% | 100.0% | — | A |
 | `22787b14ed51` | Claude Code · claude-mythos-5-1 (rules 165031) | 1 | 0 | unknown (0/1 priced) | too young | too young | too young | 100.0% | — | A |
 | `23446a499bfa` | Claude Code · claude-opus-5-5 (rules 99109c) | 1 | 0 | $0.80 | too young | too young | too young | 100.0% | — | A |
@@ -66,11 +67,12 @@ No suspect call: no setup has ≥ 8 mature sessions.
 | `e711bc34b025` | Claude Code · claude-opus-5-5 (rules 2c0f4f) | 1 | 0 | $0.56 | too young | too young | too young | 100.0% | — | A |
 | `e8ff1b2b00a7` | Claude Code · claude-opus-5-5 (rules 0339c1) | 1 | 0 | $0.75 | too young | too young | too young | 100.0% | — | A |
 | `f107b28f6467` | Claude Code · claude-opus-5-5 (rules dcfa01) | 1 | 0 | $0.57 | too young | too young | too young | 100.0% | — | A |
+| `f8ddf7a5c540` | Codex · gpt-6.2-sol (rules unknown) | 1 | 0 | unknown (0/1 priced) | too young | too young | too young | 0.0% | — | A |
 | `f9b77224e479` | Claude Code · claude-opus-5-5 (rules 1b24d3) | 1 | 0 | $0.66 | too young | too young | too young | 100.0% | — | A |
 
 ## Notes
 
-- 63 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
-- 26 sessions have no price (unknown model, or a price that depends on prompt size)
-- 10 sessions have no setup because their rules hash is unknown
+- 65 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
+- 30 sessions have no price (unknown model, or a price that depends on prompt size)
+- 12 sessions have no setup because their rules hash is unknown
 - suspect call: no setup has ≥ 8 mature sessions
