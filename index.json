@@ -1,6 +1,92 @@
 {
-  "generated_at": "2026-12-13T17:54:42.925Z",
+  "generated_at": "2026-12-13T17:54:44.577Z",
   "reviews": [
+    {
+      "repo": "newsdayads/tigeriq-ai-lab",
+      "slug": "newsdayads__tigeriq-ai-lab",
+      "href": "/r/newsdayads/tigeriq-ai-lab",
+      "outcome": "ok",
+      "generated_at": "2026-12-13T17:54:37.845Z",
+      "finished_at": "2026-12-13T17:54:44Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49143387274",
+      "label": "insufficient_data",
+      "sessions": 14,
+      "mature_sessions": 14,
+      "setups": [
+        {
+          "setup_id": "100a0aafe8b8",
+          "label": "Codex · gpt-5.6-luna",
+          "harness": "Codex",
+          "model": "gpt-5.6-luna",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.9762594093804284,
+          "surviving_changes": 0.9762594093804284,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "188a15f2d8d2",
+          "label": "Antigravity · gemini-3.8-flash-medium",
+          "harness": "Antigravity",
+          "model": "gemini-3.8-flash-medium",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.4881297046902142,
+          "surviving_changes": 0.9762594093804284,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "666cd8454e2c",
+          "label": "Antigravity · gemini-4-hydrogen-medium (rules unknown)",
+          "harness": "Antigravity",
+          "model": "gemini-4-hydrogen-medium",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.481981981981982,
+          "surviving_changes": 0.963963963963964,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "6ffc187c8796",
+          "label": "Antigravity · gemini-3.8-flash-tiered",
+          "harness": "Antigravity",
+          "model": "gemini-3.8-flash-tiered",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.9762594093804284,
+          "surviving_changes": 0.9762594093804284,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "ec0ecb18892a",
+          "label": "Codex · gpt-6.2-sol",
+          "harness": "Codex",
+          "model": "gpt-6.2-sol",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.9983108108108109,
+          "surviving_changes": 0.9983108108108109,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "fba8e2780630",
+          "label": "Antigravity · gemini-4-hydrogen-medium (rules unknown)",
+          "harness": "Antigravity",
+          "model": "gemini-4-hydrogen-medium",
+          "sessions": 7,
+          "mature_sessions": 7,
+          "spend_usd": null,
+          "survival": 0.14261583011583012,
+          "surviving_changes": 0.9983108108108109,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "salim-b/home-assistant-apps-salim",
       "slug": "salim-b__home-assistant-apps-salim",
@@ -496,92 +582,6 @@
           "spend_usd": null,
           "survival": 0.9824561403508771,
           "surviving_changes": 5.894736842105263,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "newsdayads/tigeriq-ai-lab",
-      "slug": "newsdayads__tigeriq-ai-lab",
-      "href": "/r/newsdayads/tigeriq-ai-lab",
-      "outcome": "ok",
-      "generated_at": "2026-12-12T18:23:14.689Z",
-      "finished_at": "2026-12-12T18:23:33Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49009581601",
-      "label": "insufficient_data",
-      "sessions": 14,
-      "mature_sessions": 14,
-      "setups": [
-        {
-          "setup_id": "100a0aafe8b8",
-          "label": "Codex · gpt-5.6-luna",
-          "harness": "Codex",
-          "model": "gpt-5.6-luna",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0.9762594093804284,
-          "surviving_changes": 0.9762594093804284,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "188a15f2d8d2",
-          "label": "Antigravity · gemini-3.8-flash-medium",
-          "harness": "Antigravity",
-          "model": "gemini-3.8-flash-medium",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 0.4881297046902142,
-          "surviving_changes": 0.9762594093804284,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "666cd8454e2c",
-          "label": "Antigravity · gemini-4-hydrogen-medium (rules unknown)",
-          "harness": "Antigravity",
-          "model": "gemini-4-hydrogen-medium",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 0.481981981981982,
-          "surviving_changes": 0.963963963963964,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "6ffc187c8796",
-          "label": "Antigravity · gemini-3.8-flash-tiered",
-          "harness": "Antigravity",
-          "model": "gemini-3.8-flash-tiered",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0.9762594093804284,
-          "surviving_changes": 0.9762594093804284,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "ec0ecb18892a",
-          "label": "Codex · gpt-6.2-sol",
-          "harness": "Codex",
-          "model": "gpt-6.2-sol",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0.9983108108108109,
-          "surviving_changes": 0.9983108108108109,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "fba8e2780630",
-          "label": "Antigravity · gemini-4-hydrogen-medium (rules unknown)",
-          "harness": "Antigravity",
-          "model": "gemini-4-hydrogen-medium",
-          "sessions": 7,
-          "mature_sessions": 7,
-          "spend_usd": null,
-          "survival": 0.14261583011583012,
-          "surviving_changes": 0.9983108108108109,
           "cost_per_surviving_change": null
         }
       ]
