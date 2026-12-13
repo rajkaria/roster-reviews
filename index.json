@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-13T17:54:34.665Z",
+  "generated_at": "2026-12-13T17:54:36.540Z",
   "reviews": [
+    {
+      "repo": "NIKU-SINGH/personal-blog",
+      "slug": "NIKU-SINGH__personal-blog",
+      "href": "/r/NIKU-SINGH/personal-blog",
+      "outcome": "ok",
+      "generated_at": "2026-12-13T17:54:31.563Z",
+      "finished_at": "2026-12-13T17:54:36Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49143370479",
+      "label": "insufficient_data",
+      "sessions": 3,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "518d4e106433",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 3,
+          "mature_sessions": 0,
+          "spend_usd": 11.2050062,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "LCV-Ideas-Software/.github",
       "slug": "LCV-Ideas-Software__.github",
