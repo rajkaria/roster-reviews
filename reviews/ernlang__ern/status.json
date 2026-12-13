@@ -1,0 +1,13 @@
+{
+  "job": "disc-20261213-010",
+  "repo": "ernlang/ern",
+  "outcome": "ok",
+  "error": null,
+  "run_id": 49143381748,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49143381748",
+  "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
+  "target_head": "4a820ca9a164e69fc21ccc79e277181558f0543b",
+  "checkpoint_head": null,
+  "started_at": "2026-12-13T17:54:26Z",
+  "finished_at": "2026-12-13T18:00:42Z"
+}

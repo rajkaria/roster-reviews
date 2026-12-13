@@ -1,6 +1,68 @@
 {
-  "generated_at": "2026-12-13T17:56:55.905Z",
+  "generated_at": "2026-12-13T18:00:42.322Z",
   "reviews": [
+    {
+      "repo": "ernlang/ern",
+      "slug": "ernlang__ern",
+      "href": "/r/ernlang/ern",
+      "outcome": "ok",
+      "generated_at": "2026-12-13T17:54:30.558Z",
+      "finished_at": "2026-12-13T18:00:42Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49143381748",
+      "label": "insufficient_data",
+      "sessions": 9,
+      "mature_sessions": 1,
+      "setups": [
+        {
+          "setup_id": "75a0357edf5b",
+          "label": "Claude Code · claude-sonnet-5-5",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 0,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "da4c721555cf",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 5,
+          "mature_sessions": 0,
+          "spend_usd": 417.93910220000004,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "f91605ca8f2c",
+          "label": "Claude Code · claude-fable-5-1",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-1",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "ff8009d05c01",
+          "label": "Claude Code · claude-fable-5-2",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-2",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "elviskahoro/mojo-tui",
       "slug": "elviskahoro__mojo-tui",
