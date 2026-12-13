@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261210-001",
+  "job": "disc-20261213-012",
   "repo": "elviskahoro/mojo-tui",
   "outcome": "ok",
   "error": null,
-  "run_id": 48615632282,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48615632282",
+  "run_id": 49143385473,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49143385473",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "931b80779797271d006cfe509abc701254227a6f",
+  "target_head": "f32c01dd13d32268290b8b15c5b7db956642da1d",
   "checkpoint_head": null,
-  "started_at": "2026-12-10T18:23:37Z",
-  "finished_at": "2026-12-10T18:25:33Z"
+  "started_at": "2026-12-13T17:54:29Z",
+  "finished_at": "2026-12-13T17:56:55Z"
 }

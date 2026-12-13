@@ -1,8 +1,8 @@
 {
-  "id": "elviskahoro__mojo-tui-20261210182341",
+  "id": "elviskahoro__mojo-tui-20261213175435",
   "repo": "elviskahoro/mojo-tui",
-  "created_at": "2026-12-10T18:23:41.854Z",
-  "generated_at": "2026-12-10T18:23:41.854Z",
+  "created_at": "2026-12-13T17:54:35.336Z",
+  "generated_at": "2026-12-13T17:54:35.336Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -158,6 +158,25 @@
       "evidence_level": "A"
     },
     {
+      "setup_id": "b5c7141db331",
+      "label": "Claude Code · claude-sonnet-5-5 (rules 3e59a0)",
+      "harness": "Claude Code",
+      "model": "claude-sonnet-5-5",
+      "rules_hash": "3e59a0aa2c1830042cef4f3267f929d755f98c252d4d94b842f2394d16b326c1",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "spend_usd": 0.0742767,
+      "priced_sessions": 1,
+      "spend_lower_bound": false,
+      "unattended": 1,
+      "survival": null,
+      "reverted": null,
+      "rework_human": null,
+      "surviving_changes": 0,
+      "cost_per_surviving_change": null,
+      "evidence_level": "A"
+    },
+    {
       "setup_id": "bc46aec6f3d6",
       "label": "Claude Code · claude-sonnet-5-5 (rules 207494)",
       "harness": "Claude Code",
@@ -184,7 +203,7 @@
       "rules_hash": "1401641352e1aa7ac6a1ccc6c3e1eb0bee41fde31c9d9d44a938898a450b1f69",
       "sessions": 4,
       "mature_sessions": 4,
-      "spend_usd": 169.48444730000003,
+      "spend_usd": 171.65537750000001,
       "priced_sessions": 4,
       "spend_lower_bound": false,
       "unattended": 0,
@@ -192,16 +211,16 @@
       "reverted": 0,
       "rework_human": 0,
       "surviving_changes": 1.9419795221843004,
-      "cost_per_surviving_change": 87.27406512987699,
+      "cost_per_surviving_change": 88.39196064586996,
       "evidence_level": "A"
     }
   ],
   "label": "no_suspect",
   "suspect": null,
-  "odds_ratio": 0.5061019382627423,
+  "odds_ratio": 0.516250361654933,
   "ci95": [
-    0.0471958294418869,
-    5.427156910732835
+    0.04826016332262352,
+    5.522452009272663
   ],
   "p_value": 1,
   "evidence_level": "A"
