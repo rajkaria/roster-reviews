@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-12T18:23:52.557Z",
+  "generated_at": "2026-12-13T17:54:26.074Z",
   "reviews": [
+    {
+      "repo": "QiuYi111/soulstealer",
+      "slug": "QiuYi111__soulstealer",
+      "href": "/r/QiuYi111/soulstealer",
+      "outcome": "ok",
+      "generated_at": "2026-12-13T17:54:22.809Z",
+      "finished_at": "2026-12-13T17:54:26Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49143368592",
+      "label": "insufficient_data",
+      "sessions": 18,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "747be449c680",
+          "label": "Antigravity · unknown",
+          "harness": "Antigravity",
+          "model": "unknown",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "a378d454389d",
+          "label": "Antigravity · gemini-4-hydrogen-tiered-high",
+          "harness": "Antigravity",
+          "model": "gemini-4-hydrogen-tiered-high",
+          "sessions": 17,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "feniix/pi-extensions",
       "slug": "feniix__pi-extensions",

@@ -1,0 +1,13 @@
+{
+  "job": "disc-20261213-003",
+  "repo": "QiuYi111/soulstealer",
+  "outcome": "ok",
+  "error": null,
+  "run_id": 49143368592,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49143368592",
+  "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
+  "target_head": "c28a98f62536faa1dc272acdec030710d4500bd1",
+  "checkpoint_head": null,
+  "started_at": "2026-12-13T17:54:19Z",
+  "finished_at": "2026-12-13T17:54:26Z"
+}
