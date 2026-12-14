@@ -1,7 +1,7 @@
 # Review: amjadsaadeh/doorbell-detector
 
-- Review id: `amjadsaadeh__doorbell-detector-20261209165423`
-- Created: 2026-12-09T16:54:23.420Z
+- Review id: `amjadsaadeh__doorbell-detector-20261214192800`
+- Created: 2026-12-14T19:28:00.784Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
