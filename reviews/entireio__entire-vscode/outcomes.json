@@ -8,7 +8,31 @@
     "rework_agent": null,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": 0,
+    "difficulty": -0.9929528354203101,
     "tercile": 1
+  },
+  {
+    "session_id": "105d1dcd-1b59-46e6-881c-455700482a5e",
+    "status": "too_young",
+    "survival": null,
+    "reverted": null,
+    "rework_human": null,
+    "rework_agent": null,
+    "unattended": false,
+    "tests_at_commit": null,
+    "difficulty": 0.8173877189669618,
+    "tercile": 3
+  },
+  {
+    "session_id": "950dd9df-965d-4348-920f-3c33fcf5f47c",
+    "status": "too_young",
+    "survival": null,
+    "reverted": null,
+    "rework_human": null,
+    "rework_agent": null,
+    "unattended": false,
+    "tests_at_commit": null,
+    "difficulty": 0.1755651164533485,
+    "tercile": 2
   }
 ]
