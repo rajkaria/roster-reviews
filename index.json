@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-15T23:16:59.336Z",
+  "generated_at": "2026-12-15T23:17:01.394Z",
   "reviews": [
+    {
+      "repo": "ashwini-anantharaman/hackathonagentic",
+      "slug": "ashwini-anantharaman__hackathonagentic",
+      "href": "/r/ashwini-anantharaman/hackathonagentic",
+      "outcome": "ok",
+      "generated_at": "2026-12-15T23:16:46.337Z",
+      "finished_at": "2026-12-15T23:17:01Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49672067471",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "13c50cfb184d",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 0.341716,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "trisha-rajesh/WhyGate",
       "slug": "trisha-rajesh__WhyGate",
