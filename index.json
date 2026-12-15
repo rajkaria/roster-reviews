@@ -1,6 +1,56 @@
 {
-  "generated_at": "2026-12-15T23:16:53.081Z",
+  "generated_at": "2026-12-15T23:16:55.401Z",
   "reviews": [
+    {
+      "repo": "doanh280605/agentic-ai-hackathon-2.0",
+      "slug": "doanh280605__agentic-ai-hackathon-2.0",
+      "href": "/r/doanh280605/agentic-ai-hackathon-2.0",
+      "outcome": "ok",
+      "generated_at": "2026-12-15T23:16:51.734Z",
+      "finished_at": "2026-12-15T23:16:55Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49672072887",
+      "label": "insufficient_data",
+      "sessions": 3,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "2b77a7e17ad5",
+          "label": "Codex · gpt-6.2-sol (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-6.2-sol",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "be0cee83222c",
+          "label": "Codex · gpt-6.2-sol (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-6.2-sol",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "c6986f8f0be4",
+          "label": "Codex · gpt-6.2-sol (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-6.2-sol",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "Krishnan-govindan/agentact",
       "slug": "Krishnan-govindan__agentact",
