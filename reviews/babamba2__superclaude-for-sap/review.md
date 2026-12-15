@@ -1,7 +1,7 @@
 # Review: babamba2/superclaude-for-sap
 
-- Review id: `babamba2__superclaude-for-sap-20261214192755`
-- Created: 2026-12-14T19:27:55.063Z
+- Review id: `babamba2__superclaude-for-sap-20261215231703`
+- Created: 2026-12-15T23:17:03.082Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -21,7 +21,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 | `35a858eada45` | Claude Code · claude-opus-5-5 (rules 780b79) | 1 | 1 | $28.15 | 89.7% | 0.0% | 0.0% | 100.0% | $31.37 | A |
 | `3a5df6d57f00` | Claude Code · claude-opus-5-5 (rules unknown) | 1 | 1 | $1.82 | 86.9% | 0.0% | 3.0% | 100.0% | $2.09 | A |
 | `3b31141fafbc` | Claude Code · claude-opus-5-5 (rules 82b763) | 2 | 2 | $6.61 | 99.5% | 0.0% | 1.9% | 100.0% | $3.32 | A |
-| `420661d3115a` | Claude Code · claude-sonnet-5-5 (rules 0d0e15) | 2 | 1 | $5.51 | 99.9% | 0.0% | 0.0% | 100.0% | $1.07 | A |
+| `420661d3115a` | Claude Code · claude-sonnet-5-5 (rules 0d0e15) | 2 | 2 | $5.51 | 100.0% | 0.0% | 0.2% | 100.0% | $2.76 | A |
 | `4962478318ca` | Claude Code · claude-opus-4-7[1m] | 1 | 1 | unknown (0/1 priced) | 84.1% | 0.0% | 0.0% | 0.0% | — | A |
 | `4a839e7d7075` | Claude Code · claude-opus-5-5 (rules 0e8c56) | 1 | 1 | $15.67 | 99.6% | 0.0% | 0.0% | 100.0% | $15.72 | A |
 | `4ef94cabe7ac` | Claude Code · claude-opus-5-5 (rules 9cf8ef) | 1 | 1 | $54.35 | 91.2% | 0.0% | 0.7% | 100.0% | $59.60 | A |
@@ -30,7 +30,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 | `55a3daeeee65` | Claude Code · claude-opus-5-5 (rules unknown) | 3 | 3 | $17.71 | 65.8% | 0.0% | 0.0% | 100.0% | $8.97 | A |
 | `575f72e67eeb` | Claude Code · claude-opus-5-5 (rules unknown) | 1 | 1 | $0.70 | 71.4% | 0.0% | 0.0% | 100.0% | $0.98 | A |
 | `713ed3781fc7` | Claude Code · claude-opus-4-7 (rules unknown) | 6 | 5 | unknown (0/6 priced) | 69.5% | 0.0% | 0.1% | 66.7% | — | A |
-| `76f417339151` | Claude Code · claude-sonnet-5-5 (rules f91632) | 1 | 0 | $1.99 | too young | too young | too young | 100.0% | — | A |
+| `76f417339151` | Claude Code · claude-sonnet-5-5 (rules f91632) | 1 | 1 | $1.99 | 99.6% | 0.0% | 0.0% | 100.0% | $2.00 | A |
 | `8495ae0a71ee` | Claude Code · claude-opus-5-5 (rules 6ccb7e) | 1 | 1 | $44.22 | 98.7% | 0.0% | 0.0% | 100.0% | $44.83 | A |
 | `8953ffd51a6a` | Claude Code · claude-opus-5-5 (rules 5848dd) | 1 | 1 | $2.68 | 99.8% | 0.0% | 2.1% | 100.0% | $2.69 | A |
 | `8c3e2dca1abe` | Claude Code · claude-opus-5-5 (rules abe441) | 1 | 1 | $83.00 | 37.5% | 0.0% | 0.0% | 100.0% | $221.33 | A |
@@ -55,7 +55,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 
 ## Notes
 
-- 7 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
+- 5 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
 - 16 sessions have no price (unknown model, or a price that depends on prompt size)
 - 4 sessions have no setup because their rules hash is unknown
 - suspect call: no setup has ≥ 8 mature sessions
