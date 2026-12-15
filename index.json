@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-15T23:17:03.364Z",
+  "generated_at": "2026-12-15T23:17:04.718Z",
   "reviews": [
+    {
+      "repo": "roysomu/agent_hackathon",
+      "slug": "roysomu__agent_hackathon",
+      "href": "/r/roysomu/agent_hackathon",
+      "outcome": "ok",
+      "generated_at": "2026-12-15T23:16:58.885Z",
+      "finished_at": "2026-12-15T23:17:04Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49672099665",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "005249a7e18f",
+          "label": "Antigravity · gemini-4-neon-medium",
+          "harness": "Antigravity",
+          "model": "gemini-4-neon-medium",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "66e99877fde1",
+          "label": "Antigravity · unknown",
+          "harness": "Antigravity",
+          "model": "unknown",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "aymanfouad22/ai-in-the-loop",
       "slug": "aymanfouad22__ai-in-the-loop",
