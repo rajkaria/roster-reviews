@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-15T23:17:06.912Z",
+  "generated_at": "2026-12-15T23:17:08.782Z",
   "reviews": [
+    {
+      "repo": "Bhargavaabhinav05/bms-pickup-agent",
+      "slug": "Bhargavaabhinav05__bms-pickup-agent",
+      "href": "/r/Bhargavaabhinav05/bms-pickup-agent",
+      "outcome": "ok",
+      "generated_at": "2026-12-15T23:17:07.223Z",
+      "finished_at": "2026-12-15T23:17:08Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49672106119",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "2b77a7e17ad5",
+          "label": "Codex · gpt-6.2-sol",
+          "harness": "Codex",
+          "model": "gpt-6.2-sol",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "CherishtheK/DemoDirector",
       "slug": "CherishtheK__DemoDirector",
