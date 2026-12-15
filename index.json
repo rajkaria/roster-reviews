@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-15T23:16:55.401Z",
+  "generated_at": "2026-12-15T23:16:57.460Z",
   "reviews": [
+    {
+      "repo": "katherinew793/Agentic2.0",
+      "slug": "katherinew793__Agentic2.0",
+      "href": "/r/katherinew793/Agentic2.0",
+      "outcome": "ok",
+      "generated_at": "2026-12-15T23:16:55.825Z",
+      "finished_at": "2026-12-15T23:16:57Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49672075804",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "518d4e106433",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 11.141261400000001,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "doanh280605/agentic-ai-hackathon-2.0",
       "slug": "doanh280605__agentic-ai-hackathon-2.0",
