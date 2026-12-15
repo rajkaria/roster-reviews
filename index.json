@@ -1,6 +1,68 @@
 {
-  "generated_at": "2026-12-15T23:16:45.999Z",
+  "generated_at": "2026-12-15T23:16:48.273Z",
   "reviews": [
+    {
+      "repo": "viyandabke/BJVTemp",
+      "slug": "viyandabke__BJVTemp",
+      "href": "/r/viyandabke/BJVTemp",
+      "outcome": "ok",
+      "generated_at": "2026-12-15T23:16:40.375Z",
+      "finished_at": "2026-12-15T23:16:48Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49672046260",
+      "label": "insufficient_data",
+      "sessions": 18,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "13c50cfb184d",
+          "label": "Claude Code · claude-opus-5-5 (rules e3b0c4)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 9,
+          "mature_sessions": 0,
+          "spend_usd": 35.9391596,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "8063074533e1",
+          "label": "Codex · gpt-5.6-sol",
+          "harness": "Codex",
+          "model": "gpt-5.6-sol",
+          "sessions": 7,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "89dc08f61452",
+          "label": "Claude Code · claude-opus-5-5 (rules unknown)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 3.0514982,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "9c1e2c07abb1",
+          "label": "Claude Code · claude-fable-5-2",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-2",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "danbrownusa/deskrelay",
       "slug": "danbrownusa__deskrelay",
