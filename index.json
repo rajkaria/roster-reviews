@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-15T23:17:01.394Z",
+  "generated_at": "2026-12-15T23:17:03.364Z",
   "reviews": [
+    {
+      "repo": "aymanfouad22/ai-in-the-loop",
+      "slug": "aymanfouad22__ai-in-the-loop",
+      "href": "/r/aymanfouad22/ai-in-the-loop",
+      "outcome": "ok",
+      "generated_at": "2026-12-15T23:17:00.400Z",
+      "finished_at": "2026-12-15T23:17:03Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49672084380",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "518d4e106433",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 14.4293876,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "ashwini-anantharaman/hackathonagentic",
       "slug": "ashwini-anantharaman__hackathonagentic",
