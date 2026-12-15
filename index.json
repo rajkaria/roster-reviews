@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-14T19:29:44.024Z",
+  "generated_at": "2026-12-15T23:16:43.827Z",
   "reviews": [
+    {
+      "repo": "leervalentine/bettercontext",
+      "slug": "leervalentine__bettercontext",
+      "href": "/r/leervalentine/bettercontext",
+      "outcome": "ok",
+      "generated_at": "2026-12-15T23:16:40.907Z",
+      "finished_at": "2026-12-15T23:16:43Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49672049047",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "518d4e106433",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": 4.520131600000001,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "elviskahoro/mojo-tui",
       "slug": "elviskahoro__mojo-tui",
