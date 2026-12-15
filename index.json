@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-15T23:17:19.290Z",
+  "generated_at": "2026-12-15T23:17:22.687Z",
   "reviews": [
+    {
+      "repo": "AlexisDrain/chief-of-staff-agent",
+      "slug": "AlexisDrain__chief-of-staff-agent",
+      "href": "/r/AlexisDrain/chief-of-staff-agent",
+      "outcome": "ok",
+      "generated_at": "2026-12-15T23:16:42.089Z",
+      "finished_at": "2026-12-15T23:17:22Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49672052193",
+      "label": "insufficient_data",
+      "sessions": 4,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "518d4e106433",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 2.3139272,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "8718acc46b7d",
+          "label": "Claude Code · claude-fable-5-2",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-2",
+          "sessions": 3,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "jai-dewani/aiwritesblogs",
       "slug": "jai-dewani__aiwritesblogs",
