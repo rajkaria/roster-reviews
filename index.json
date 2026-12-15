@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-15T23:17:08.782Z",
+  "generated_at": "2026-12-15T23:17:11.002Z",
   "reviews": [
+    {
+      "repo": "rohith-200/onboardagent",
+      "slug": "rohith-200__onboardagent",
+      "href": "/r/rohith-200/onboardagent",
+      "outcome": "ok",
+      "generated_at": "2026-12-15T23:16:58.904Z",
+      "finished_at": "2026-12-15T23:17:10Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49672102957",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "518d4e106433",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 0.7469724,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "Bhargavaabhinav05/bms-pickup-agent",
       "slug": "Bhargavaabhinav05__bms-pickup-agent",
