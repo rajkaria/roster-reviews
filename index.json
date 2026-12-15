@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-15T23:16:57.460Z",
+  "generated_at": "2026-12-15T23:16:59.336Z",
   "reviews": [
+    {
+      "repo": "trisha-rajesh/WhyGate",
+      "slug": "trisha-rajesh__WhyGate",
+      "href": "/r/trisha-rajesh/WhyGate",
+      "outcome": "ok",
+      "generated_at": "2026-12-15T23:16:57.429Z",
+      "finished_at": "2026-12-15T23:16:59Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49672092376",
+      "label": "insufficient_data",
+      "sessions": 10,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "94304fba8bc8",
+          "label": "Claude Code · claude-sonnet-5-5",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5-5",
+          "sessions": 10,
+          "mature_sessions": 0,
+          "spend_usd": 1.5141351,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "katherinew793/Agentic2.0",
       "slug": "katherinew793__Agentic2.0",
