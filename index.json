@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-15T23:17:04.718Z",
+  "generated_at": "2026-12-15T23:17:06.912Z",
   "reviews": [
+    {
+      "repo": "CherishtheK/DemoDirector",
+      "slug": "CherishtheK__DemoDirector",
+      "href": "/r/CherishtheK/DemoDirector",
+      "outcome": "ok",
+      "generated_at": "2026-12-15T23:16:59.053Z",
+      "finished_at": "2026-12-15T23:17:06Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49672097101",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "3651681dc234",
+          "label": "Codex · gpt-6-sol",
+          "harness": "Codex",
+          "model": "gpt-6-sol",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "66782996cb81",
+          "label": "Codex · gpt-6.3-astra",
+          "harness": "Codex",
+          "model": "gpt-6.3-astra",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "roysomu/agent_hackathon",
       "slug": "roysomu__agent_hackathon",
