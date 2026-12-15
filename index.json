@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-15T23:16:48.273Z",
+  "generated_at": "2026-12-15T23:16:50.342Z",
   "reviews": [
+    {
+      "repo": "jyeh2/Specful-Agents",
+      "slug": "jyeh2__Specful-Agents",
+      "href": "/r/jyeh2/Specful-Agents",
+      "outcome": "ok",
+      "generated_at": "2026-12-15T23:16:48.403Z",
+      "finished_at": "2026-12-15T23:16:50Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49672070104",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "13c50cfb184d",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 0.5702486000000001,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "c472be05950e",
+          "label": "Antigravity · unknown",
+          "harness": "Antigravity",
+          "model": "unknown",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "viyandabke/BJVTemp",
       "slug": "viyandabke__BJVTemp",

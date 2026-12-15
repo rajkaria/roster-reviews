@@ -1,0 +1,13 @@
+{
+  "job": "disc-20261215-009",
+  "repo": "jyeh2/Specful-Agents",
+  "outcome": "ok",
+  "error": null,
+  "run_id": 49672070104,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49672070104",
+  "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
+  "target_head": "88e4a9bcb9cce6669990e7c492ea9cb09d7d90f4",
+  "checkpoint_head": null,
+  "started_at": "2026-12-15T23:16:44Z",
+  "finished_at": "2026-12-15T23:16:50Z"
+}
