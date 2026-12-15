@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-15T23:17:11.002Z",
+  "generated_at": "2026-12-15T23:17:12.772Z",
   "reviews": [
+    {
+      "repo": "kimhamm/retrieve-memory",
+      "slug": "kimhamm__retrieve-memory",
+      "href": "/r/kimhamm/retrieve-memory",
+      "outcome": "ok",
+      "generated_at": "2026-12-15T23:16:57.152Z",
+      "finished_at": "2026-12-15T23:17:12Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49672090194",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "518d4e106433",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 5.494413199999999,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "rohith-200/onboardagent",
       "slug": "rohith-200__onboardagent",
