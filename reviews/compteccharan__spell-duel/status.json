@@ -1,0 +1,13 @@
+{
+  "job": "disc-20261216-025",
+  "repo": "compteccharan/spell-duel",
+  "outcome": "ok",
+  "error": null,
+  "run_id": 49820340493,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49820340493",
+  "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
+  "target_head": "7cac5b672ddcaa93339d5c9933c127fd4fa48f93",
+  "checkpoint_head": null,
+  "started_at": "2026-12-16T14:30:22Z",
+  "finished_at": "2026-12-16T14:31:13Z"
+}

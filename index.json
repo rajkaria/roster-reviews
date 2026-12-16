@@ -1,6 +1,68 @@
 {
-  "generated_at": "2026-12-16T14:31:08.541Z",
+  "generated_at": "2026-12-16T14:31:14.011Z",
   "reviews": [
+    {
+      "repo": "compteccharan/spell-duel",
+      "slug": "compteccharan__spell-duel",
+      "href": "/r/compteccharan/spell-duel",
+      "outcome": "ok",
+      "generated_at": "2026-12-16T14:31:04.266Z",
+      "finished_at": "2026-12-16T14:31:13Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49820340493",
+      "label": "no_suspect",
+      "sessions": 42,
+      "mature_sessions": 28,
+      "setups": [
+        {
+          "setup_id": "01adb0de14c7",
+          "label": "Cursor · unknown (rules unknown)",
+          "harness": "Cursor",
+          "model": "unknown",
+          "sessions": 28,
+          "mature_sessions": 14,
+          "spend_usd": null,
+          "survival": 0.8103325531784479,
+          "surviving_changes": 11.34465574449827,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "4f3aaca6673e",
+          "label": "Cursor · default (rules unknown)",
+          "harness": "Cursor",
+          "model": "default",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.8872180451127819,
+          "surviving_changes": 0.8872180451127819,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "c66ff88159c1",
+          "label": "Cursor · default (rules unknown)",
+          "harness": "Cursor",
+          "model": "default",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.9605263157894737,
+          "surviving_changes": 0.9605263157894737,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "de9b1fd7d00b",
+          "label": "Cursor · unknown (rules unknown)",
+          "harness": "Cursor",
+          "model": "unknown",
+          "sessions": 12,
+          "mature_sessions": 12,
+          "spend_usd": null,
+          "survival": 0.7169693178968329,
+          "surviving_changes": 8.603631814761995,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "mAIblog/m-ai-blog",
       "slug": "mAIblog__m-ai-blog",
