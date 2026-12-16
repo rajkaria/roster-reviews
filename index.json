@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-16T14:30:05.163Z",
+  "generated_at": "2026-12-16T14:30:07.872Z",
   "reviews": [
+    {
+      "repo": "AlexisDrain/pattern-coach",
+      "slug": "AlexisDrain__pattern-coach",
+      "href": "/r/AlexisDrain/pattern-coach",
+      "outcome": "ok",
+      "generated_at": "2026-12-16T14:30:03.934Z",
+      "finished_at": "2026-12-16T14:30:07Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49820269201",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "8718acc46b7d",
+          "label": "Claude Code · claude-fable-5-2",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-2",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "viyandabke/Groundhog",
       "slug": "viyandabke__Groundhog",
