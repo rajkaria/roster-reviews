@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-15T23:18:21.539Z",
+  "generated_at": "2026-12-16T14:30:01.627Z",
   "reviews": [
+    {
+      "repo": "modullar/FisikForge",
+      "slug": "modullar__FisikForge",
+      "href": "/r/modullar/FisikForge",
+      "outcome": "ok",
+      "generated_at": "2026-12-16T14:29:59.447Z",
+      "finished_at": "2026-12-16T14:30:01Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49820254352",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "94304fba8bc8",
+          "label": "Claude Code · claude-sonnet-5-5",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5-5",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": 0.9004182,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "Dimkox/Getzilla",
       "slug": "Dimkox__Getzilla",
