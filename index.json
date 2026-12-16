@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-16T14:30:15.370Z",
+  "generated_at": "2026-12-16T14:30:17.653Z",
   "reviews": [
+    {
+      "repo": "chiuyuwen91/incident-memory-guard",
+      "slug": "chiuyuwen91__incident-memory-guard",
+      "href": "/r/chiuyuwen91/incident-memory-guard",
+      "outcome": "ok",
+      "generated_at": "2026-12-16T14:30:15.425Z",
+      "finished_at": "2026-12-16T14:30:17Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49820285578",
+      "label": "insufficient_data",
+      "sessions": 3,
+      "mature_sessions": 2,
+      "setups": [
+        {
+          "setup_id": "13c50cfb184d",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": 0.22682240000000004,
+          "survival": 0.5,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": 0.22682240000000004
+        },
+        {
+          "setup_id": "c66b66662588",
+          "label": "Claude Code · claude-sonnet-5-5",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 0.2008237,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "Krishnan-govindan/agentact",
       "slug": "Krishnan-govindan__agentact",
