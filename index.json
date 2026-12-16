@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-16T14:30:26.463Z",
+  "generated_at": "2026-12-16T14:30:29.306Z",
   "reviews": [
+    {
+      "repo": "KaskasR/Cubby",
+      "slug": "KaskasR__Cubby",
+      "href": "/r/KaskasR/Cubby",
+      "outcome": "ok",
+      "generated_at": "2026-12-16T14:30:10.310Z",
+      "finished_at": "2026-12-16T14:30:29Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49820272946",
+      "label": "insufficient_data",
+      "sessions": 4,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "13c50cfb184d",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": 29.0523058,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "b9efc7503d02",
+          "label": "Claude Code · claude-sonnet-5-5",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5-5",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": 10.015202700000001,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "doanh280605/agentic-ai-hackathon-2.0",
       "slug": "doanh280605__agentic-ai-hackathon-2.0",
