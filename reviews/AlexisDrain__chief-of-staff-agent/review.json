@@ -1,8 +1,8 @@
 {
-  "id": "AlexisDrain__chief-of-staff-agent-20261215231642",
+  "id": "AlexisDrain__chief-of-staff-agent-20261216143002",
   "repo": "AlexisDrain/chief-of-staff-agent",
-  "created_at": "2026-12-15T23:16:42.089Z",
-  "generated_at": "2026-12-15T23:16:42.089Z",
+  "created_at": "2026-12-16T14:30:02.786Z",
+  "generated_at": "2026-12-16T14:30:02.786Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -13,7 +13,7 @@
       "rules_hash": null,
       "sessions": 1,
       "mature_sessions": 0,
-      "spend_usd": 2.3139272,
+      "spend_usd": 13.5171596,
       "priced_sessions": 1,
       "spend_lower_bound": false,
       "unattended": 0,
