@@ -8,7 +8,7 @@
     "rework_agent": null,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": 0.9153176401961103,
+    "difficulty": 0.9823777823420872,
     "tercile": 3
   },
   {
@@ -20,7 +20,7 @@
     "rework_agent": null,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": -0.19885418337174643,
+    "difficulty": -0.28883442788138997,
     "tercile": 2
   },
   {
@@ -30,9 +30,9 @@
     "reverted": null,
     "rework_human": null,
     "rework_agent": null,
-    "unattended": true,
+    "unattended": false,
     "tests_at_commit": null,
-    "difficulty": -0.716463456824364,
+    "difficulty": -0.6935433544606973,
     "tercile": 1
   }
 ]

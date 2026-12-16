@@ -1,8 +1,8 @@
 {
-  "id": "doanh280605__agentic-ai-hackathon-2.0-20261215231651",
+  "id": "doanh280605__agentic-ai-hackathon-2.0-20261216143020",
   "repo": "doanh280605/agentic-ai-hackathon-2.0",
-  "created_at": "2026-12-15T23:16:51.734Z",
-  "generated_at": "2026-12-15T23:16:51.734Z",
+  "created_at": "2026-12-16T14:30:20.226Z",
+  "generated_at": "2026-12-16T14:30:20.226Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -35,7 +35,7 @@
       "spend_usd": null,
       "priced_sessions": 0,
       "spend_lower_bound": false,
-      "unattended": 1,
+      "unattended": 0,
       "survival": null,
       "reverted": null,
       "rework_human": null,
