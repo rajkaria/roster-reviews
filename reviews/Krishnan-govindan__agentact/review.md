@@ -1,7 +1,7 @@
 # Review: Krishnan-govindan/agentact
 
-- Review id: `Krishnan-govindan__agentact-20261215231647`
-- Created: 2026-12-15T23:16:47.334Z
+- Review id: `Krishnan-govindan__agentact-20261216143011`
+- Created: 2026-12-16T14:30:11.746Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -13,7 +13,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 
 | Setup | Harness · model | Sessions | Mature | Spend | Survival | Reverted | Rework (human) | Unattended | $/surviving change | Evidence |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
-| `13c50cfb184d` | Claude Code · claude-opus-5-5 | 1 | 0 | $6.71 | too young | too young | too young | 0.0% | — | A |
+| `13c50cfb184d` | Claude Code · claude-opus-5-5 | 1 | 0 | $30.44 | too young | too young | too young | 0.0% | — | A |
 
 ## Notes
 

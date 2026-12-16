@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-16T14:30:13.107Z",
+  "generated_at": "2026-12-16T14:30:15.370Z",
   "reviews": [
+    {
+      "repo": "Krishnan-govindan/agentact",
+      "slug": "Krishnan-govindan__agentact",
+      "href": "/r/Krishnan-govindan/agentact",
+      "outcome": "ok",
+      "generated_at": "2026-12-16T14:30:11.746Z",
+      "finished_at": "2026-12-16T14:30:15Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49820258546",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "13c50cfb184d",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 30.4403088,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "AlexisDrain/chief-of-staff-agent",
       "slug": "AlexisDrain__chief-of-staff-agent",
@@ -1179,32 +1205,6 @@
           "sessions": 1,
           "mature_sessions": 0,
           "spend_usd": null,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "Krishnan-govindan/agentact",
-      "slug": "Krishnan-govindan__agentact",
-      "href": "/r/Krishnan-govindan/agentact",
-      "outcome": "ok",
-      "generated_at": "2026-12-15T23:16:47.334Z",
-      "finished_at": "2026-12-15T23:16:53Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49672055100",
-      "label": "insufficient_data",
-      "sessions": 1,
-      "mature_sessions": 0,
-      "setups": [
-        {
-          "setup_id": "13c50cfb184d",
-          "label": "Claude Code · claude-opus-5-5",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": 6.7093102,
           "survival": null,
           "surviving_changes": 0,
           "cost_per_surviving_change": null
