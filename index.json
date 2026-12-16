@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-16T14:30:33.594Z",
+  "generated_at": "2026-12-16T14:30:37.330Z",
   "reviews": [
+    {
+      "repo": "danbrownusa/deskrelay",
+      "slug": "danbrownusa__deskrelay",
+      "href": "/r/danbrownusa/deskrelay",
+      "outcome": "ok",
+      "generated_at": "2026-12-16T14:30:26.807Z",
+      "finished_at": "2026-12-16T14:30:37Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49820330834",
+      "label": "insufficient_data",
+      "sessions": 16,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "8718acc46b7d",
+          "label": "Claude Code · claude-fable-5-2",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-2",
+          "sessions": 16,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "Jynx-hub/grudge",
       "slug": "Jynx-hub__grudge",
@@ -1443,32 +1469,6 @@
           "harness": "Claude Code",
           "model": "claude-fable-5-2",
           "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": null,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "danbrownusa/deskrelay",
-      "slug": "danbrownusa__deskrelay",
-      "href": "/r/danbrownusa/deskrelay",
-      "outcome": "ok",
-      "generated_at": "2026-12-15T23:16:44.174Z",
-      "finished_at": "2026-12-15T23:16:45Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49672064181",
-      "label": "insufficient_data",
-      "sessions": 9,
-      "mature_sessions": 0,
-      "setups": [
-        {
-          "setup_id": "8718acc46b7d",
-          "label": "Claude Code · claude-fable-5-2",
-          "harness": "Claude Code",
-          "model": "claude-fable-5-2",
-          "sessions": 9,
           "mature_sessions": 0,
           "spend_usd": null,
           "survival": null,

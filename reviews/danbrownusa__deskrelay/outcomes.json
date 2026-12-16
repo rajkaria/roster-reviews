@@ -8,7 +8,7 @@
     "rework_agent": null,
     "unattended": true,
     "tests_at_commit": null,
-    "difficulty": 0.104473810067357,
+    "difficulty": 0.002608964411706105,
     "tercile": 2
   },
   {
@@ -20,7 +20,7 @@
     "rework_agent": null,
     "unattended": true,
     "tests_at_commit": null,
-    "difficulty": 0.44101460734920184,
+    "difficulty": 0.2842939012553579,
     "tercile": 3
   },
   {
@@ -32,7 +32,7 @@
     "rework_agent": null,
     "unattended": true,
     "tests_at_commit": null,
-    "difficulty": 0.388986742440269,
+    "difficulty": 0.2726384993192804,
     "tercile": 2
   },
   {
@@ -44,7 +44,7 @@
     "rework_agent": null,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": 0.8527558685788982,
+    "difficulty": 0.6451520130867422,
     "tercile": 3
   },
   {
@@ -56,7 +56,7 @@
     "rework_agent": null,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": 0.657224972976227,
+    "difficulty": 0.4574171188097685,
     "tercile": 3
   },
   {
@@ -68,8 +68,8 @@
     "rework_agent": null,
     "unattended": true,
     "tests_at_commit": null,
-    "difficulty": -0.15914104249997743,
-    "tercile": 2
+    "difficulty": -0.16523995926295765,
+    "tercile": 1
   },
   {
     "session_id": "8c27e840-4d5c-45b2-aebe-5ed443f7af2d",
@@ -80,7 +80,7 @@
     "rework_agent": null,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": -0.48638444180370277,
+    "difficulty": -0.5176340831852477,
     "tercile": 1
   },
   {
@@ -92,7 +92,7 @@
     "rework_agent": null,
     "unattended": true,
     "tests_at_commit": null,
-    "difficulty": -1.2876709628852434,
+    "difficulty": -1.2797714345970985,
     "tercile": 1
   },
   {
@@ -104,7 +104,91 @@
     "rework_agent": null,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": -0.5112595542230289,
+    "difficulty": -0.5426205044965126,
     "tercile": 1
+  },
+  {
+    "session_id": "5ec8d603-f25b-4c17-bfe7-6f90f091352d",
+    "status": "too_young",
+    "survival": null,
+    "reverted": null,
+    "rework_human": null,
+    "rework_agent": null,
+    "unattended": true,
+    "tests_at_commit": null,
+    "difficulty": 0.794458226253197,
+    "tercile": 3
+  },
+  {
+    "session_id": "b9aeb3bf-f4c9-4ef3-9dd6-9cbe93b8cadc",
+    "status": "too_young",
+    "survival": null,
+    "reverted": null,
+    "rework_human": null,
+    "rework_agent": null,
+    "unattended": false,
+    "tests_at_commit": null,
+    "difficulty": 1.2229609529858187,
+    "tercile": 3
+  },
+  {
+    "session_id": "904888c0-708a-4fc1-8af3-7628bcca9d5f",
+    "status": "too_young",
+    "survival": null,
+    "reverted": null,
+    "rework_human": null,
+    "rework_agent": null,
+    "unattended": true,
+    "tests_at_commit": null,
+    "difficulty": -0.1489754206483609,
+    "tercile": 1
+  },
+  {
+    "session_id": "3441a205-869a-4245-947c-0bdad27c75f9",
+    "status": "too_young",
+    "survival": null,
+    "reverted": null,
+    "rework_human": null,
+    "rework_agent": null,
+    "unattended": true,
+    "tests_at_commit": null,
+    "difficulty": -0.1320337374891254,
+    "tercile": 2
+  },
+  {
+    "session_id": "0ae90fec-be5e-48d1-969e-8e168e4aa86b",
+    "status": "too_young",
+    "survival": null,
+    "reverted": null,
+    "rework_human": null,
+    "rework_agent": null,
+    "unattended": true,
+    "tests_at_commit": null,
+    "difficulty": -0.01757192085962095,
+    "tercile": 2
+  },
+  {
+    "session_id": "f870d8c3-1d45-47be-a47b-66936289fee7",
+    "status": "too_young",
+    "survival": null,
+    "reverted": null,
+    "rework_human": null,
+    "rework_agent": null,
+    "unattended": true,
+    "tests_at_commit": null,
+    "difficulty": -1.0543042884940665,
+    "tercile": 1
+  },
+  {
+    "session_id": "79d959ae-2f19-4cf3-87ed-069ea7fe35cd",
+    "status": "too_young",
+    "survival": null,
+    "reverted": null,
+    "rework_human": null,
+    "rework_agent": null,
+    "unattended": true,
+    "tests_at_commit": null,
+    "difficulty": 0.17862167291111877,
+    "tercile": 2
   }
 ]
