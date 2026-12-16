@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-16T14:30:17.653Z",
+  "generated_at": "2026-12-16T14:30:20.270Z",
   "reviews": [
+    {
+      "repo": "ketki-mude/Signoff",
+      "slug": "ketki-mude__Signoff",
+      "href": "/r/ketki-mude/Signoff",
+      "outcome": "ok",
+      "generated_at": "2026-12-16T14:30:15.243Z",
+      "finished_at": "2026-12-16T14:30:20Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49820277172",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "13c50cfb184d",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": 33.5607894,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "chiuyuwen91/incident-memory-guard",
       "slug": "chiuyuwen91__incident-memory-guard",
@@ -363,32 +389,6 @@
           "sessions": 1,
           "mature_sessions": 0,
           "spend_usd": 0.16118280000000001,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "ketki-mude/Signoff",
-      "slug": "ketki-mude__Signoff",
-      "href": "/r/ketki-mude/Signoff",
-      "outcome": "ok",
-      "generated_at": "2026-12-15T23:16:47.101Z",
-      "finished_at": "2026-12-15T23:17:27Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49672061156",
-      "label": "insufficient_data",
-      "sessions": 2,
-      "mature_sessions": 0,
-      "setups": [
-        {
-          "setup_id": "13c50cfb184d",
-          "label": "Claude Code · claude-opus-5-5",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 2,
-          "mature_sessions": 0,
-          "spend_usd": 19.5011908,
           "survival": null,
           "surviving_changes": 0,
           "cost_per_surviving_change": null

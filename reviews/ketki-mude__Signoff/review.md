@@ -1,7 +1,7 @@
 # Review: ketki-mude/Signoff
 
-- Review id: `ketki-mude__Signoff-20261215231647`
-- Created: 2026-12-15T23:16:47.101Z
+- Review id: `ketki-mude__Signoff-20261216143015`
+- Created: 2026-12-16T14:30:15.243Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -13,7 +13,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 
 | Setup | Harness · model | Sessions | Mature | Spend | Survival | Reverted | Rework (human) | Unattended | $/surviving change | Evidence |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
-| `13c50cfb184d` | Claude Code · claude-opus-5-5 | 2 | 0 | $19.50 | too young | too young | too young | 0.0% | — | A |
+| `13c50cfb184d` | Claude Code · claude-opus-5-5 | 2 | 0 | $33.56 | too young | too young | too young | 0.0% | — | A |
 
 ## Notes
 
