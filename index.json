@@ -1,6 +1,68 @@
 {
-  "generated_at": "2026-12-16T14:30:01.627Z",
+  "generated_at": "2026-12-16T14:30:05.163Z",
   "reviews": [
+    {
+      "repo": "viyandabke/Groundhog",
+      "slug": "viyandabke__Groundhog",
+      "href": "/r/viyandabke/Groundhog",
+      "outcome": "ok",
+      "generated_at": "2026-12-16T14:29:56.084Z",
+      "finished_at": "2026-12-16T14:30:05Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49820235209",
+      "label": "insufficient_data",
+      "sessions": 22,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "13c50cfb184d",
+          "label": "Claude Code · claude-opus-5-5 (rules e3b0c4)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 13,
+          "mature_sessions": 0,
+          "spend_usd": 49.35096000000001,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "8063074533e1",
+          "label": "Codex · gpt-5.6-sol",
+          "harness": "Codex",
+          "model": "gpt-5.6-sol",
+          "sessions": 7,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "89dc08f61452",
+          "label": "Claude Code · claude-opus-5-5 (rules unknown)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 3.0514982,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "9c1e2c07abb1",
+          "label": "Claude Code · claude-fable-5-2",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-2",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "modullar/FisikForge",
       "slug": "modullar__FisikForge",
