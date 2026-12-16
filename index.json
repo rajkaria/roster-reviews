@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-16T14:30:40.468Z",
+  "generated_at": "2026-12-16T14:30:42.020Z",
   "reviews": [
+    {
+      "repo": "harishdukkipati/HACK",
+      "slug": "harishdukkipati__HACK",
+      "href": "/r/harishdukkipati/HACK",
+      "outcome": "ok",
+      "generated_at": "2026-12-16T14:30:24.376Z",
+      "finished_at": "2026-12-16T14:30:41Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49820306095",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "518d4e106433",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 17.8781424,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "surbhit20/second-chance",
       "slug": "surbhit20__second-chance",
