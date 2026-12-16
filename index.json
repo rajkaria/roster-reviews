@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-16T14:30:53.178Z",
+  "generated_at": "2026-12-16T14:30:55.931Z",
   "reviews": [
+    {
+      "repo": "vinput-universe/vinput",
+      "slug": "vinput-universe__vinput",
+      "href": "/r/vinput-universe/vinput",
+      "outcome": "ok",
+      "generated_at": "2026-12-16T14:30:26.118Z",
+      "finished_at": "2026-12-16T14:30:55Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49820334946",
+      "label": "insufficient_data",
+      "sessions": 0,
+      "mature_sessions": 0,
+      "setups": []
+    },
     {
       "repo": "msmolkin/aws-agentic-ai-hackathon",
       "slug": "msmolkin__aws-agentic-ai-hackathon",
@@ -3492,19 +3505,6 @@
           "cost_per_surviving_change": null
         }
       ]
-    },
-    {
-      "repo": "vinput-universe/vinput",
-      "slug": "vinput-universe__vinput",
-      "href": "/r/vinput-universe/vinput",
-      "outcome": "ok",
-      "generated_at": "2026-12-13T17:54:24.924Z",
-      "finished_at": "2026-12-13T17:54:54Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49143372182",
-      "label": "insufficient_data",
-      "sessions": 0,
-      "mature_sessions": 0,
-      "setups": []
     },
     {
       "repo": "jessearmand/subaki-realtime",
