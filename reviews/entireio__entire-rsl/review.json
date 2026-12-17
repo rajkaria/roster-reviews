@@ -1,8 +1,8 @@
 {
-  "id": "entireio__entire-rsl-20261127123227",
+  "id": "entireio__entire-rsl-20261217095825",
   "repo": "entireio/entire-rsl",
-  "created_at": "2026-11-27T12:32:27.242Z",
-  "generated_at": "2026-11-27T12:32:27.242Z",
+  "created_at": "2026-12-17T09:58:25.126Z",
+  "generated_at": "2026-12-17T09:58:25.126Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -11,10 +11,10 @@
       "harness": "Claude Code",
       "model": "claude-opus-5-5",
       "rules_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "sessions": 2,
+      "sessions": 3,
       "mature_sessions": 0,
-      "spend_usd": 2.3424464,
-      "priced_sessions": 2,
+      "spend_usd": 3.2701444,
+      "priced_sessions": 3,
       "spend_lower_bound": false,
       "unattended": 0,
       "survival": null,
@@ -50,16 +50,16 @@
       "model": "claude-opus-5-5",
       "rules_hash": "80d159b1dd83562c6446d9ab827f82d70a2b78b6aec2666c42f507c512651b90",
       "sessions": 10,
-      "mature_sessions": 6,
+      "mature_sessions": 9,
       "spend_usd": 26.502191999999994,
       "priced_sessions": 10,
       "spend_lower_bound": false,
       "unattended": 0.1,
-      "survival": 0.8501399915873601,
-      "reverted": 0,
-      "rework_human": 0.19410790100445274,
-      "surviving_changes": 5.10083994952416,
-      "cost_per_surviving_change": 4.0023909399283335,
+      "survival": 0.8320798597114387,
+      "reverted": 0.1111111111111111,
+      "rework_human": 0.24364359225315843,
+      "surviving_changes": 7.488718737402949,
+      "cost_per_surviving_change": 3.4629835769467743,
       "evidence_level": "A"
     },
     {
@@ -82,10 +82,13 @@
       "evidence_level": "A"
     }
   ],
-  "label": "insufficient_data",
+  "label": "no_suspect",
   "suspect": null,
-  "odds_ratio": null,
-  "ci95": null,
-  "p_value": null,
+  "odds_ratio": 2.659863945578231,
+  "ci95": [
+    0.3008768388505814,
+    23.51419350194799
+  ],
+  "p_value": 0.5023766503355406,
   "evidence_level": "A"
 }
