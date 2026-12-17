@@ -1,6 +1,104 @@
 {
-  "generated_at": "2026-12-17T09:59:02.698Z",
+  "generated_at": "2026-12-17T09:59:04.558Z",
   "reviews": [
+    {
+      "repo": "oozoofrog/oozoofrog.github.io",
+      "slug": "oozoofrog__oozoofrog.github.io",
+      "href": "/r/oozoofrog/oozoofrog.github.io",
+      "outcome": "ok",
+      "generated_at": "2026-12-17T09:58:35.051Z",
+      "finished_at": "2026-12-17T09:59:04Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50026187272",
+      "label": "insufficient_data",
+      "sessions": 28,
+      "mature_sessions": 5,
+      "setups": [
+        {
+          "setup_id": "186fea4585a9",
+          "label": "Claude Code · claude-opus-5-5 (rules 01eb13)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 5,
+          "mature_sessions": 0,
+          "spend_usd": 18.5661754,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "6cf2dd6003fe",
+          "label": "Claude Code · claude-opus-5-5 (rules 05efeb)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 9,
+          "mature_sessions": 0,
+          "spend_usd": 8.875329599999999,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "8bfbe6f01cc6",
+          "label": "Claude Code · claude-sonnet-5-5 (rules 05efeb)",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 0.5158602999999999,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "ba8612ade741",
+          "label": "Claude Code · claude-sonnet-5-5 (rules 044338)",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5-5",
+          "sessions": 3,
+          "mature_sessions": 0,
+          "spend_usd": 0.8722443,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "e9b48cc262bb",
+          "label": "Claude Code · claude-opus-4-6",
+          "harness": "Claude Code",
+          "model": "claude-opus-4-6",
+          "sessions": 5,
+          "mature_sessions": 5,
+          "spend_usd": null,
+          "survival": 0.6559235720192003,
+          "surviving_changes": 3.279617860096001,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "f91ddd9ce9fa",
+          "label": "Claude Code · claude-sonnet-5-5 (rules 01eb13)",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5-5",
+          "sessions": 4,
+          "mature_sessions": 0,
+          "spend_usd": 0.9583879,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "fece32a8a893",
+          "label": "Claude Code · claude-opus-5-5 (rules 4baf68)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 5.5852444000000006,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "dliedke/ClaudeCodeExtension",
       "slug": "dliedke__ClaudeCodeExtension",
@@ -4784,92 +4882,6 @@
           "spend_usd": null,
           "survival": 0.38461538461538464,
           "surviving_changes": 0.38461538461538464,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "oozoofrog/oozoofrog.github.io",
-      "slug": "oozoofrog__oozoofrog.github.io",
-      "href": "/r/oozoofrog/oozoofrog.github.io",
-      "outcome": "ok",
-      "generated_at": "2026-12-13T17:54:25.045Z",
-      "finished_at": "2026-12-13T17:54:30Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49143374196",
-      "label": "insufficient_data",
-      "sessions": 21,
-      "mature_sessions": 5,
-      "setups": [
-        {
-          "setup_id": "6cf2dd6003fe",
-          "label": "Claude Code · claude-opus-5-5 (rules 05efeb)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 9,
-          "mature_sessions": 0,
-          "spend_usd": 8.875329599999999,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "8bfbe6f01cc6",
-          "label": "Claude Code · claude-sonnet-5-5 (rules 05efeb)",
-          "harness": "Claude Code",
-          "model": "claude-sonnet-5-5",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": 0.5158602999999999,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "ba8612ade741",
-          "label": "Claude Code · claude-sonnet-5-5 (rules 044338)",
-          "harness": "Claude Code",
-          "model": "claude-sonnet-5-5",
-          "sessions": 3,
-          "mature_sessions": 0,
-          "spend_usd": 0.8722443,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "e9b48cc262bb",
-          "label": "Claude Code · claude-opus-4-6",
-          "harness": "Claude Code",
-          "model": "claude-opus-4-6",
-          "sessions": 5,
-          "mature_sessions": 5,
-          "spend_usd": null,
-          "survival": 0.6744109669771834,
-          "surviving_changes": 3.3720548348859167,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "f91ddd9ce9fa",
-          "label": "Claude Code · claude-sonnet-5-5 (rules 01eb13)",
-          "harness": "Claude Code",
-          "model": "claude-sonnet-5-5",
-          "sessions": 2,
-          "mature_sessions": 0,
-          "spend_usd": 0.4011035,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "fece32a8a893",
-          "label": "Claude Code · claude-opus-5-5 (rules 4baf68)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": 5.5852444000000006,
-          "survival": null,
-          "surviving_changes": 0,
           "cost_per_surviving_change": null
         }
       ]
