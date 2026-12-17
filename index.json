@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-17T09:58:52.836Z",
+  "generated_at": "2026-12-17T09:58:56.413Z",
   "reviews": [
+    {
+      "repo": "vinput-universe/vinput",
+      "slug": "vinput-universe__vinput",
+      "href": "/r/vinput-universe/vinput",
+      "outcome": "ok",
+      "generated_at": "2026-12-17T09:58:26.524Z",
+      "finished_at": "2026-12-17T09:58:56Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50026170786",
+      "label": "insufficient_data",
+      "sessions": 0,
+      "mature_sessions": 0,
+      "setups": []
+    },
     {
       "repo": "jai-dewani/aiwritesblogs",
       "slug": "jai-dewani__aiwritesblogs",
@@ -1072,19 +1085,6 @@
           "cost_per_surviving_change": null
         }
       ]
-    },
-    {
-      "repo": "vinput-universe/vinput",
-      "slug": "vinput-universe__vinput",
-      "href": "/r/vinput-universe/vinput",
-      "outcome": "ok",
-      "generated_at": "2026-12-16T14:30:26.118Z",
-      "finished_at": "2026-12-16T14:30:55Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49820334946",
-      "label": "insufficient_data",
-      "sessions": 0,
-      "mature_sessions": 0,
-      "setups": []
     },
     {
       "repo": "msmolkin/aws-agentic-ai-hackathon",
