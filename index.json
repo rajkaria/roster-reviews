@@ -1,6 +1,80 @@
 {
-  "generated_at": "2026-12-17T09:59:09.321Z",
+  "generated_at": "2026-12-17T09:59:12.068Z",
   "reviews": [
+    {
+      "repo": "feniix/pi-extensions",
+      "slug": "feniix__pi-extensions",
+      "href": "/r/feniix/pi-extensions",
+      "outcome": "ok",
+      "generated_at": "2026-12-17T09:58:39.377Z",
+      "finished_at": "2026-12-17T09:59:12Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50026198073",
+      "label": "insufficient_data",
+      "sessions": 10,
+      "mature_sessions": 10,
+      "setups": [
+        {
+          "setup_id": "0577ea333d81",
+          "label": "Claude Code · claude-fable-5-1 (rules 19682c)",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-1",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "2adc417bb40b",
+          "label": "Pi · gpt-6.1-sol (rules unknown)",
+          "harness": "Pi",
+          "model": "gpt-6.1-sol",
+          "sessions": 5,
+          "mature_sessions": 5,
+          "spend_usd": null,
+          "survival": 0.7454182848745671,
+          "surviving_changes": 3.7270914243728352,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "336c5e076159",
+          "label": "Pi · gpt-6.1-sol (rules unknown)",
+          "harness": "Pi",
+          "model": "gpt-6.1-sol",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.9940828402366864,
+          "surviving_changes": 0.9940828402366864,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "3b031737e683",
+          "label": "Claude Code · claude-fable-5-1 (rules 5e3f67)",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-1",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "c1fbf82667f9",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": 26.686078200000004,
+          "survival": 0.726530612244898,
+          "surviving_changes": 1.453061224489796,
+          "cost_per_surviving_change": 18.365418985955056
+        }
+      ]
+    },
     {
       "repo": "SMK1085/paigasus-core",
       "slug": "SMK1085__paigasus-core",
@@ -4921,80 +4995,6 @@
           "survival": null,
           "surviving_changes": 0,
           "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "feniix/pi-extensions",
-      "slug": "feniix__pi-extensions",
-      "href": "/r/feniix/pi-extensions",
-      "outcome": "ok",
-      "generated_at": "2026-12-12T18:23:21.542Z",
-      "finished_at": "2026-12-12T18:23:52Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49009594695",
-      "label": "insufficient_data",
-      "sessions": 10,
-      "mature_sessions": 10,
-      "setups": [
-        {
-          "setup_id": "0577ea333d81",
-          "label": "Claude Code · claude-fable-5-1 (rules 19682c)",
-          "harness": "Claude Code",
-          "model": "claude-fable-5-1",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "2adc417bb40b",
-          "label": "Pi · gpt-6.1-sol (rules unknown)",
-          "harness": "Pi",
-          "model": "gpt-6.1-sol",
-          "sessions": 5,
-          "mature_sessions": 5,
-          "spend_usd": null,
-          "survival": 0.7452713341030754,
-          "surviving_changes": 3.7263566705153774,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "336c5e076159",
-          "label": "Pi · gpt-6.1-sol (rules unknown)",
-          "harness": "Pi",
-          "model": "gpt-6.1-sol",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0.9940828402366864,
-          "surviving_changes": 0.9940828402366864,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "3b031737e683",
-          "label": "Claude Code · claude-fable-5-1 (rules 5e3f67)",
-          "harness": "Claude Code",
-          "model": "claude-fable-5-1",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "c1fbf82667f9",
-          "label": "Claude Code · claude-opus-5-5",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": 26.686078200000004,
-          "survival": 0.726530612244898,
-          "surviving_changes": 1.453061224489796,
-          "cost_per_surviving_change": 18.365418985955056
         }
       ]
     },
