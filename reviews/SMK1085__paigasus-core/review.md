@@ -1,7 +1,7 @@
 # Review: SMK1085/paigasus-core
 
-- Review id: `SMK1085__paigasus-core-20261214192749`
-- Created: 2026-12-14T19:27:49.148Z
+- Review id: `SMK1085__paigasus-core-20261217095830`
+- Created: 2026-12-17T09:58:30.966Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -15,7 +15,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
 | `055b4933e2f5` | Claude Code · claude-opus-5[1m] | 1 | 0 | unknown (0/1 priced) | too young | too young | too young | 0.0% | — | A |
 | `0f006fc2668e` | Claude Code · claude-opus-5-5 (rules 6c0639) | 1 | 0 | $25.35 | too young | too young | too young | 0.0% | — | A |
-| `13c50cfb184d` | Claude Code · claude-opus-5-5 (rules e3b0c4) | 11 | 0 | $203.89 | too young | too young | too young | 18.2% | — | A |
+| `13c50cfb184d` | Claude Code · claude-opus-5-5 (rules e3b0c4) | 13 | 0 | $283.28 | too young | too young | too young | 15.4% | — | A |
 | `2202c51d1a8f` | Claude Code · claude-opus-5-5 (rules 481b67) | 1 | 0 | $22.81 | too young | too young | too young | 0.0% | — | A |
 | `3f2ab1f9bbec` | Claude Code · claude-opus-4-8 | 1 | 0 | unknown (0/1 priced) | too young | too young | too young | 0.0% | — | A |
 | `43245ae075e9` | Claude Code · claude-opus-5-5 (rules 467e8f) | 3 | 0 | $36.90 | too young | too young | too young | 0.0% | — | A |
@@ -34,7 +34,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 
 ## Notes
 
-- 79 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
+- 81 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
 - 56 sessions have no price (unknown model, or a price that depends on prompt size)
 - 48 sessions have no setup because their rules hash is unknown
 - suspect call: no setup has ≥ 8 mature sessions
