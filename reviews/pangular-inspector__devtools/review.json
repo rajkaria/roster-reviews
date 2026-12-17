@@ -1,0 +1,34 @@
+{
+  "id": "pangular-inspector__devtools-20261217095829",
+  "repo": "pangular-inspector/devtools",
+  "created_at": "2026-12-17T09:58:29.931Z",
+  "generated_at": "2026-12-17T09:58:29.931Z",
+  "has_entire_data": true,
+  "setups": [
+    {
+      "setup_id": "536babf8011f",
+      "label": "Claude Code · claude-opus-5-5",
+      "harness": "Claude Code",
+      "model": "claude-opus-5-5",
+      "rules_hash": "33fd67294e2e94e49487fac7b6c843fac3bd9dc825b589c6a12935af1bf55fa3",
+      "sessions": 3,
+      "mature_sessions": 1,
+      "spend_usd": 8.6150914,
+      "priced_sessions": 3,
+      "spend_lower_bound": false,
+      "unattended": 0,
+      "survival": 1,
+      "reverted": 0,
+      "rework_human": 0,
+      "surviving_changes": 1,
+      "cost_per_surviving_change": 1.1189606,
+      "evidence_level": "A"
+    }
+  ],
+  "label": "insufficient_data",
+  "suspect": null,
+  "odds_ratio": null,
+  "ci95": null,
+  "p_value": null,
+  "evidence_level": "A"
+}
