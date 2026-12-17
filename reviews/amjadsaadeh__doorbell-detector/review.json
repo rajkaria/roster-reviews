@@ -1,8 +1,8 @@
 {
-  "id": "amjadsaadeh__doorbell-detector-20261214192800",
+  "id": "amjadsaadeh__doorbell-detector-20261217095845",
   "repo": "amjadsaadeh/doorbell-detector",
-  "created_at": "2026-12-14T19:28:00.784Z",
-  "generated_at": "2026-12-14T19:28:00.784Z",
+  "created_at": "2026-12-17T09:58:45.457Z",
+  "generated_at": "2026-12-17T09:58:45.457Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -76,7 +76,7 @@
       "unattended": 0,
       "survival": 0.9482889733840304,
       "reverted": 0,
-      "rework_human": 0.11070110701107011,
+      "rework_human": 0.11439114391143912,
       "surviving_changes": 0.9482889733840304,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
@@ -114,7 +114,7 @@
       "unattended": 0,
       "survival": 0.9615384615384616,
       "reverted": 0,
-      "rework_human": 0.05813953488372093,
+      "rework_human": 0.06976744186046512,
       "surviving_changes": 1.9230769230769231,
       "cost_per_surviving_change": 2.51836832,
       "evidence_level": "A"
@@ -152,7 +152,7 @@
       "unattended": 0,
       "survival": 0.9393939393939394,
       "reverted": 0,
-      "rework_human": 0.12844036697247707,
+      "rework_human": 0.13761467889908258,
       "surviving_changes": 0.9393939393939394,
       "cost_per_surviving_change": 3.879059303225806,
       "evidence_level": "A"
@@ -264,10 +264,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.13179581315419464,
+      "survival": 0.13251835650679583,
       "reverted": 1,
       "rework_human": 0.05910761718225967,
-      "surviving_changes": 0.2635916263083893,
+      "surviving_changes": 0.26503671301359166,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
