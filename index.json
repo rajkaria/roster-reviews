@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-18T09:44:06.430Z",
+  "generated_at": "2026-12-18T09:44:09.998Z",
   "reviews": [
+    {
+      "repo": "vineethsreepad/cve-platform",
+      "slug": "vineethsreepad__cve-platform",
+      "href": "/r/vineethsreepad/cve-platform",
+      "outcome": "ok",
+      "generated_at": "2026-12-18T09:43:52.410Z",
+      "finished_at": "2026-12-18T09:44:09Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50268947862",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "13c50cfb184d",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": 119.3499664,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "Krishnan-govindan/agentact",
       "slug": "Krishnan-govindan__agentact",
