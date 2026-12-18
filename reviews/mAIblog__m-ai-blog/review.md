@@ -1,7 +1,7 @@
 # Review: mAIblog/m-ai-blog
 
-- Review id: `mAIblog__m-ai-blog-20261216143005`
-- Created: 2026-12-16T14:30:05.145Z
+- Review id: `mAIblog__m-ai-blog-20261218094353`
+- Created: 2026-12-18T09:43:53.610Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -13,7 +13,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 
 | Setup | Harness · model | Sessions | Mature | Spend | Survival | Reverted | Rework (human) | Unattended | $/surviving change | Evidence |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
-| `13c50cfb184d` | Claude Code · claude-opus-5-5 (rules e3b0c4) | 1 | 1 | $0.12 | 53.0% | 100.0% | 0.0% | 0.0% | $0.22 | A |
+| `13c50cfb184d` | Claude Code · claude-opus-5-5 (rules e3b0c4) | 1 | 1 | $0.70 | 53.0% | 100.0% | 0.0% | 0.0% | $1.33 | A |
 | `518d4e106433` | Claude Code · claude-opus-5-5 (rules unknown) | 1 | 1 | $1.86 | 97.9% | 0.0% | 0.0% | 0.0% | $1.90 | A |
 
 ## Notes
