@@ -1,6 +1,68 @@
 {
-  "generated_at": "2026-12-18T09:44:47.382Z",
+  "generated_at": "2026-12-18T09:45:20.882Z",
   "reviews": [
+    {
+      "repo": "Dimkox/Getzilla",
+      "slug": "Dimkox__Getzilla",
+      "href": "/r/Dimkox/Getzilla",
+      "outcome": "ok",
+      "generated_at": "2026-12-18T09:43:51.749Z",
+      "finished_at": "2026-12-18T09:45:20Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50268950893",
+      "label": "insufficient_data",
+      "sessions": 9,
+      "mature_sessions": 7,
+      "setups": [
+        {
+          "setup_id": "01eda165bfa6",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 1.3620672,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "06ddd746ee83",
+          "label": "Codex · gpt-6.2-sol",
+          "harness": "Codex",
+          "model": "gpt-6.2-sol",
+          "sessions": 6,
+          "mature_sessions": 5,
+          "spend_usd": null,
+          "survival": 0.7898836328582248,
+          "surviving_changes": 3.9494181642911244,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "2b43dac3c575",
+          "label": "Codex · gpt-6.3-astra",
+          "harness": "Codex",
+          "model": "gpt-6.3-astra",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.8595238095238096,
+          "surviving_changes": 0.8595238095238096,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "5ff505f98d68",
+          "label": "Codex · gpt-5.6-luna",
+          "harness": "Codex",
+          "model": "gpt-5.6-luna",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.9333333333333333,
+          "surviving_changes": 0.9333333333333333,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "mAIblog/m-ai-blog",
       "slug": "mAIblog__m-ai-blog",
@@ -2932,68 +2994,6 @@
           "spend_usd": 0.9004182,
           "survival": null,
           "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "Dimkox/Getzilla",
-      "slug": "Dimkox__Getzilla",
-      "href": "/r/Dimkox/Getzilla",
-      "outcome": "ok",
-      "generated_at": "2026-12-15T23:16:53.584Z",
-      "finished_at": "2026-12-15T23:18:21Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49672078717",
-      "label": "insufficient_data",
-      "sessions": 9,
-      "mature_sessions": 6,
-      "setups": [
-        {
-          "setup_id": "01eda165bfa6",
-          "label": "Claude Code · claude-opus-5-5",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": 1.3620672,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "06ddd746ee83",
-          "label": "Codex · gpt-6.2-sol",
-          "harness": "Codex",
-          "model": "gpt-6.2-sol",
-          "sessions": 6,
-          "mature_sessions": 5,
-          "spend_usd": null,
-          "survival": 0.7907346966880121,
-          "surviving_changes": 3.9536734834400606,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "2b43dac3c575",
-          "label": "Codex · gpt-6.3-astra",
-          "harness": "Codex",
-          "model": "gpt-6.3-astra",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": null,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "5ff505f98d68",
-          "label": "Codex · gpt-5.6-luna",
-          "harness": "Codex",
-          "model": "gpt-5.6-luna",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0.9333333333333333,
-          "surviving_changes": 0.9333333333333333,
           "cost_per_surviving_change": null
         }
       ]
