@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-19T09:20:31.846Z",
+  "generated_at": "2026-12-19T09:20:33.302Z",
   "reviews": [
+    {
+      "repo": "danielrwhitaker/ordinality",
+      "slug": "danielrwhitaker__ordinality",
+      "href": "/r/danielrwhitaker/ordinality",
+      "outcome": "ok",
+      "generated_at": "2026-12-19T09:20:18.394Z",
+      "finished_at": "2026-12-19T09:20:33Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50470069661",
+      "label": "insufficient_data",
+      "sessions": 4,
+      "mature_sessions": 4,
+      "setups": [
+        {
+          "setup_id": "177cc8054510",
+          "label": "Antigravity · gemini-helium-high",
+          "harness": "Antigravity",
+          "model": "gemini-helium-high",
+          "sessions": 4,
+          "mature_sessions": 4,
+          "spend_usd": null,
+          "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "teslamint/entirecontext",
       "slug": "teslamint__entirecontext",
