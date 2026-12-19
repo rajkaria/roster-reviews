@@ -1,8 +1,8 @@
 {
-  "id": "BbrSofiane__sof-pi-20261217095847",
+  "id": "BbrSofiane__sof-pi-20261219092021",
   "repo": "BbrSofiane/sof-pi",
-  "created_at": "2026-12-17T09:58:47.705Z",
-  "generated_at": "2026-12-17T09:58:47.705Z",
+  "created_at": "2026-12-19T09:20:21.461Z",
+  "generated_at": "2026-12-19T09:20:21.461Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -36,10 +36,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.020172910662824207,
+      "survival": 0,
       "reverted": 1,
       "rework_human": 0,
-      "surviving_changes": 0.020172910662824207,
+      "surviving_changes": 0,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
@@ -55,10 +55,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.6005902606984752,
-      "reverted": 0,
-      "rework_human": 0.4095966620305981,
-      "surviving_changes": 0.6005902606984752,
+      "survival": 0.017707820954254796,
+      "reverted": 1,
+      "rework_human": 0.9654612888270746,
+      "surviving_changes": 0.017707820954254796,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
@@ -112,10 +112,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0.25,
-      "survival": 0.4850949741081382,
+      "survival": 0.47994394135403196,
       "reverted": 0.25,
       "rework_human": 0,
-      "surviving_changes": 3.8807597928651054,
+      "surviving_changes": 3.8395515308322556,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
@@ -169,10 +169,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 1,
-      "survival": 0.746873652436395,
+      "survival": 0.7464424320827944,
       "reverted": 0,
       "rework_human": 0,
-      "surviving_changes": 4.48124191461837,
+      "surviving_changes": 4.478654592496766,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
@@ -202,26 +202,26 @@
       "model": "gemini-4-neon",
       "rules_hash": null,
       "sessions": 1,
-      "mature_sessions": 0,
+      "mature_sessions": 1,
       "spend_usd": null,
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": null,
-      "reverted": null,
-      "rework_human": null,
-      "surviving_changes": 0,
+      "survival": 0.6428571428571429,
+      "reverted": 0,
+      "rework_human": 0.003676470588235294,
+      "surviving_changes": 0.6428571428571429,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     }
   ],
   "label": "no_suspect",
   "suspect": null,
-  "odds_ratio": 7.3999999999999995,
+  "odds_ratio": 8.151515151515152,
   "ci95": [
-    0.465511313619821,
-    117.634090510466
+    0.5213148201532459,
+    127.46079086308775
   ],
-  "p_value": 0.40747902330119995,
+  "p_value": 0.3537652185690272,
   "evidence_level": "A"
 }
