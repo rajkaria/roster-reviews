@@ -1,0 +1,34 @@
+{
+  "id": "Irwingduran__brujula-20261219092019",
+  "repo": "Irwingduran/brujula",
+  "created_at": "2026-12-19T09:20:19.420Z",
+  "generated_at": "2026-12-19T09:20:19.420Z",
+  "has_entire_data": true,
+  "setups": [
+    {
+      "setup_id": "a8d232963e92",
+      "label": "Codex · unknown",
+      "harness": "Codex",
+      "model": "unknown",
+      "rules_hash": null,
+      "sessions": 1,
+      "mature_sessions": 0,
+      "spend_usd": null,
+      "priced_sessions": 0,
+      "spend_lower_bound": false,
+      "unattended": 1,
+      "survival": null,
+      "reverted": null,
+      "rework_human": null,
+      "surviving_changes": 0,
+      "cost_per_surviving_change": null,
+      "evidence_level": "A"
+    }
+  ],
+  "label": "insufficient_data",
+  "suspect": null,
+  "odds_ratio": null,
+  "ci95": null,
+  "p_value": null,
+  "evidence_level": "A"
+}

@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-19T09:20:18.017Z",
+  "generated_at": "2026-12-19T09:20:21.022Z",
   "reviews": [
+    {
+      "repo": "Irwingduran/brujula",
+      "slug": "Irwingduran__brujula",
+      "href": "/r/Irwingduran/brujula",
+      "outcome": "ok",
+      "generated_at": "2026-12-19T09:20:19.420Z",
+      "finished_at": "2026-12-19T09:20:21Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50470071581",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "a8d232963e92",
+          "label": "Codex · unknown",
+          "harness": "Codex",
+          "model": "unknown",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "Ho1yShif/ho1yshif.github.io",
       "slug": "Ho1yShif__ho1yshif.github.io",
