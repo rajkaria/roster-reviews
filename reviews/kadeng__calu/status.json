@@ -1,0 +1,13 @@
+{
+  "job": "disc-20261219-002",
+  "repo": "kadeng/calu",
+  "outcome": "ok",
+  "error": null,
+  "run_id": 50470055230,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50470055230",
+  "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
+  "target_head": "c912e3c8051ce1bfddfb14d5014829cf8b23f286",
+  "checkpoint_head": null,
+  "started_at": "2026-12-19T09:20:08Z",
+  "finished_at": "2026-12-19T09:20:46Z"
+}
