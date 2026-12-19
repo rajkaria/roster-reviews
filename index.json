@@ -1,6 +1,68 @@
 {
-  "generated_at": "2026-12-19T09:20:21.022Z",
+  "generated_at": "2026-12-19T09:20:22.978Z",
   "reviews": [
+    {
+      "repo": "rajatvig/dotfiles",
+      "slug": "rajatvig__dotfiles",
+      "href": "/r/rajatvig/dotfiles",
+      "outcome": "ok",
+      "generated_at": "2026-12-19T09:20:17.491Z",
+      "finished_at": "2026-12-19T09:20:22Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50470065550",
+      "label": "no_suspect",
+      "sessions": 18,
+      "mature_sessions": 17,
+      "setups": [
+        {
+          "setup_id": "0894fa896d2c",
+          "label": "Claude Code · claude-fable-5-2 (rules 073509)",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-2",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.9,
+          "surviving_changes": 1.8,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "9c1e2c07abb1",
+          "label": "Claude Code · claude-fable-5-2 (rules e3b0c4)",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-2",
+          "sessions": 14,
+          "mature_sessions": 13,
+          "spend_usd": null,
+          "survival": 0.8643292897022116,
+          "surviving_changes": 11.23628076612875,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "c0e52d1377ae",
+          "label": "Claude Code · claude-fable-5-2 (rules f12f95)",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-2",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "cadaacfff36d",
+          "label": "Claude Code · claude-fable-5-1",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-1",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.9363636363636364,
+          "surviving_changes": 0.9363636363636364,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "Irwingduran/brujula",
       "slug": "Irwingduran__brujula",
@@ -3948,68 +4010,6 @@
           "spend_usd": null,
           "survival": null,
           "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "rajatvig/dotfiles",
-      "slug": "rajatvig__dotfiles",
-      "href": "/r/rajatvig/dotfiles",
-      "outcome": "ok",
-      "generated_at": "2026-12-14T19:27:50.471Z",
-      "finished_at": "2026-12-14T19:27:53Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49372799940",
-      "label": "no_suspect",
-      "sessions": 17,
-      "mature_sessions": 17,
-      "setups": [
-        {
-          "setup_id": "0894fa896d2c",
-          "label": "Claude Code · claude-fable-5-2 (rules 073509)",
-          "harness": "Claude Code",
-          "model": "claude-fable-5-2",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 0.9,
-          "surviving_changes": 1.8,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "9c1e2c07abb1",
-          "label": "Claude Code · claude-fable-5-2 (rules e3b0c4)",
-          "harness": "Claude Code",
-          "model": "claude-fable-5-2",
-          "sessions": 13,
-          "mature_sessions": 13,
-          "spend_usd": null,
-          "survival": 0.8643292897022116,
-          "surviving_changes": 11.23628076612875,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "c0e52d1377ae",
-          "label": "Claude Code · claude-fable-5-2 (rules f12f95)",
-          "harness": "Claude Code",
-          "model": "claude-fable-5-2",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "cadaacfff36d",
-          "label": "Claude Code · claude-fable-5-1",
-          "harness": "Claude Code",
-          "model": "claude-fable-5-1",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0.9363636363636364,
-          "surviving_changes": 0.9363636363636364,
           "cost_per_surviving_change": null
         }
       ]
