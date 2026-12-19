@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-18T09:45:41.287Z",
+  "generated_at": "2026-12-19T09:20:18.017Z",
   "reviews": [
+    {
+      "repo": "Ho1yShif/ho1yshif.github.io",
+      "slug": "Ho1yShif__ho1yshif.github.io",
+      "href": "/r/Ho1yShif/ho1yshif.github.io",
+      "outcome": "ok",
+      "generated_at": "2026-12-19T09:20:15.645Z",
+      "finished_at": "2026-12-19T09:20:17Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50470059817",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "958774a0cd1d",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": 1.5816416,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "elviskahoro/mojo-tui",
       "slug": "elviskahoro__mojo-tui",
