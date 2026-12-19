@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-19T09:20:22.978Z",
+  "generated_at": "2026-12-19T09:20:25.306Z",
   "reviews": [
+    {
+      "repo": "jai-dewani/aiwritesblogs",
+      "slug": "jai-dewani__aiwritesblogs",
+      "href": "/r/jai-dewani/aiwritesblogs",
+      "outcome": "ok",
+      "generated_at": "2026-12-19T09:20:23.579Z",
+      "finished_at": "2026-12-19T09:20:25Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50470077378",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 2,
+      "setups": [
+        {
+          "setup_id": "66e99877fde1",
+          "label": "Antigravity · unknown",
+          "harness": "Antigravity",
+          "model": "unknown",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 2,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "rajatvig/dotfiles",
       "slug": "rajatvig__dotfiles",
@@ -1100,32 +1126,6 @@
           "survival": 0.9980353634577603,
           "surviving_changes": 0.9980353634577603,
           "cost_per_surviving_change": 62.14544761732284
-        }
-      ]
-    },
-    {
-      "repo": "jai-dewani/aiwritesblogs",
-      "slug": "jai-dewani__aiwritesblogs",
-      "href": "/r/jai-dewani/aiwritesblogs",
-      "outcome": "ok",
-      "generated_at": "2026-12-18T09:43:58.575Z",
-      "finished_at": "2026-12-18T09:44:00Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50268965820",
-      "label": "insufficient_data",
-      "sessions": 2,
-      "mature_sessions": 2,
-      "setups": [
-        {
-          "setup_id": "66e99877fde1",
-          "label": "Antigravity · unknown",
-          "harness": "Antigravity",
-          "model": "unknown",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 2,
-          "cost_per_surviving_change": null
         }
       ]
     },
