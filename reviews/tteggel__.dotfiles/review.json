@@ -1,8 +1,8 @@
 {
-  "id": "tteggel__.dotfiles-20261206120205",
+  "id": "tteggel__.dotfiles-20261219092021",
   "repo": "tteggel/.dotfiles",
-  "created_at": "2026-12-06T12:02:05.490Z",
-  "generated_at": "2026-12-06T12:02:05.490Z",
+  "created_at": "2026-12-19T09:20:21.021Z",
+  "generated_at": "2026-12-19T09:20:21.021Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -22,6 +22,25 @@
       "rework_human": 0,
       "surviving_changes": 1,
       "cost_per_surviving_change": 5.447584,
+      "evidence_level": "A"
+    },
+    {
+      "setup_id": "13c50cfb184d",
+      "label": "Claude Code · claude-opus-5-5 (rules e3b0c4)",
+      "harness": "Claude Code",
+      "model": "claude-opus-5-5",
+      "rules_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "spend_usd": 1.66697,
+      "priced_sessions": 1,
+      "spend_lower_bound": false,
+      "unattended": 0,
+      "survival": null,
+      "reverted": null,
+      "rework_human": null,
+      "surviving_changes": 0,
+      "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
     {
@@ -74,10 +93,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.8067895416745793,
+      "survival": 0.7961138282392775,
       "reverted": 0,
       "rework_human": 0.20940322701150868,
-      "surviving_changes": 3.227158166698317,
+      "surviving_changes": 3.18445531295711,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
@@ -112,10 +131,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0.2,
-      "survival": 0.61273080433409,
+      "survival": 0.6094919379373288,
       "reverted": 0,
       "rework_human": 0.043410852713178294,
-      "surviving_changes": 3.06365402167045,
+      "surviving_changes": 3.047459689686644,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
@@ -177,6 +196,25 @@
       "evidence_level": "A"
     },
     {
+      "setup_id": "87587b9f65e0",
+      "label": "Codex · gpt-6.2-sol",
+      "harness": "Codex",
+      "model": "gpt-6.2-sol",
+      "rules_hash": null,
+      "sessions": 2,
+      "mature_sessions": 0,
+      "spend_usd": null,
+      "priced_sessions": 0,
+      "spend_lower_bound": false,
+      "unattended": 0.5,
+      "survival": null,
+      "reverted": null,
+      "rework_human": null,
+      "surviving_changes": 0,
+      "cost_per_surviving_change": null,
+      "evidence_level": "A"
+    },
+    {
       "setup_id": "8cbaab99db41",
       "label": "Claude Code · claude-opus-5",
       "harness": "Claude Code",
@@ -212,6 +250,25 @@
       "rework_human": 0,
       "surviving_changes": 1,
       "cost_per_surviving_change": 0.918695,
+      "evidence_level": "A"
+    },
+    {
+      "setup_id": "bcd0857b01b4",
+      "label": "Codex · gpt-6.1-sol (rules unknown)",
+      "harness": "Codex",
+      "model": "gpt-6.1-sol",
+      "rules_hash": null,
+      "sessions": 1,
+      "mature_sessions": 1,
+      "spend_usd": null,
+      "priced_sessions": 0,
+      "spend_lower_bound": false,
+      "unattended": 0,
+      "survival": 1,
+      "reverted": 0,
+      "rework_human": 0,
+      "surviving_changes": 1,
+      "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
     {

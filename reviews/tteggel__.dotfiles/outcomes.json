@@ -8,7 +8,7 @@
     "rework_agent": 0,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": 0.2848754301641361,
+    "difficulty": 0.37317705141756785,
     "tercile": 3
   },
   {
@@ -20,7 +20,7 @@
     "rework_agent": 0.4444444444444444,
     "unattended": true,
     "tests_at_commit": null,
-    "difficulty": -0.2903230621496774,
+    "difficulty": -0.2311381485672906,
     "tercile": 1
   },
   {
@@ -32,7 +32,7 @@
     "rework_agent": 0,
     "unattended": true,
     "tests_at_commit": null,
-    "difficulty": -0.3436729689973863,
+    "difficulty": -0.2885832535545346,
     "tercile": 1
   },
   {
@@ -44,7 +44,7 @@
     "rework_agent": 0,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": 0.6918864947022089,
+    "difficulty": 0.8279502079085463,
     "tercile": 3
   },
   {
@@ -56,7 +56,7 @@
     "rework_agent": 0,
     "unattended": true,
     "tests_at_commit": null,
-    "difficulty": -0.34820166938383257,
+    "difficulty": -0.2906920915567011,
     "tercile": 1
   },
   {
@@ -68,7 +68,7 @@
     "rework_agent": null,
     "unattended": true,
     "tests_at_commit": null,
-    "difficulty": -0.3599396322757624,
+    "difficulty": -0.34170205635646594,
     "tercile": 1
   },
   {
@@ -80,7 +80,7 @@
     "rework_agent": 0.045454545454545456,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": 0.15541004735702094,
+    "difficulty": 0.23274558567484877,
     "tercile": 3
   },
   {
@@ -92,7 +92,7 @@
     "rework_agent": 0.045454545454545456,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": -0.043319598067985216,
+    "difficulty": 0.01973371442884314,
     "tercile": 2
   },
   {
@@ -104,7 +104,7 @@
     "rework_agent": 0.045454545454545456,
     "unattended": true,
     "tests_at_commit": null,
-    "difficulty": -0.07416287346282395,
+    "difficulty": -0.012813997060501958,
     "tercile": 2
   },
   {
@@ -116,8 +116,8 @@
     "rework_agent": 0,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": -0.286271897582818,
-    "tercile": 1
+    "difficulty": -0.22474317478756653,
+    "tercile": 2
   },
   {
     "session_id": "01a0f6c9-a2d3-7db2-bd18-f26169d4fd1e",
@@ -128,7 +128,7 @@
     "rework_agent": 0,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": -0.5153351259150406,
+    "difficulty": -0.45685734456777055,
     "tercile": 1
   },
   {
@@ -140,7 +140,7 @@
     "rework_agent": null,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": -0.32576446656944397,
+    "difficulty": -0.2712001303697035,
     "tercile": 1
   },
   {
@@ -152,7 +152,7 @@
     "rework_agent": 0.043010752688172046,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": -0.05015720761034226,
+    "difficulty": 0.007155831509626176,
     "tercile": 2
   },
   {
@@ -164,7 +164,7 @@
     "rework_agent": 1,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": -0.8362314332667143,
+    "difficulty": -0.7703927411025925,
     "tercile": 1
   },
   {
@@ -176,7 +176,7 @@
     "rework_agent": 1,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": -0.7871777496090004,
+    "difficulty": -0.719453339817105,
     "tercile": 1
   },
   {
@@ -188,7 +188,7 @@
     "rework_agent": 0,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": -0.5177611109985004,
+    "difficulty": -0.44600972275108564,
     "tercile": 1
   },
   {
@@ -200,7 +200,7 @@
     "rework_agent": 0.042328042328042326,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": 0.031666861254259604,
+    "difficulty": 0.09438918792097872,
     "tercile": 2
   },
   {
@@ -212,55 +212,55 @@
     "rework_agent": 0,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": -0.025423342338063183,
+    "difficulty": 0.035694349214329006,
     "tercile": 2
   },
   {
     "session_id": "01a167e6-d079-7090-b9ad-485c992f7774",
     "status": "mature",
-    "survival": 0.5303643724696356,
+    "survival": 0.5263157894736842,
     "reverted": false,
     "rework_human": 0.05426356589147287,
     "rework_agent": 0.007751937984496124,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": 0.014270746632130807,
+    "difficulty": 0.06717082793235825,
     "tercile": 2
   },
   {
     "session_id": "01a177ab-c5e5-73f0-b115-e7effd13777d",
     "status": "mature",
-    "survival": 0.5303643724696356,
+    "survival": 0.5263157894736842,
     "reverted": false,
     "rework_human": 0.05426356589147287,
     "rework_agent": 0.007751937984496124,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": 0.0428571969980789,
+    "difficulty": 0.0973369995566293,
     "tercile": 2
   },
   {
     "session_id": "01a17d36-d517-7c91-9bbf-4f35b90854a4",
     "status": "mature",
-    "survival": 0.5303643724696356,
+    "survival": 0.5263157894736842,
     "reverted": false,
     "rework_human": 0.05426356589147287,
     "rework_agent": 0.007751937984496124,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": 0.08604848861050117,
+    "difficulty": 0.14126499874413617,
     "tercile": 3
   },
   {
     "session_id": "01a17edb-8518-7001-809e-3fdb8b68b395",
     "status": "mature",
-    "survival": 0.5303643724696356,
+    "survival": 0.5263157894736842,
     "reverted": false,
     "rework_human": 0.05426356589147287,
     "rework_agent": 0.007751937984496124,
     "unattended": true,
     "tests_at_commit": null,
-    "difficulty": 0.08003028853345946,
+    "difficulty": 0.1349142257706054,
     "tercile": 3
   },
   {
@@ -272,7 +272,7 @@
     "rework_agent": 0.10204081632653061,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": -0.2126723956893924,
+    "difficulty": -0.15745510162016607,
     "tercile": 2
   },
   {
@@ -284,7 +284,7 @@
     "rework_agent": 0,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": 0.2202114839128158,
+    "difficulty": 0.2844516703994606,
     "tercile": 3
   },
   {
@@ -296,7 +296,7 @@
     "rework_agent": 0.963265306122449,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": 0.30323726656538147,
+    "difficulty": 0.3591136128677075,
     "tercile": 3
   },
   {
@@ -308,43 +308,43 @@
     "rework_agent": 0.058823529411764705,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": 0.5335196667879958,
+    "difficulty": 0.6062911168542723,
     "tercile": 3
   },
   {
     "session_id": "01a2418c-73e8-7251-a322-7786ce55b6d0",
     "status": "mature",
-    "survival": 0.8274087932647334,
+    "survival": 0.823666978484565,
     "reverted": false,
     "rework_human": 0.2052475666525603,
     "rework_agent": 0.06136267456622937,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": 0.815460651182212,
+    "difficulty": 0.8789621355775357,
     "tercile": 3
   },
   {
     "session_id": "01a24209-be9d-7fa3-adf8-0e1b57d5bb60",
     "status": "mature",
-    "survival": 0.7727272727272727,
+    "survival": 0.7424242424242424,
     "reverted": false,
     "rework_human": 0.2318840579710145,
     "rework_agent": 0.10144927536231885,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": -0.019531083967588996,
+    "difficulty": 0.04697328929496155,
     "tercile": 2
   },
   {
     "session_id": "01a24222-a906-7343-ab99-690de238762f",
     "status": "mature",
-    "survival": 0.6796536796536796,
+    "survival": 0.670995670995671,
     "reverted": false,
     "rework_human": 0.3563636363636364,
     "rework_agent": 0.01090909090909091,
     "unattended": false,
     "tests_at_commit": null,
-    "difficulty": 1.7045588866484505,
+    "difficulty": 1.7890669518218532,
     "tercile": 3
   },
   {
@@ -356,7 +356,55 @@
     "rework_agent": 0,
     "unattended": true,
     "tests_at_commit": null,
-    "difficulty": 0.07191210853572322,
+    "difficulty": 0.12300655271280592,
+    "tercile": 3
+  },
+  {
+    "session_id": "01a24bbb-33d0-7001-92b7-6b1e4d87949c",
+    "status": "mature",
+    "survival": 1,
+    "reverted": false,
+    "rework_human": 0,
+    "rework_agent": 0,
+    "unattended": false,
+    "tests_at_commit": null,
+    "difficulty": -0.785475826914728,
+    "tercile": 1
+  },
+  {
+    "session_id": "01a284f0-ff1d-7b51-8a44-e4ad2ec9b9b7",
+    "status": "not_scored",
+    "survival": null,
+    "reverted": null,
+    "rework_human": null,
+    "rework_agent": null,
+    "unattended": true,
+    "tests_at_commit": null,
+    "difficulty": -0.5321997934409365,
+    "tercile": 1
+  },
+  {
+    "session_id": "01a284fc-953e-7172-b951-a4c7562f379f",
+    "status": "too_young",
+    "survival": null,
+    "reverted": null,
+    "rework_human": null,
+    "rework_agent": null,
+    "unattended": false,
+    "tests_at_commit": null,
+    "difficulty": -0.39274786236587317,
+    "tercile": 1
+  },
+  {
+    "session_id": "dfd4f3d1-8797-4975-8891-7b86c3e5f72c",
+    "status": "too_young",
+    "survival": null,
+    "reverted": null,
+    "rework_human": null,
+    "rework_agent": null,
+    "unattended": false,
+    "tests_at_commit": null,
+    "difficulty": -0.19793372477404306,
     "tercile": 2
   }
 ]
