@@ -1,8 +1,8 @@
 {
-  "id": "rwitesh__openlog-20261218094402",
+  "id": "rwitesh__openlog-20261219092015",
   "repo": "rwitesh/openlog",
-  "created_at": "2026-12-18T09:44:02.006Z",
-  "generated_at": "2026-12-18T09:44:02.006Z",
+  "created_at": "2026-12-19T09:20:15.227Z",
+  "generated_at": "2026-12-19T09:20:15.227Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -11,17 +11,17 @@
       "harness": "Claude Code",
       "model": "claude-opus-5-5",
       "rules_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "sessions": 13,
-      "mature_sessions": 9,
-      "spend_usd": 80.1746462,
-      "priced_sessions": 13,
+      "sessions": 17,
+      "mature_sessions": 14,
+      "spend_usd": 157.073194,
+      "priced_sessions": 17,
       "spend_lower_bound": false,
-      "unattended": 0.07692307692307693,
-      "survival": 0.5639917053384189,
-      "reverted": 0,
-      "rework_human": 0.022604209139127307,
-      "surviving_changes": 5.075925348045771,
-      "cost_per_surviving_change": 10.689393259278237,
+      "unattended": 0.058823529411764705,
+      "survival": 0.5608613515652733,
+      "reverted": 0.07142857142857142,
+      "rework_human": 0.09170074605673187,
+      "surviving_changes": 7.852058921913826,
+      "cost_per_surviving_change": 18.07075010657405,
       "evidence_level": "A"
     },
     {
@@ -57,7 +57,7 @@
       "unattended": 0,
       "survival": 0.9195402298850575,
       "reverted": 0,
-      "rework_human": 0.14583333333333334,
+      "rework_human": 0.15625,
       "surviving_changes": 0.9195402298850575,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
@@ -65,11 +65,11 @@
   ],
   "label": "no_suspect",
   "suspect": null,
-  "odds_ratio": 0.2474074074074074,
+  "odds_ratio": 0.23102866779089376,
   "ci95": [
-    0.024919429982472423,
-    2.4563332822262964
+    0.02419364762670434,
+    2.2061264247860675
   ],
-  "p_value": 0.5637028141143962,
+  "p_value": 0.7236736135048749,
   "evidence_level": "A"
 }

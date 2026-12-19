@@ -1,6 +1,56 @@
 {
-  "generated_at": "2026-12-19T09:20:46.271Z",
+  "generated_at": "2026-12-19T09:20:51.461Z",
   "reviews": [
+    {
+      "repo": "rwitesh/openlog",
+      "slug": "rwitesh__openlog",
+      "href": "/r/rwitesh/openlog",
+      "outcome": "ok",
+      "generated_at": "2026-12-19T09:20:15.227Z",
+      "finished_at": "2026-12-19T09:20:51Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50470056651",
+      "label": "no_suspect",
+      "sessions": 21,
+      "mature_sessions": 18,
+      "setups": [
+        {
+          "setup_id": "13c50cfb184d",
+          "label": "Claude Code · claude-opus-5-5 (rules e3b0c4)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 17,
+          "mature_sessions": 14,
+          "spend_usd": 157.073194,
+          "survival": 0.5608613515652733,
+          "surviving_changes": 7.852058921913826,
+          "cost_per_surviving_change": 18.07075010657405
+        },
+        {
+          "setup_id": "2355281d0421",
+          "label": "Claude Code · claude-opus-5-5 (rules da248c)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 3,
+          "mature_sessions": 3,
+          "spend_usd": 13.5075564,
+          "survival": 0.6709739803094233,
+          "surviving_changes": 2.01292194092827,
+          "cost_per_surviving_change": 6.710422359334469
+        },
+        {
+          "setup_id": "36778026d732",
+          "label": "Pi · kimi-k3",
+          "harness": "Pi",
+          "model": "kimi-k3",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.9195402298850575,
+          "surviving_changes": 0.9195402298850575,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "kadeng/calu",
       "slug": "kadeng__calu",
@@ -1274,56 +1324,6 @@
           "survival": 0.9791369276380806,
           "surviving_changes": 0.9791369276380806,
           "cost_per_surviving_change": 1.9041067162050016
-        }
-      ]
-    },
-    {
-      "repo": "rwitesh/openlog",
-      "slug": "rwitesh__openlog",
-      "href": "/r/rwitesh/openlog",
-      "outcome": "ok",
-      "generated_at": "2026-12-18T09:44:02.006Z",
-      "finished_at": "2026-12-18T09:44:21Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50268945016",
-      "label": "no_suspect",
-      "sessions": 17,
-      "mature_sessions": 13,
-      "setups": [
-        {
-          "setup_id": "13c50cfb184d",
-          "label": "Claude Code · claude-opus-5-5 (rules e3b0c4)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 13,
-          "mature_sessions": 9,
-          "spend_usd": 80.1746462,
-          "survival": 0.5639917053384189,
-          "surviving_changes": 5.075925348045771,
-          "cost_per_surviving_change": 10.689393259278237
-        },
-        {
-          "setup_id": "2355281d0421",
-          "label": "Claude Code · claude-opus-5-5 (rules da248c)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 3,
-          "mature_sessions": 3,
-          "spend_usd": 13.5075564,
-          "survival": 0.6709739803094233,
-          "surviving_changes": 2.01292194092827,
-          "cost_per_surviving_change": 6.710422359334469
-        },
-        {
-          "setup_id": "36778026d732",
-          "label": "Pi · kimi-k3",
-          "harness": "Pi",
-          "model": "kimi-k3",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0.9195402298850575,
-          "surviving_changes": 0.9195402298850575,
-          "cost_per_surviving_change": null
         }
       ]
     },
