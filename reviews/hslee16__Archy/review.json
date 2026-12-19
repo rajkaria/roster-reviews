@@ -1,8 +1,8 @@
 {
-  "id": "hslee16__Archy-20261203022748",
+  "id": "hslee16__Archy-20261219092011",
   "repo": "hslee16/Archy",
-  "created_at": "2026-12-03T02:27:48.472Z",
-  "generated_at": "2026-12-03T02:27:48.472Z",
+  "created_at": "2026-12-19T09:20:11.970Z",
+  "generated_at": "2026-12-19T09:20:11.970Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -139,6 +139,25 @@
       "evidence_level": "A"
     },
     {
+      "setup_id": "6f97d80357ac",
+      "label": "Claude Code · claude-sonnet-5-5 (rules 469d92)",
+      "harness": "Claude Code",
+      "model": "claude-sonnet-5-5",
+      "rules_hash": "469d928bf9a06ef453eef3ecfc355459823aedc9715c121d3346e9d3f234eb92",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "spend_usd": 57.6709151,
+      "priced_sessions": 2,
+      "spend_lower_bound": false,
+      "unattended": 0,
+      "survival": null,
+      "reverted": null,
+      "rework_human": null,
+      "surviving_changes": 0,
+      "cost_per_surviving_change": null,
+      "evidence_level": "A"
+    },
+    {
       "setup_id": "777391836d2f",
       "label": "Claude Code · claude-sonnet-5-5 (rules b2b856)",
       "harness": "Claude Code",
@@ -205,6 +224,25 @@
       "mature_sessions": 0,
       "spend_usd": 51.808351099999996,
       "priced_sessions": 1,
+      "spend_lower_bound": false,
+      "unattended": 0,
+      "survival": null,
+      "reverted": null,
+      "rework_human": null,
+      "surviving_changes": 0,
+      "cost_per_surviving_change": null,
+      "evidence_level": "A"
+    },
+    {
+      "setup_id": "9b23344bc7c6",
+      "label": "Claude Code · claude-sonnet-5-5 (rules 5d2d0a)",
+      "harness": "Claude Code",
+      "model": "claude-sonnet-5-5",
+      "rules_hash": "5d2d0a68f7b7d5377e31b7b192ad4b79ce27019d06e6ea975b54d6edd94280f8",
+      "sessions": 4,
+      "mature_sessions": 0,
+      "spend_usd": 30.422220400000004,
+      "priced_sessions": 4,
       "spend_lower_bound": false,
       "unattended": 0,
       "survival": null,
