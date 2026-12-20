@@ -1,0 +1,13 @@
+{
+  "job": "disc-20261220-004",
+  "repo": "kbrockhoff/iac-deployer-policy-mcp",
+  "outcome": "ok",
+  "error": null,
+  "run_id": 50607702948,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50607702948",
+  "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
+  "target_head": "263aadf1c72b978bb33fe3df8690c23f5e535f7a",
+  "checkpoint_head": null,
+  "started_at": "2026-12-20T09:29:18Z",
+  "finished_at": "2026-12-20T09:29:30Z"
+}

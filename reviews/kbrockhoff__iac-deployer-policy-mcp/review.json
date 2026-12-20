@@ -1,0 +1,34 @@
+{
+  "id": "kbrockhoff__iac-deployer-policy-mcp-20261220092921",
+  "repo": "kbrockhoff/iac-deployer-policy-mcp",
+  "created_at": "2026-12-20T09:29:21.678Z",
+  "generated_at": "2026-12-20T09:29:21.678Z",
+  "has_entire_data": true,
+  "setups": [
+    {
+      "setup_id": "13c50cfb184d",
+      "label": "Claude Code · claude-opus-5-5",
+      "harness": "Claude Code",
+      "model": "claude-opus-5-5",
+      "rules_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sessions": 3,
+      "mature_sessions": 0,
+      "spend_usd": 58.6081278,
+      "priced_sessions": 3,
+      "spend_lower_bound": false,
+      "unattended": 0,
+      "survival": null,
+      "reverted": null,
+      "rework_human": null,
+      "surviving_changes": 0,
+      "cost_per_surviving_change": null,
+      "evidence_level": "A"
+    }
+  ],
+  "label": "insufficient_data",
+  "suspect": null,
+  "odds_ratio": null,
+  "ci95": null,
+  "p_value": null,
+  "evidence_level": "A"
+}
