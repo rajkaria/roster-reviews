@@ -1,7 +1,7 @@
 # Review: basher83/mothership-gitops
 
-- Review id: `basher83__mothership-gitops-20261212182319`
-- Created: 2026-12-12T18:23:19.010Z
+- Review id: `basher83__mothership-gitops-20261220092934`
+- Created: 2026-12-20T09:29:34.352Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -13,16 +13,16 @@ No suspect call: no setup has ≥ 8 mature sessions.
 
 | Setup | Harness · model | Sessions | Mature | Spend | Survival | Reverted | Rework (human) | Unattended | $/surviving change | Evidence |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
-| `13c50cfb184d` | Claude Code · claude-opus-5-5 (rules e3b0c4) | 5 | 4 | $24.44 | 86.1% | 0.0% | 0.0% | 0.0% | $6.60 | A |
+| `13c50cfb184d` | Claude Code · claude-opus-5-5 (rules e3b0c4) | 9 | 5 | $32.66 | 80.0% | 0.0% | 0.0% | 11.1% | $6.23 | A |
 | `6f06b406f813` | Codex · gpt-6.1-sol | 1 | 1 | unknown (0/1 priced) | 100.0% | 0.0% | 0.0% | 0.0% | — | A |
 | `8a9c8f4738c1` | Claude Code · claude-opus-5-5 (rules 24c050) | 1 | 1 | $1.51 | 0.0% | 100.0% | 0.0% | 0.0% | — | A |
 | `9c1e2c07abb1` | Claude Code · claude-fable-5-2 | 1 | 1 | unknown (0/1 priced) | 2.2% | 0.0% | 0.0% | 0.0% | — | A |
-| `ea17200c83a3` | Pi · claude-opus-5-5 | 1 | 1 | $1.90 | 100.0% | 0.0% | 0.0% | 0.0% | $1.90 | A |
+| `ea17200c83a3` | Pi · claude-opus-5-5 | 1 | 1 | $1.90 | 96.2% | 0.0% | 0.0% | 0.0% | $1.97 | A |
 | `f30a8fb79354` | Codex · gpt-5.6-sol | 1 | 1 | unknown (0/1 priced) | 100.0% | 0.0% | 0.0% | 0.0% | — | A |
 
 ## Notes
 
-- 2 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
+- 5 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
 - 4 sessions have no price (unknown model, or a price that depends on prompt size)
 - 1 sessions have no setup because their rules hash is unknown
 - suspect call: no setup has ≥ 8 mature sessions

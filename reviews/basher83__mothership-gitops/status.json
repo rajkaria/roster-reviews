@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261212-005",
+  "job": "disc-20261220-006",
   "repo": "basher83/mothership-gitops",
   "outcome": "ok",
   "error": null,
-  "run_id": 49009589369,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49009589369",
+  "run_id": 50607706075,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50607706075",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "fd001dc36c48185e8bdd6d8b44393cff9ded1e44",
+  "target_head": "45da21557fe1c0670454f123efbd8d005998a825",
   "checkpoint_head": null,
-  "started_at": "2026-12-12T18:23:14Z",
-  "finished_at": "2026-12-12T18:23:27Z"
+  "started_at": "2026-12-20T09:29:28Z",
+  "finished_at": "2026-12-20T09:29:41Z"
 }

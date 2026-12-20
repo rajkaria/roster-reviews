@@ -1,8 +1,8 @@
 {
-  "id": "basher83__mothership-gitops-20261212182319",
+  "id": "basher83__mothership-gitops-20261220092934",
   "repo": "basher83/mothership-gitops",
-  "created_at": "2026-12-12T18:23:19.010Z",
-  "generated_at": "2026-12-12T18:23:19.010Z",
+  "created_at": "2026-12-20T09:29:34.352Z",
+  "generated_at": "2026-12-20T09:29:34.352Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -11,17 +11,17 @@
       "harness": "Claude Code",
       "model": "claude-opus-5-5",
       "rules_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "sessions": 5,
-      "mature_sessions": 4,
-      "spend_usd": 24.4398898,
-      "priced_sessions": 5,
+      "sessions": 9,
+      "mature_sessions": 5,
+      "spend_usd": 32.655720599999995,
+      "priced_sessions": 9,
       "spend_lower_bound": false,
-      "unattended": 0,
-      "survival": 0.8611111111111112,
+      "unattended": 0.1111111111111111,
+      "survival": 0.8,
       "reverted": 0,
       "rework_human": 0,
-      "surviving_changes": 3.4444444444444446,
-      "cost_per_surviving_change": 6.5997504,
+      "surviving_changes": 4,
+      "cost_per_surviving_change": 6.229195,
       "evidence_level": "A"
     },
     {
@@ -93,11 +93,11 @@
       "priced_sessions": 1,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 1,
+      "survival": 0.9622641509433962,
       "reverted": 0,
       "rework_human": 0,
-      "surviving_changes": 1,
-      "cost_per_surviving_change": 1.8973938000000001,
+      "surviving_changes": 0.9622641509433962,
+      "cost_per_surviving_change": 1.9718014000000001,
       "evidence_level": "A"
     },
     {
