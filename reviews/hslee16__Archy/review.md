@@ -1,7 +1,7 @@
 # Review: hslee16/Archy
 
-- Review id: `hslee16__Archy-20261219092011`
-- Created: 2026-12-19T09:20:11.970Z
+- Review id: `hslee16__Archy-20261220092922`
+- Created: 2026-12-20T09:29:22.300Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -20,7 +20,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 | `2566075cb9c5` | Claude Code · claude-opus-5-5 (rules 9852cd) | 1 | 0 | $12.17 | too young | too young | too young | 0.0% | — | A |
 | `3c2bdc241897` | Claude Code · claude-sonnet-5-5 (rules bd1ede) | 5 | 0 | $160.25 | too young | too young | too young | 20.0% | — | A |
 | `521650daa61e` | Claude Code · claude-sonnet-5-5 (rules a3fd13) | 2 | 0 | $3.08 | too young | too young | too young | 50.0% | — | A |
-| `6f97d80357ac` | Claude Code · claude-sonnet-5-5 (rules 469d92) | 2 | 0 | $57.67 | too young | too young | too young | 0.0% | — | A |
+| `6f97d80357ac` | Claude Code · claude-sonnet-5-5 (rules 469d92) | 2 | 0 | $80.09 | too young | too young | too young | 0.0% | — | A |
 | `777391836d2f` | Claude Code · claude-sonnet-5-5 (rules b2b856) | 1 | 0 | $0.14 | too young | too young | too young | 100.0% | — | A |
 | `86f2b06d300f` | Claude Code · claude-sonnet-5-5 (rules ea6dcf) | 5 | 0 | $23.91 | too young | too young | too young | 0.0% | — | A |
 | `89db0177573d` | Claude Code · claude-opus-5-5 (rules ea6dcf) | 1 | 0 | $34.89 | too young | too young | too young | 0.0% | — | A |
