@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-20T09:29:49.726Z",
+  "generated_at": "2026-12-20T09:30:05.384Z",
   "reviews": [
+    {
+      "repo": "phishdirectory/core",
+      "slug": "phishdirectory__core",
+      "href": "/r/phishdirectory/core",
+      "outcome": "ok",
+      "generated_at": "2026-12-20T09:29:19.627Z",
+      "finished_at": "2026-12-20T09:30:05Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50607698837",
+      "label": "insufficient_data",
+      "sessions": 20,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "13c50cfb184d",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 19,
+          "mature_sessions": 0,
+          "spend_usd": 200.49199539999995,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "9c1e2c07abb1",
+          "label": "Claude Code · claude-fable-5-2",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-2",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "thorgas/Youmotion",
       "slug": "thorgas__Youmotion",
