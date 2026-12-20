@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-20T09:29:36.971Z",
+  "generated_at": "2026-12-20T09:29:38.892Z",
   "reviews": [
+    {
+      "repo": "orin-dx/wisp",
+      "slug": "orin-dx__wisp",
+      "href": "/r/orin-dx/wisp",
+      "outcome": "ok",
+      "generated_at": "2026-12-20T09:29:19.418Z",
+      "finished_at": "2026-12-20T09:29:38Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50607700173",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 1,
+      "setups": [
+        {
+          "setup_id": "3c50505db2ea",
+          "label": "Claude Code · claude-fable-5-1",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-1",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.9918858421936206,
+          "surviving_changes": 0.9918858421936206,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "c66b66662588",
+          "label": "Claude Code · claude-sonnet-5-5",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 11.1151297,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "Diogenesoftoronto/keating",
       "slug": "Diogenesoftoronto__keating",
