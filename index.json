@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-21T10:44:22.009Z",
+  "generated_at": "2026-12-21T10:44:28.335Z",
   "reviews": [
+    {
+      "repo": "vinput-universe/vinput",
+      "slug": "vinput-universe__vinput",
+      "href": "/r/vinput-universe/vinput",
+      "outcome": "ok",
+      "generated_at": "2026-12-21T10:44:02.305Z",
+      "finished_at": "2026-12-21T10:44:28Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50783064133",
+      "label": "insufficient_data",
+      "sessions": 0,
+      "mature_sessions": 0,
+      "setups": []
+    },
     {
       "repo": "jai-dewani/aiwritesblogs",
       "slug": "jai-dewani__aiwritesblogs",
@@ -3452,19 +3465,6 @@
           "cost_per_surviving_change": 2.2605514021352313
         }
       ]
-    },
-    {
-      "repo": "vinput-universe/vinput",
-      "slug": "vinput-universe__vinput",
-      "href": "/r/vinput-universe/vinput",
-      "outcome": "ok",
-      "generated_at": "2026-12-17T09:58:26.524Z",
-      "finished_at": "2026-12-17T09:58:56Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50026170786",
-      "label": "insufficient_data",
-      "sessions": 0,
-      "mature_sessions": 0,
-      "setups": []
     },
     {
       "repo": "amjadsaadeh/doorbell-detector",
