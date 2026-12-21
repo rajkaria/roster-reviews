@@ -1,7 +1,7 @@
 # Review: basher83/tailnet-microservices
 
-- Review id: `basher83__tailnet-microservices-20261211194258`
-- Created: 2026-12-11T19:42:58.402Z
+- Review id: `basher83__tailnet-microservices-20261221104401`
+- Created: 2026-12-21T10:44:01.141Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -13,12 +13,12 @@ No suspect call: no setup has ≥ 8 mature sessions.
 
 | Setup | Harness · model | Sessions | Mature | Spend | Survival | Reverted | Rework (human) | Unattended | $/surviving change | Evidence |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
-| `0adce50c1119` | Antigravity · gemini-4-neon-medium | 2 | 2 | unknown (0/2 priced) | 100.0% | 0.0% | 0.0% | 50.0% | — | A |
-| `13c50cfb184d` | Claude Code · claude-opus-5-5 (rules e3b0c4) | 7 | 4 | $43.65 | 80.9% | 0.0% | 0.3% | 0.0% | $10.42 | A |
+| `0adce50c1119` | Antigravity · gemini-4-neon-medium | 2 | 2 | unknown (0/2 priced) | 97.7% | 0.0% | 0.0% | 50.0% | — | A |
+| `13c50cfb184d` | Claude Code · claude-opus-5-5 (rules e3b0c4) | 10 | 7 | $50.37 | 74.5% | 0.0% | 0.2% | 0.0% | $8.37 | A |
 | `1911f8b66fdf` | Pi · gpt-5.6-terra | 1 | 1 | unknown (0/1 priced) | 100.0% | 0.0% | 0.0% | 100.0% | — | A |
 | `2be35fd8b796` | Pi · claude-sonnet-5 | 4 | 4 | unknown (0/4 priced) | 71.9% | 0.0% | 0.0% | 100.0% | — | A |
 | `2d970e980093` | Claude Code · claude-opus-4-8[1m] | 2 | 2 | unknown (0/2 priced) | 91.7% | 0.0% | 7.7% | 0.0% | — | A |
-| `37615a0522f2` | Copilot CLI · claude-opus-5-5 (rules unknown) | 1 | 1 | $9.86 | 100.0% | 0.0% | 0.0% | 0.0% | $9.86 | A |
+| `37615a0522f2` | Copilot CLI · claude-opus-5-5 (rules unknown) | 1 | 1 | $9.86 | 98.6% | 0.0% | 0.0% | 0.0% | $10.00 | A |
 | `4723f3b2575d` | Antigravity · gemini-4-carbon-medium | 2 | 2 | unknown (0/2 priced) | 97.6% | 0.0% | 0.0% | 0.0% | — | A |
 | `4c2041aa2c7e` | Claude Code · claude-opus-4-6 | 5 | 5 | unknown (0/5 priced) | 72.1% | 0.0% | 0.0% | 60.0% | — | A |
 | `5b4ebee9f363` | Pi · claude-haiku-5-5 | 1 | 1 | $0.00 | 100.0% | 0.0% | 0.0% | 100.0% | $0.00 | A |
