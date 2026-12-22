@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261211-007",
+  "job": "disc-20261222-006",
   "repo": "dhamnaik-lab/Eod-Charting-Platform",
   "outcome": "ok",
   "error": null,
-  "run_id": 48861128419,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/48861128419",
+  "run_id": 51033258596,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51033258596",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "48ff95b87536ba714973d15239e9465a87781e87",
+  "target_head": "67cf82bd7ba6701407382c98a6896703e784ec57",
   "checkpoint_head": null,
-  "started_at": "2026-12-11T19:43:02Z",
-  "finished_at": "2026-12-11T19:43:34Z"
+  "started_at": "2026-12-22T10:23:51Z",
+  "finished_at": "2026-12-22T10:24:33Z"
 }
