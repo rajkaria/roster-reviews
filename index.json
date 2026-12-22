@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-22T10:23:58.072Z",
+  "generated_at": "2026-12-22T10:23:59.924Z",
   "reviews": [
+    {
+      "repo": "0Faust/MephistoOS",
+      "slug": "0Faust__MephistoOS",
+      "href": "/r/0Faust/MephistoOS",
+      "outcome": "ok",
+      "generated_at": "2026-12-22T10:23:51.119Z",
+      "finished_at": "2026-12-22T10:23:59Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51033243638",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 1,
+      "setups": [
+        {
+          "setup_id": "005249a7e18f",
+          "label": "Antigravity · gemini-4-neon-medium",
+          "harness": "Antigravity",
+          "model": "gemini-4-neon-medium",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "maxforasteiro/trmnl-byos-rs",
       "slug": "maxforasteiro__trmnl-byos-rs",
@@ -675,32 +701,6 @@
           "survival": 0.7244897959183674,
           "surviving_changes": 0.7244897959183674,
           "cost_per_surviving_change": 2.3235559830985912
-        }
-      ]
-    },
-    {
-      "repo": "0Faust/MephistoOS",
-      "slug": "0Faust__MephistoOS",
-      "href": "/r/0Faust/MephistoOS",
-      "outcome": "ok",
-      "generated_at": "2026-12-21T10:44:00.833Z",
-      "finished_at": "2026-12-21T10:44:03Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50783057573",
-      "label": "insufficient_data",
-      "sessions": 1,
-      "mature_sessions": 1,
-      "setups": [
-        {
-          "setup_id": "005249a7e18f",
-          "label": "Antigravity · gemini-4-neon-medium",
-          "harness": "Antigravity",
-          "model": "gemini-4-neon-medium",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": null
         }
       ]
     },
