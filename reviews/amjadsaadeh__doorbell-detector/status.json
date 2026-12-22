@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261217-013",
+  "job": "disc-20261222-015",
   "repo": "amjadsaadeh/doorbell-detector",
   "outcome": "ok",
   "error": null,
-  "run_id": 50026193007,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/50026193007",
+  "run_id": 51033290287,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51033290287",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "fa7bd30b0601ac5210d8aef753bd12ee5d117a35",
+  "target_head": "586407dae47b0a3874ba1a8020733ccb30fa885d",
   "checkpoint_head": "6ad97e96f7ee3b340d1dfb130f5e70da50ad637b",
-  "started_at": "2026-12-17T09:58:32Z",
-  "finished_at": "2026-12-17T09:58:49Z"
+  "started_at": "2026-12-22T10:24:02Z",
+  "finished_at": "2026-12-22T10:24:10Z"
 }
