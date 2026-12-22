@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-22T10:23:54.738Z",
+  "generated_at": "2026-12-22T10:23:58.072Z",
   "reviews": [
+    {
+      "repo": "maxforasteiro/trmnl-byos-rs",
+      "slug": "maxforasteiro__trmnl-byos-rs",
+      "href": "/r/maxforasteiro/trmnl-byos-rs",
+      "outcome": "ok",
+      "generated_at": "2026-12-22T10:23:54.880Z",
+      "finished_at": "2026-12-22T10:23:58Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51033251250",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "ca4612704c98",
+          "label": "OpenCode · claude-sonnet-5.5",
+          "harness": "OpenCode",
+          "model": "claude-sonnet-5.5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "manish0467/batua",
       "slug": "manish0467__batua",
