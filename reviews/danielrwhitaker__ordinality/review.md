@@ -1,7 +1,7 @@
 # Review: danielrwhitaker/ordinality
 
-- Review id: `danielrwhitaker__ordinality-20261219092018`
-- Created: 2026-12-19T09:20:18.394Z
+- Review id: `danielrwhitaker__ordinality-20261222102359`
+- Created: 2026-12-22T10:23:59.727Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
