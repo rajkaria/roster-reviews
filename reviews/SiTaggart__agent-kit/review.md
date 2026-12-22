@@ -1,7 +1,7 @@
 # Review: SiTaggart/agent-kit
 
-- Review id: `SiTaggart__agent-kit-20261219092017`
-- Created: 2026-12-19T09:20:17.938Z
+- Review id: `SiTaggart__agent-kit-20261222102411`
+- Created: 2026-12-22T10:24:11.502Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -16,7 +16,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 | `279ec7a23942` | Codex · gpt-5.6-sol (rules unknown) | 1 | 1 | unknown (0/1 priced) | 0.0% | 0.0% | 0.0% | 100.0% | — | A |
 | `2d85cbd77647` | Codex · gpt-5.6-sol (rules unknown) | 2 | 2 | unknown (0/2 priced) | 0.0% | 0.0% | 0.0% | 50.0% | — | A |
 | `58eae473cb59` | Codex · gpt-6-sol | 2 | 2 | unknown (0/2 priced) | 0.0% | 0.0% | 0.0% | 100.0% | — | A |
-| `63a5305f44f0` | Codex · gpt-6.3-astra | 3 | 0 | unknown (0/3 priced) | too young | too young | too young | 66.7% | — | A |
+| `63a5305f44f0` | Codex · gpt-6.3-astra | 4 | 2 | unknown (0/4 priced) | 0.0% | 0.0% | 0.0% | 50.0% | — | A |
 | `677d18326ace` | Codex · gpt-5.6-sol (rules unknown) | 2 | 2 | unknown (0/2 priced) | 0.0% | 50.0% | 50.0% | 50.0% | — | A |
 | `798762e02460` | Claude Code · claude-fable-5 (rules unknown) | 1 | 1 | unknown (0/1 priced) | 0.0% | 0.0% | 0.0% | 0.0% | — | A |
 | `88ba5a74eaa9` | Codex · gpt-6.1-sol | 5 | 5 | unknown (0/5 priced) | 29.0% | 0.0% | 7.0% | 60.0% | — | A |
@@ -37,7 +37,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 
 ## Notes
 
-- 11 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
-- 36 sessions have no price (unknown model, or a price that depends on prompt size)
+- 10 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
+- 37 sessions have no price (unknown model, or a price that depends on prompt size)
 - 8 sessions have no setup because their rules hash is unknown
 - suspect call: no setup has ≥ 8 mature sessions
