@@ -1,8 +1,8 @@
 {
-  "id": "hslee16__Archy-20261220092922",
+  "id": "hslee16__Archy-20261222102356",
   "repo": "hslee16/Archy",
-  "created_at": "2026-12-20T09:29:22.300Z",
-  "generated_at": "2026-12-20T09:29:22.300Z",
+  "created_at": "2026-12-22T10:23:56.163Z",
+  "generated_at": "2026-12-22T10:23:56.163Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -253,6 +253,44 @@
       "evidence_level": "A"
     },
     {
+      "setup_id": "a360a2bffe28",
+      "label": "Claude Code · claude-sonnet-5-5 (rules 0cc578)",
+      "harness": "Claude Code",
+      "model": "claude-sonnet-5-5",
+      "rules_hash": "0cc5783fcd1c75b3eecf6e8a41dd77ed5127373c6e7dbe5900eda43a4cd9f577",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "spend_usd": 7.270224100000001,
+      "priced_sessions": 2,
+      "spend_lower_bound": false,
+      "unattended": 0.5,
+      "survival": null,
+      "reverted": null,
+      "rework_human": null,
+      "surviving_changes": 0,
+      "cost_per_surviving_change": null,
+      "evidence_level": "A"
+    },
+    {
+      "setup_id": "b90f1bd2a984",
+      "label": "Claude Code · claude-sonnet-5-6",
+      "harness": "Claude Code",
+      "model": "claude-sonnet-5-6",
+      "rules_hash": "0cc5783fcd1c75b3eecf6e8a41dd77ed5127373c6e7dbe5900eda43a4cd9f577",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "spend_usd": null,
+      "priced_sessions": 0,
+      "spend_lower_bound": false,
+      "unattended": 0,
+      "survival": null,
+      "reverted": null,
+      "rework_human": null,
+      "surviving_changes": 0,
+      "cost_per_surviving_change": null,
+      "evidence_level": "A"
+    },
+    {
       "setup_id": "d0aa7b6f1c06",
       "label": "Claude Code · claude-sonnet-5-5 (rules f9011a)",
       "harness": "Claude Code",
@@ -302,10 +340,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.8842592592592593,
+      "survival": 0.7037037037037037,
       "reverted": 0,
       "rework_human": 0,
-      "surviving_changes": 0.8842592592592593,
+      "surviving_changes": 0.7037037037037037,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     }
