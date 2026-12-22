@@ -1,0 +1,13 @@
+{
+  "job": "disc-20261222-013",
+  "repo": "rjallais/ritastar",
+  "outcome": "ok",
+  "error": null,
+  "run_id": 51033283485,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51033283485",
+  "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
+  "target_head": "ff12444cff45e54e4963dec71ae6ffc7e2206167",
+  "checkpoint_head": null,
+  "started_at": "2026-12-22T10:24:17Z",
+  "finished_at": "2026-12-22T10:24:25Z"
+}

@@ -1,6 +1,56 @@
 {
-  "generated_at": "2026-12-22T10:24:23.034Z",
+  "generated_at": "2026-12-22T10:24:25.097Z",
   "reviews": [
+    {
+      "repo": "rjallais/ritastar",
+      "slug": "rjallais__ritastar",
+      "href": "/r/rjallais/ritastar",
+      "outcome": "ok",
+      "generated_at": "2026-12-22T10:24:22.539Z",
+      "finished_at": "2026-12-22T10:24:25Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51033283485",
+      "label": "insufficient_data",
+      "sessions": 3,
+      "mature_sessions": 1,
+      "setups": [
+        {
+          "setup_id": "6d7f3e9b9b14",
+          "label": "Antigravity · gemini-helium-low",
+          "harness": "Antigravity",
+          "model": "gemini-helium-low",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "73cd0711ff7b",
+          "label": "OpenCode · muse-ember-1.1-free",
+          "harness": "OpenCode",
+          "model": "muse-ember-1.1-free",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "9c1e2c07abb1",
+          "label": "Claude Code · claude-fable-5-2",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-2",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "babamba2/superclaude-for-sap",
       "slug": "babamba2__superclaude-for-sap",
