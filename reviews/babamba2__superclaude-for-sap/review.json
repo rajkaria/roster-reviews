@@ -1,8 +1,8 @@
 {
-  "id": "babamba2__superclaude-for-sap-20261218094357",
+  "id": "babamba2__superclaude-for-sap-20261222102406",
   "repo": "babamba2/superclaude-for-sap",
-  "created_at": "2026-12-18T09:43:57.665Z",
-  "generated_at": "2026-12-18T09:43:57.665Z",
+  "created_at": "2026-12-22T10:24:06.248Z",
+  "generated_at": "2026-12-22T10:24:06.248Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -378,11 +378,11 @@
       "priced_sessions": 1,
       "spend_lower_bound": false,
       "unattended": 1,
-      "survival": 0.9978991596638656,
+      "survival": 0.9894957983193278,
       "reverted": 0,
       "rework_human": 0.021235521235521235,
-      "surviving_changes": 0.9978991596638656,
-      "cost_per_surviving_change": 2.689973204210526,
+      "surviving_changes": 0.9894957983193278,
+      "cost_per_surviving_change": 2.7128179872611464,
       "evidence_level": "A"
     },
     {
@@ -606,11 +606,11 @@
       "priced_sessions": 3,
       "spend_lower_bound": false,
       "unattended": 1,
-      "survival": 0.7087344094363078,
+      "survival": 0.710631942643139,
       "reverted": 0,
-      "rework_human": 0.006278538812785388,
-      "surviving_changes": 2.1262032283089236,
-      "cost_per_surviving_change": 18.144618015035157,
+      "rework_human": 0.00684931506849315,
+      "surviving_changes": 2.131895827929417,
+      "cost_per_surviving_change": 18.09616815914951,
       "evidence_level": "A"
     },
     {
