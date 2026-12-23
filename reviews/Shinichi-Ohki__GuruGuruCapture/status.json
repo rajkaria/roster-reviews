@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261201-003",
+  "job": "disc-20261223-006",
   "repo": "Shinichi-Ohki/GuruGuruCapture",
   "outcome": "ok",
   "error": null,
-  "run_id": 46747010985,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/46747010985",
+  "run_id": 51306797649,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51306797649",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "98fe02573e6051b023a1088f46dde0332e9fa032",
-  "checkpoint_head": "645b1dd0e8e7b34f20a926fc7c8b3b5a910888a0",
-  "started_at": "2026-12-01T21:16:35Z",
-  "finished_at": "2026-12-01T21:16:44Z"
+  "target_head": "bf78dd820b2fc77ae7db0254bf1caa49accfb091",
+  "checkpoint_head": "12e0c913fe49e7491abca9720219ea2fb688f56d",
+  "started_at": "2026-12-23T10:14:20Z",
+  "finished_at": "2026-12-23T10:14:33Z"
 }

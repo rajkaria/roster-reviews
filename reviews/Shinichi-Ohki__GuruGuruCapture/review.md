@@ -1,7 +1,7 @@
 # Review: Shinichi-Ohki/GuruGuruCapture
 
-- Review id: `Shinichi-Ohki__GuruGuruCapture-20261201211640`
-- Created: 2026-12-01T21:16:40.732Z
+- Review id: `Shinichi-Ohki__GuruGuruCapture-20261223101426`
+- Created: 2026-12-23T10:14:26.197Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -13,13 +13,13 @@ No suspect call: no setup has ≥ 8 mature sessions.
 
 | Setup | Harness · model | Sessions | Mature | Spend | Survival | Reverted | Rework (human) | Unattended | $/surviving change | Evidence |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
-| `9f7f45521251` | Claude Code · claude-opus-5-5 | 1 | 0 | $21.07 | too young | too young | too young | 0.0% | — | A |
-| `bebc9592ace5` | Claude Code · glm-5.3 | 1 | 0 | unknown (0/1 priced) | too young | too young | too young | 0.0% | — | A |
-| `e9b48cc262bb` | Claude Code · claude-opus-4-6 | 1 | 0 | unknown (0/1 priced) | too young | too young | too young | 0.0% | — | A |
+| `9f7f45521251` | Claude Code · claude-opus-5-5 | 1 | 1 | $23.59 | 100.0% | 0.0% | 0.0% | 0.0% | $23.59 | A |
+| `bebc9592ace5` | Claude Code · glm-5.3 | 1 | 1 | unknown (0/1 priced) | 100.0% | 0.0% | 0.0% | 0.0% | — | A |
+| `e9b48cc262bb` | Claude Code · claude-opus-4-6 | 1 | 1 | unknown (0/1 priced) | 100.0% | 0.0% | 0.0% | 0.0% | — | A |
 
 ## Notes
 
-- 3 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
+- 0 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
 - 2 sessions have no price (unknown model, or a price that depends on prompt size)
 - 0 sessions have no setup because their rules hash is unknown
 - suspect call: no setup has ≥ 8 mature sessions
