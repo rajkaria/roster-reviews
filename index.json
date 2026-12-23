@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-23T10:14:20.360Z",
+  "generated_at": "2026-12-23T10:14:25.322Z",
   "reviews": [
+    {
+      "repo": "ksu-gitreaper807/riscv-branch-prediction",
+      "slug": "ksu-gitreaper807__riscv-branch-prediction",
+      "href": "/r/ksu-gitreaper807/riscv-branch-prediction",
+      "outcome": "ok",
+      "generated_at": "2026-12-23T10:14:24.326Z",
+      "finished_at": "2026-12-23T10:14:25Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51306801813",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "a8d232963e92",
+          "label": "Codex · unknown",
+          "harness": "Codex",
+          "model": "unknown",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "compteccharan/crashtrail",
       "slug": "compteccharan__crashtrail",

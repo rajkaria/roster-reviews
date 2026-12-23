@@ -1,0 +1,13 @@
+{
+  "job": "disc-20261223-007",
+  "repo": "ksu-gitreaper807/riscv-branch-prediction",
+  "outcome": "ok",
+  "error": null,
+  "run_id": 51306801813,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51306801813",
+  "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
+  "target_head": "00ea38670ca310d79ba2e9afb30c49360037d869",
+  "checkpoint_head": "4ddc292b96950affe2cbc204680e090acd05de91",
+  "started_at": "2026-12-23T10:14:20Z",
+  "finished_at": "2026-12-23T10:14:25Z"
+}
