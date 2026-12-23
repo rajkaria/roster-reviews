@@ -1,0 +1,13 @@
+{
+  "job": "disc-20261223-001",
+  "repo": "compteccharan/crashtrail",
+  "outcome": "ok",
+  "error": null,
+  "run_id": 51306778959,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51306778959",
+  "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
+  "target_head": "925d6693a430263f365d66838404f2fed1d64e93",
+  "checkpoint_head": null,
+  "started_at": "2026-12-23T10:14:15Z",
+  "finished_at": "2026-12-23T10:14:20Z"
+}
