@@ -1,6 +1,92 @@
 {
-  "generated_at": "2026-12-23T10:14:27.993Z",
+  "generated_at": "2026-12-23T10:14:31.130Z",
   "reviews": [
+    {
+      "repo": "Pine-Island-Food-Pantry-Site/main-website",
+      "slug": "Pine-Island-Food-Pantry-Site__main-website",
+      "href": "/r/Pine-Island-Food-Pantry-Site/main-website",
+      "outcome": "ok",
+      "generated_at": "2026-12-23T10:14:27.059Z",
+      "finished_at": "2026-12-23T10:14:31Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51306804976",
+      "label": "insufficient_data",
+      "sessions": 9,
+      "mature_sessions": 5,
+      "setups": [
+        {
+          "setup_id": "31d8692c51ce",
+          "label": "Claude Code · claude-opus-4-7",
+          "harness": "Claude Code",
+          "model": "claude-opus-4-7",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "337860311ccc",
+          "label": "Claude Code · claude-opus-5-6",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-6",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "4a2d21b89599",
+          "label": "Claude Code · claude-opus-5-5 (rules 174c28)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": 5.5242698,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": 5.5242698
+        },
+        {
+          "setup_id": "bf3cc74f2e1b",
+          "label": "Claude Code · claude-haiku-5-5",
+          "harness": "Claude Code",
+          "model": "claude-haiku-5-5",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": 0.14571743,
+          "survival": 0.4,
+          "surviving_changes": 0.4,
+          "cost_per_surviving_change": 0.364293575
+        },
+        {
+          "setup_id": "da882f5e81b4",
+          "label": "Claude Code · claude-sonnet-5-5",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 0.21693240000000003,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "fcf8c1ee63fc",
+          "label": "Claude Code · claude-opus-5-5 (rules 7f3067)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 4,
+          "mature_sessions": 2,
+          "spend_usd": 2.529648,
+          "survival": 0.7285714285714285,
+          "surviving_changes": 1.457142857142857,
+          "cost_per_surviving_change": 0.7554711568627451
+        }
+      ]
+    },
     {
       "repo": "MesilimLLC/Trackdub",
       "slug": "MesilimLLC__Trackdub",
@@ -8439,80 +8525,6 @@
           "survival": 1,
           "surviving_changes": 1,
           "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "Pine-Island-Food-Pantry-Site/main-website",
-      "slug": "Pine-Island-Food-Pantry-Site__main-website",
-      "href": "/r/Pine-Island-Food-Pantry-Site/main-website",
-      "outcome": "ok",
-      "generated_at": "2026-12-06T12:02:00.947Z",
-      "finished_at": "2026-12-06T12:02:41Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47646960501",
-      "label": "insufficient_data",
-      "sessions": 8,
-      "mature_sessions": 4,
-      "setups": [
-        {
-          "setup_id": "31d8692c51ce",
-          "label": "Claude Code · claude-opus-4-7",
-          "harness": "Claude Code",
-          "model": "claude-opus-4-7",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "4a2d21b89599",
-          "label": "Claude Code · claude-opus-5-5 (rules 174c28)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": 5.5242698,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": 5.5242698
-        },
-        {
-          "setup_id": "bf3cc74f2e1b",
-          "label": "Claude Code · claude-haiku-5-5",
-          "harness": "Claude Code",
-          "model": "claude-haiku-5-5",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": 0.14571743,
-          "survival": 0.4,
-          "surviving_changes": 0.4,
-          "cost_per_surviving_change": 0.364293575
-        },
-        {
-          "setup_id": "da882f5e81b4",
-          "label": "Claude Code · claude-sonnet-5-5",
-          "harness": "Claude Code",
-          "model": "claude-sonnet-5-5",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": 0.21693240000000003,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "fcf8c1ee63fc",
-          "label": "Claude Code · claude-opus-5-5 (rules 7f3067)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 4,
-          "mature_sessions": 1,
-          "spend_usd": 2.529648,
-          "survival": 0.5142857142857142,
-          "surviving_changes": 0.5142857142857142,
-          "cost_per_surviving_change": 0
         }
       ]
     },
