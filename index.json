@@ -1,6 +1,116 @@
 {
-  "generated_at": "2026-12-24T10:31:30.281Z",
+  "generated_at": "2026-12-24T10:31:34.354Z",
   "reviews": [
+    {
+      "repo": "KuzniAI/onion-sellers",
+      "slug": "KuzniAI__onion-sellers",
+      "href": "/r/KuzniAI/onion-sellers",
+      "outcome": "ok",
+      "generated_at": "2026-12-24T10:31:18.566Z",
+      "finished_at": "2026-12-24T10:31:34Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51566102561",
+      "label": "insufficient_data",
+      "sessions": 31,
+      "mature_sessions": 21,
+      "setups": [
+        {
+          "setup_id": "13c50cfb184d",
+          "label": "Claude Code · claude-opus-5-5 (rules e3b0c4)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 8,
+          "mature_sessions": 4,
+          "spend_usd": 6.461172200000001,
+          "survival": 1,
+          "surviving_changes": 4,
+          "cost_per_surviving_change": 0.63248745
+        },
+        {
+          "setup_id": "4388cdcf3222",
+          "label": "Claude Code · claude-opus-5-5 (rules 2de0df)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 4,
+          "mature_sessions": 2,
+          "spend_usd": 3.037738,
+          "survival": 0.45161290322580644,
+          "surviving_changes": 0.9032258064516129,
+          "cost_per_surviving_change": 1.3480806142857142
+        },
+        {
+          "setup_id": "8eb1b5f294bc",
+          "label": "Claude Code · claude-sonnet-5 (rules unknown)",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5",
+          "sessions": 4,
+          "mature_sessions": 4,
+          "spend_usd": null,
+          "survival": 0.4285714285714286,
+          "surviving_changes": 1.7142857142857144,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "9c1e2c07abb1",
+          "label": "Claude Code · claude-fable-5-2",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-2",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "a5cf8f990904",
+          "label": "Antigravity · gemini-4-neon-high",
+          "harness": "Antigravity",
+          "model": "gemini-4-neon-high",
+          "sessions": 3,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "b734ed3ddd97",
+          "label": "Claude Code · claude-sonnet-5 (rules unknown)",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5",
+          "sessions": 5,
+          "mature_sessions": 5,
+          "spend_usd": null,
+          "survival": 0.7523809523809524,
+          "surviving_changes": 3.761904761904762,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "c66b66662588",
+          "label": "Claude Code · claude-sonnet-5-5",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5-5",
+          "sessions": 3,
+          "mature_sessions": 3,
+          "spend_usd": 1.1804206000000002,
+          "survival": 0.6467909568198864,
+          "surviving_changes": 1.9403728704596592,
+          "cost_per_surviving_change": 0.608347301681438
+        },
+        {
+          "setup_id": "c904f216add7",
+          "label": "Claude Code · claude-sonnet-5 (rules unknown)",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5",
+          "sessions": 3,
+          "mature_sessions": 3,
+          "spend_usd": null,
+          "survival": 0.09250621317841684,
+          "surviving_changes": 0.2775186395352505,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "basher83/tailnet-microservices",
       "slug": "basher83__tailnet-microservices",
@@ -10085,104 +10195,6 @@
           "survival": 0.7363420871102376,
           "surviving_changes": 11.045131306653564,
           "cost_per_surviving_change": 9.962506080277544
-        }
-      ]
-    },
-    {
-      "repo": "KuzniAI/onion-sellers",
-      "slug": "KuzniAI__onion-sellers",
-      "href": "/r/KuzniAI/onion-sellers",
-      "outcome": "ok",
-      "generated_at": "2026-12-03T02:27:48.588Z",
-      "finished_at": "2026-12-03T02:27:56Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47019866474",
-      "label": "insufficient_data",
-      "sessions": 28,
-      "mature_sessions": 20,
-      "setups": [
-        {
-          "setup_id": "13c50cfb184d",
-          "label": "Claude Code · claude-opus-5-5 (rules e3b0c4)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 8,
-          "mature_sessions": 3,
-          "spend_usd": 6.461172200000001,
-          "survival": 1,
-          "surviving_changes": 3,
-          "cost_per_surviving_change": 0.7460251333333333
-        },
-        {
-          "setup_id": "4388cdcf3222",
-          "label": "Claude Code · claude-opus-5-5 (rules 2de0df)",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 4,
-          "mature_sessions": 2,
-          "spend_usd": 3.037738,
-          "survival": 0.45161290322580644,
-          "surviving_changes": 0.9032258064516129,
-          "cost_per_surviving_change": 1.3480806142857142
-        },
-        {
-          "setup_id": "8eb1b5f294bc",
-          "label": "Claude Code · claude-sonnet-5 (rules unknown)",
-          "harness": "Claude Code",
-          "model": "claude-sonnet-5",
-          "sessions": 4,
-          "mature_sessions": 4,
-          "spend_usd": null,
-          "survival": 0.4285714285714286,
-          "surviving_changes": 1.7142857142857144,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "9c1e2c07abb1",
-          "label": "Claude Code · claude-fable-5-2",
-          "harness": "Claude Code",
-          "model": "claude-fable-5-2",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": null,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "b734ed3ddd97",
-          "label": "Claude Code · claude-sonnet-5 (rules unknown)",
-          "harness": "Claude Code",
-          "model": "claude-sonnet-5",
-          "sessions": 5,
-          "mature_sessions": 5,
-          "spend_usd": null,
-          "survival": 0.8301587301587301,
-          "surviving_changes": 4.15079365079365,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "c66b66662588",
-          "label": "Claude Code · claude-sonnet-5-5",
-          "harness": "Claude Code",
-          "model": "claude-sonnet-5-5",
-          "sessions": 3,
-          "mature_sessions": 3,
-          "spend_usd": 1.1804206000000002,
-          "survival": 0.8901639344262295,
-          "surviving_changes": 2.6704918032786886,
-          "cost_per_surviving_change": 0.44202367464702275
-        },
-        {
-          "setup_id": "c904f216add7",
-          "label": "Claude Code · claude-sonnet-5 (rules unknown)",
-          "harness": "Claude Code",
-          "model": "claude-sonnet-5",
-          "sessions": 3,
-          "mature_sessions": 3,
-          "spend_usd": null,
-          "survival": 0.11427492066141004,
-          "surviving_changes": 0.3428247619842301,
-          "cost_per_surviving_change": null
         }
       ]
     },
