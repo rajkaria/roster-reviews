@@ -1,6 +1,56 @@
 {
-  "generated_at": "2026-12-23T10:14:56.807Z",
+  "generated_at": "2026-12-24T10:31:13.570Z",
   "reviews": [
+    {
+      "repo": "catlas-minecraft/catlas-web",
+      "slug": "catlas-minecraft__catlas-web",
+      "href": "/r/catlas-minecraft/catlas-web",
+      "outcome": "ok",
+      "generated_at": "2026-12-24T10:31:10.403Z",
+      "finished_at": "2026-12-24T10:31:13Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51566111826",
+      "label": "insufficient_data",
+      "sessions": 16,
+      "mature_sessions": 2,
+      "setups": [
+        {
+          "setup_id": "06710b11047f",
+          "label": "Codex · gpt-5.6-luna (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-5.6-luna",
+          "sessions": 5,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "a980d592f42f",
+          "label": "Codex · gpt-6.3-astra",
+          "harness": "Codex",
+          "model": "gpt-6.3-astra",
+          "sessions": 9,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "f4133d67f504",
+          "label": "Codex · gpt-5.6-luna (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-5.6-luna",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.6117755289788408,
+          "surviving_changes": 1.2235510579576816,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "jai-dewani/aiwritesblogs",
       "slug": "jai-dewani__aiwritesblogs",
