@@ -1,6 +1,19 @@
 {
-  "generated_at": "2026-12-24T10:31:21.144Z",
+  "generated_at": "2026-12-24T10:31:26.007Z",
   "reviews": [
+    {
+      "repo": "ksu-gitreaper807/parametric-personalization",
+      "slug": "ksu-gitreaper807__parametric-personalization",
+      "href": "/r/ksu-gitreaper807/parametric-personalization",
+      "outcome": "ok",
+      "generated_at": "2026-12-24T10:31:18.916Z",
+      "finished_at": "2026-12-24T10:31:25Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51566105524",
+      "label": "insufficient_data",
+      "sessions": 0,
+      "mature_sessions": 0,
+      "setups": []
+    },
     {
       "repo": "jai-dewani/aiwritesblogs",
       "slug": "jai-dewani__aiwritesblogs",
