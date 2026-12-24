@@ -1,8 +1,8 @@
 {
-  "id": "basher83__Zammad-MCP-20261214192754",
+  "id": "basher83__Zammad-MCP-20261224103111",
   "repo": "basher83/Zammad-MCP",
-  "created_at": "2026-12-14T19:27:54.621Z",
-  "generated_at": "2026-12-14T19:27:54.621Z",
+  "created_at": "2026-12-24T10:31:11.465Z",
+  "generated_at": "2026-12-24T10:31:11.465Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -19,7 +19,7 @@
       "unattended": 1,
       "survival": 0.8333333333333334,
       "reverted": 0,
-      "rework_human": 0.15428571428571428,
+      "rework_human": 0.16,
       "surviving_changes": 0.8333333333333334,
       "cost_per_surviving_change": null,
       "evidence_level": "A"

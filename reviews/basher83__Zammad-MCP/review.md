@@ -1,7 +1,7 @@
 # Review: basher83/Zammad-MCP
 
-- Review id: `basher83__Zammad-MCP-20261214192754`
-- Created: 2026-12-14T19:27:54.621Z
+- Review id: `basher83__Zammad-MCP-20261224103111`
+- Created: 2026-12-24T10:31:11.465Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -13,7 +13,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 
 | Setup | Harness · model | Sessions | Mature | Spend | Survival | Reverted | Rework (human) | Unattended | $/surviving change | Evidence |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
-| `6e5338beb68a` | Codex · gpt-6.1-sol | 1 | 1 | unknown (0/1 priced) | 83.3% | 0.0% | 15.4% | 100.0% | — | A |
+| `6e5338beb68a` | Codex · gpt-6.1-sol | 1 | 1 | unknown (0/1 priced) | 83.3% | 0.0% | 16.0% | 100.0% | — | A |
 | `8e7f3b7d42ad` | Claude Code · claude-opus-5-5 | 1 | 1 | $2.62 | 100.0% | 0.0% | 0.0% | 0.0% | $2.62 | A |
 | `95b988777634` | Codex · gpt-6-astra | 2 | 1 | $7.41 | 89.4% | 0.0% | 0.5% | 50.0% | $6.16 | A |
 
