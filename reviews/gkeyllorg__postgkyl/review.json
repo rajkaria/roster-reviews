@@ -1,8 +1,8 @@
 {
-  "id": "gkeyllorg__postgkyl-20261222102410",
+  "id": "gkeyllorg__postgkyl-20261224103115",
   "repo": "gkeyllorg/postgkyl",
-  "created_at": "2026-12-22T10:24:10.972Z",
-  "generated_at": "2026-12-22T10:24:10.972Z",
+  "created_at": "2026-12-24T10:31:15.473Z",
+  "generated_at": "2026-12-24T10:31:15.473Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -36,11 +36,11 @@
       "priced_sessions": 63,
       "spend_lower_bound": false,
       "unattended": 0.5079365079365079,
-      "survival": 0.8384421317336997,
+      "survival": 0.837861492702426,
       "reverted": 0.047619047619047616,
       "rework_human": 0.05951088897266927,
-      "surviving_changes": 52.821854299223084,
-      "cost_per_surviving_change": 5.014474624452854,
+      "surviving_changes": 52.785274040252844,
+      "cost_per_surviving_change": 5.017949661453178,
       "evidence_level": "A"
     },
     {
@@ -131,11 +131,11 @@
       "priced_sessions": 11,
       "spend_lower_bound": false,
       "unattended": 0.2727272727272727,
-      "survival": 0.7972669959178554,
+      "survival": 0.7973407652656423,
       "reverted": 0,
       "rework_human": 0.047209584801366895,
-      "surviving_changes": 8.76993695509641,
-      "cost_per_surviving_change": 4.346298290987083,
+      "surviving_changes": 8.770748417922066,
+      "cost_per_surviving_change": 4.345896174847811,
       "evidence_level": "A"
     },
     {

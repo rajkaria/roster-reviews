@@ -1,7 +1,7 @@
 # Review: gkeyllorg/postgkyl
 
-- Review id: `gkeyllorg__postgkyl-20261222102410`
-- Created: 2026-12-22T10:24:10.972Z
+- Review id: `gkeyllorg__postgkyl-20261224103115`
+- Created: 2026-12-24T10:31:15.473Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `no_suspect`
@@ -14,7 +14,7 @@ No setup is flagged: no setup with ≥ 8 mature sessions has a difficulty-matche
 | Setup | Harness · model | Sessions | Mature | Spend | Survival | Reverted | Rework (human) | Unattended | $/surviving change | Evidence |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
 | `085dfcb5897f` | Codex · gpt-5.6-sol (rules unknown) | 1 | 1 | unknown (0/1 priced) | 73.7% | 0.0% | 5.2% | 0.0% | — | A |
-| `0f7c611d4469` | Codex · gpt-6-astra (rules unknown) | 63 | 63 | $264.87 | 83.8% | 4.8% | 6.0% | 50.8% | $5.01 | A |
+| `0f7c611d4469` | Codex · gpt-6-astra (rules unknown) | 63 | 63 | $264.87 | 83.8% | 4.8% | 6.0% | 50.8% | $5.02 | A |
 | `28691ca7e13a` | Codex · gpt-5.6-sol (rules unknown) | 1 | 1 | unknown (0/1 priced) | 79.2% | 0.0% | 0.1% | 0.0% | — | A |
 | `4fc5048b9f4b` | Codex · gpt-5.6-sol (rules unknown) | 3 | 3 | unknown (0/3 priced) | 75.9% | 0.0% | 5.6% | 0.0% | — | A |
 | `6567d112bcac` | Codex · gpt-6-astra (rules unknown) | 3 | 3 | $22.57 | 65.6% | 0.0% | 0.4% | 0.0% | $11.47 | A |
