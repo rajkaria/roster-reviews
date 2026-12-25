@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-25T10:42:21.364Z",
+  "generated_at": "2026-12-25T10:42:26.760Z",
   "reviews": [
+    {
+      "repo": "Al-Falaq/al-falaq",
+      "slug": "Al-Falaq__al-falaq",
+      "href": "/r/Al-Falaq/al-falaq",
+      "outcome": "ok",
+      "generated_at": "2026-12-25T10:42:20.726Z",
+      "finished_at": "2026-12-25T10:42:26Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51772194107",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "996cdaa362b9",
+          "label": "OpenCode · hy4-flash-free",
+          "harness": "OpenCode",
+          "model": "hy4-flash-free",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "Ordinality-Labs/ordinality",
       "slug": "Ordinality-Labs__ordinality",
