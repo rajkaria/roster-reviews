@@ -1,6 +1,92 @@
 {
-  "generated_at": "2026-12-25T10:42:08.426Z",
+  "generated_at": "2026-12-25T10:42:09.774Z",
   "reviews": [
+    {
+      "repo": "catlas-minecraft/catlas-web",
+      "slug": "catlas-minecraft__catlas-web",
+      "href": "/r/catlas-minecraft/catlas-web",
+      "outcome": "ok",
+      "generated_at": "2026-12-25T10:42:00.641Z",
+      "finished_at": "2026-12-25T10:42:09Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51772192085",
+      "label": "no_suspect",
+      "sessions": 24,
+      "mature_sessions": 19,
+      "setups": [
+        {
+          "setup_id": "06710b11047f",
+          "label": "Codex · gpt-5.6-luna (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-5.6-luna",
+          "sessions": 5,
+          "mature_sessions": 5,
+          "spend_usd": null,
+          "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "3c3e0c981175",
+          "label": "Codex · gpt-6.3-astra (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-6.3-astra",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.8641102010424423,
+          "surviving_changes": 1.7282204020848846,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "4681af2e9fe4",
+          "label": "Codex · gpt-6.3-astra (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-6.3-astra",
+          "sessions": 4,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "5bad753c72b5",
+          "label": "Codex · gpt-6.3-astra (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-6.3-astra",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "a980d592f42f",
+          "label": "Codex · gpt-6.3-astra (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-6.3-astra",
+          "sessions": 10,
+          "mature_sessions": 10,
+          "spend_usd": null,
+          "survival": 0.020114068071713554,
+          "surviving_changes": 0.20114068071713553,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "f4133d67f504",
+          "label": "Codex · gpt-5.6-luna (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-5.6-luna",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "basher83/Zammad-MCP",
       "slug": "basher83__Zammad-MCP",
@@ -770,56 +856,6 @@
           "spend_usd": null,
           "survival": 1,
           "surviving_changes": 2,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "catlas-minecraft/catlas-web",
-      "slug": "catlas-minecraft__catlas-web",
-      "href": "/r/catlas-minecraft/catlas-web",
-      "outcome": "ok",
-      "generated_at": "2026-12-24T10:31:10.403Z",
-      "finished_at": "2026-12-24T10:31:13Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51566111826",
-      "label": "insufficient_data",
-      "sessions": 16,
-      "mature_sessions": 2,
-      "setups": [
-        {
-          "setup_id": "06710b11047f",
-          "label": "Codex · gpt-5.6-luna (rules unknown)",
-          "harness": "Codex",
-          "model": "gpt-5.6-luna",
-          "sessions": 5,
-          "mature_sessions": 0,
-          "spend_usd": null,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "a980d592f42f",
-          "label": "Codex · gpt-6.3-astra",
-          "harness": "Codex",
-          "model": "gpt-6.3-astra",
-          "sessions": 9,
-          "mature_sessions": 0,
-          "spend_usd": null,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "f4133d67f504",
-          "label": "Codex · gpt-5.6-luna (rules unknown)",
-          "harness": "Codex",
-          "model": "gpt-5.6-luna",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 0.6117755289788408,
-          "surviving_changes": 1.2235510579576816,
           "cost_per_surviving_change": null
         }
       ]
