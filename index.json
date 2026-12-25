@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-25T10:42:16.936Z",
+  "generated_at": "2026-12-25T10:42:21.364Z",
   "reviews": [
+    {
+      "repo": "Ordinality-Labs/ordinality",
+      "slug": "Ordinality-Labs__ordinality",
+      "href": "/r/Ordinality-Labs/ordinality",
+      "outcome": "ok",
+      "generated_at": "2026-12-25T10:42:02.627Z",
+      "finished_at": "2026-12-25T10:42:21Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51772196013",
+      "label": "insufficient_data",
+      "sessions": 4,
+      "mature_sessions": 4,
+      "setups": [
+        {
+          "setup_id": "177cc8054510",
+          "label": "Antigravity · gemini-helium-high",
+          "harness": "Antigravity",
+          "model": "gemini-helium-high",
+          "sessions": 4,
+          "mature_sessions": 4,
+          "spend_usd": null,
+          "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "thorgas/Youmotion",
       "slug": "thorgas__Youmotion",
