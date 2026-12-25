@@ -1,0 +1,26 @@
+[
+  {
+    "session_id": "grokbot-ross-cafa9c68-1a3c-44de-8e81-c24c200ddc63",
+    "status": "too_young",
+    "survival": null,
+    "reverted": null,
+    "rework_human": null,
+    "rework_agent": null,
+    "unattended": true,
+    "tests_at_commit": null,
+    "difficulty": 0.25,
+    "tercile": 2
+  },
+  {
+    "session_id": "grokbot-ross-7607544e-b177-443c-95d2-4affe1f0c7cb",
+    "status": "too_young",
+    "survival": null,
+    "reverted": null,
+    "rework_human": null,
+    "rework_agent": null,
+    "unattended": true,
+    "tests_at_commit": null,
+    "difficulty": -0.25,
+    "tercile": 1
+  }
+]

@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-24T10:32:09.085Z",
+  "generated_at": "2026-12-25T10:42:04.412Z",
   "reviews": [
+    {
+      "repo": "chnkukoolwal/calendar.yuvva.vc",
+      "slug": "chnkukoolwal__calendar.yuvva.vc",
+      "href": "/r/chnkukoolwal/calendar.yuvva.vc",
+      "outcome": "ok",
+      "generated_at": "2026-12-25T10:42:03.136Z",
+      "finished_at": "2026-12-25T10:42:04Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51772197707",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "3370c11be2f4",
+          "label": "Ross (Grok Bot) · grok-bot-ross (rules unknown)",
+          "harness": "Ross (Grok Bot)",
+          "model": "grok-bot-ross",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "66f97669f42c",
+          "label": "Ross (Grok Bot) · grok-bot-ross (rules unknown)",
+          "harness": "Ross (Grok Bot)",
+          "model": "grok-bot-ross",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "thorgas/Youmotion",
       "slug": "thorgas__Youmotion",

@@ -1,0 +1,53 @@
+{
+  "id": "chnkukoolwal__calendar.yuvva.vc-20261225104203",
+  "repo": "chnkukoolwal/calendar.yuvva.vc",
+  "created_at": "2026-12-25T10:42:03.136Z",
+  "generated_at": "2026-12-25T10:42:03.136Z",
+  "has_entire_data": true,
+  "setups": [
+    {
+      "setup_id": "3370c11be2f4",
+      "label": "Ross (Grok Bot) · grok-bot-ross (rules unknown)",
+      "harness": "Ross (Grok Bot)",
+      "model": "grok-bot-ross",
+      "rules_hash": null,
+      "sessions": 1,
+      "mature_sessions": 0,
+      "spend_usd": null,
+      "priced_sessions": 0,
+      "spend_lower_bound": false,
+      "unattended": 1,
+      "survival": null,
+      "reverted": null,
+      "rework_human": null,
+      "surviving_changes": 0,
+      "cost_per_surviving_change": null,
+      "evidence_level": "A"
+    },
+    {
+      "setup_id": "66f97669f42c",
+      "label": "Ross (Grok Bot) · grok-bot-ross (rules unknown)",
+      "harness": "Ross (Grok Bot)",
+      "model": "grok-bot-ross",
+      "rules_hash": null,
+      "sessions": 1,
+      "mature_sessions": 0,
+      "spend_usd": null,
+      "priced_sessions": 0,
+      "spend_lower_bound": false,
+      "unattended": 1,
+      "survival": null,
+      "reverted": null,
+      "rework_human": null,
+      "surviving_changes": 0,
+      "cost_per_surviving_change": null,
+      "evidence_level": "A"
+    }
+  ],
+  "label": "insufficient_data",
+  "suspect": null,
+  "odds_ratio": null,
+  "ci95": null,
+  "p_value": null,
+  "evidence_level": "A"
+}
