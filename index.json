@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-25T10:42:39.972Z",
+  "generated_at": "2026-12-25T10:43:13.898Z",
   "reviews": [
+    {
+      "repo": "jai-dewani/aiwritesblogs",
+      "slug": "jai-dewani__aiwritesblogs",
+      "href": "/r/jai-dewani/aiwritesblogs",
+      "outcome": "ok",
+      "generated_at": "2026-12-25T10:43:11.283Z",
+      "finished_at": "2026-12-25T10:43:13Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51772202965",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 2,
+      "setups": [
+        {
+          "setup_id": "66e99877fde1",
+          "label": "Antigravity · unknown",
+          "harness": "Antigravity",
+          "model": "unknown",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 2,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "MesilimLLC/Trackdub",
       "slug": "MesilimLLC__Trackdub",
@@ -1287,32 +1313,6 @@
       "sessions": 0,
       "mature_sessions": 0,
       "setups": []
-    },
-    {
-      "repo": "jai-dewani/aiwritesblogs",
-      "slug": "jai-dewani__aiwritesblogs",
-      "href": "/r/jai-dewani/aiwritesblogs",
-      "outcome": "ok",
-      "generated_at": "2026-12-24T10:31:18.447Z",
-      "finished_at": "2026-12-24T10:31:21Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51566124472",
-      "label": "insufficient_data",
-      "sessions": 2,
-      "mature_sessions": 2,
-      "setups": [
-        {
-          "setup_id": "66e99877fde1",
-          "label": "Antigravity · unknown",
-          "harness": "Antigravity",
-          "model": "unknown",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 2,
-          "cost_per_surviving_change": null
-        }
-      ]
     },
     {
       "repo": "0Faust/MephistoOS",
