@@ -1,0 +1,13 @@
+{
+  "job": "disc-20261225-001",
+  "repo": "hutusi/monecraft",
+  "outcome": "ok",
+  "error": null,
+  "run_id": 51772188121,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51772188121",
+  "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
+  "target_head": "ebf75a73bcf769b89af21f772cf388ecd9e70ff1",
+  "checkpoint_head": "9f0cd51b723899409e73bd485d47e61696ad40e7",
+  "started_at": "2026-12-25T10:41:54Z",
+  "finished_at": "2026-12-25T10:42:32Z"
+}
