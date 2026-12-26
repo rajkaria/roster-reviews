@@ -1,6 +1,56 @@
 {
-  "generated_at": "2026-12-26T10:09:47.483Z",
+  "generated_at": "2026-12-26T10:09:54.125Z",
   "reviews": [
+    {
+      "repo": "LCV-Ideas-Software/.github",
+      "slug": "LCV-Ideas-Software__.github",
+      "href": "/r/LCV-Ideas-Software/.github",
+      "outcome": "ok",
+      "generated_at": "2026-12-26T10:09:47.082Z",
+      "finished_at": "2026-12-26T10:09:54Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51932642272",
+      "label": "insufficient_data",
+      "sessions": 3,
+      "mature_sessions": 1,
+      "setups": [
+        {
+          "setup_id": "8dd34d2d4bd6",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 16.6132074,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "9383dc723dd6",
+          "label": "Claude Code · claude-mythos-5-1",
+          "harness": "Claude Code",
+          "model": "claude-mythos-5-1",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "9690645e9c28",
+          "label": "Codex · gpt-6.1-sol",
+          "harness": "Codex",
+          "model": "gpt-6.1-sol",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.38461538461538464,
+          "surviving_changes": 0.38461538461538464,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "jai-dewani/aiwritesblogs",
       "slug": "jai-dewani__aiwritesblogs",
@@ -7787,56 +7837,6 @@
           "spend_usd": 11.2050062,
           "survival": null,
           "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "LCV-Ideas-Software/.github",
-      "slug": "LCV-Ideas-Software__.github",
-      "href": "/r/LCV-Ideas-Software/.github",
-      "outcome": "ok",
-      "generated_at": "2026-12-13T17:54:28.135Z",
-      "finished_at": "2026-12-13T17:54:34Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/49143378037",
-      "label": "insufficient_data",
-      "sessions": 3,
-      "mature_sessions": 1,
-      "setups": [
-        {
-          "setup_id": "8dd34d2d4bd6",
-          "label": "Claude Code · claude-opus-5-5",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": 16.6132074,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "9383dc723dd6",
-          "label": "Claude Code · claude-mythos-5-1",
-          "harness": "Claude Code",
-          "model": "claude-mythos-5-1",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": null,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "9690645e9c28",
-          "label": "Codex · gpt-6.1-sol",
-          "harness": "Codex",
-          "model": "gpt-6.1-sol",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0.38461538461538464,
-          "surviving_changes": 0.38461538461538464,
           "cost_per_surviving_change": null
         }
       ]
