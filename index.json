@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-26T10:09:34.652Z",
+  "generated_at": "2026-12-26T10:09:39.646Z",
   "reviews": [
+    {
+      "repo": "Yeachan-Heo/oh-my-codex",
+      "slug": "Yeachan-Heo__oh-my-codex",
+      "href": "/r/Yeachan-Heo/oh-my-codex",
+      "outcome": "ok",
+      "generated_at": "2026-12-26T10:09:28.616Z",
+      "finished_at": "2026-12-26T10:09:39Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51932639009",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "64bbc9f14c5d",
+          "label": "Codex · gpt-6-luna",
+          "harness": "Codex",
+          "model": "gpt-6-luna",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "d63e16c92642",
+          "label": "Codex · glm-5.3-flash",
+          "harness": "Codex",
+          "model": "glm-5.3-flash",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "catlas-minecraft/catlas-web",
       "slug": "catlas-minecraft__catlas-web",

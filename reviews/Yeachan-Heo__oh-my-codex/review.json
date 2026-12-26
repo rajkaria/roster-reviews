@@ -1,0 +1,53 @@
+{
+  "id": "Yeachan-Heo__oh-my-codex-20261226100928",
+  "repo": "Yeachan-Heo/oh-my-codex",
+  "created_at": "2026-12-26T10:09:28.616Z",
+  "generated_at": "2026-12-26T10:09:28.616Z",
+  "has_entire_data": true,
+  "setups": [
+    {
+      "setup_id": "64bbc9f14c5d",
+      "label": "Codex · gpt-6-luna",
+      "harness": "Codex",
+      "model": "gpt-6-luna",
+      "rules_hash": null,
+      "sessions": 1,
+      "mature_sessions": 0,
+      "spend_usd": null,
+      "priced_sessions": 0,
+      "spend_lower_bound": false,
+      "unattended": 0,
+      "survival": null,
+      "reverted": null,
+      "rework_human": null,
+      "surviving_changes": 0,
+      "cost_per_surviving_change": null,
+      "evidence_level": "A"
+    },
+    {
+      "setup_id": "d63e16c92642",
+      "label": "Codex · glm-5.3-flash",
+      "harness": "Codex",
+      "model": "glm-5.3-flash",
+      "rules_hash": null,
+      "sessions": 1,
+      "mature_sessions": 0,
+      "spend_usd": null,
+      "priced_sessions": 0,
+      "spend_lower_bound": false,
+      "unattended": 1,
+      "survival": null,
+      "reverted": null,
+      "rework_human": null,
+      "surviving_changes": 0,
+      "cost_per_surviving_change": null,
+      "evidence_level": "A"
+    }
+  ],
+  "label": "insufficient_data",
+  "suspect": null,
+  "odds_ratio": null,
+  "ci95": null,
+  "p_value": null,
+  "evidence_level": "A"
+}
