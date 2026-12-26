@@ -1,6 +1,92 @@
 {
-  "generated_at": "2026-12-26T10:09:39.646Z",
+  "generated_at": "2026-12-26T10:09:41.914Z",
   "reviews": [
+    {
+      "repo": "0Faust/MephistoOS",
+      "slug": "0Faust__MephistoOS",
+      "href": "/r/0Faust/MephistoOS",
+      "outcome": "ok",
+      "generated_at": "2026-12-26T10:09:30.304Z",
+      "finished_at": "2026-12-26T10:09:41Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51932637382",
+      "label": "insufficient_data",
+      "sessions": 12,
+      "mature_sessions": 12,
+      "setups": [
+        {
+          "setup_id": "005249a7e18f",
+          "label": "Antigravity · gemini-4-neon-medium (rules unknown)",
+          "harness": "Antigravity",
+          "model": "gemini-4-neon-medium",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "49c144d82d38",
+          "label": "Antigravity · gemini-4-neon-medium (rules unknown)",
+          "harness": "Antigravity",
+          "model": "gemini-4-neon-medium",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "8939a7d6bc61",
+          "label": "Antigravity · gemini-4-hydrogen-tiered-high (rules unknown)",
+          "harness": "Antigravity",
+          "model": "gemini-4-hydrogen-tiered-high",
+          "sessions": 4,
+          "mature_sessions": 4,
+          "spend_usd": null,
+          "survival": 0.38311688311688313,
+          "surviving_changes": 1.5324675324675325,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "90903f044e1b",
+          "label": "Antigravity · gemini-4-neon-medium (rules unknown)",
+          "harness": "Antigravity",
+          "model": "gemini-4-neon-medium",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "c64b79fa6cbd",
+          "label": "Antigravity · gemini-4-hydrogen-tiered-high (rules unknown)",
+          "harness": "Antigravity",
+          "model": "gemini-4-hydrogen-tiered-high",
+          "sessions": 4,
+          "mature_sessions": 4,
+          "spend_usd": null,
+          "survival": 0.9944852941176471,
+          "surviving_changes": 3.9779411764705883,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "fc7bd7559c7b",
+          "label": "Antigravity · gemini-4-hydrogen-tiered-high (rules unknown)",
+          "harness": "Antigravity",
+          "model": "gemini-4-hydrogen-tiered-high",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.7413793103448276,
+          "surviving_changes": 0.7413793103448276,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "Yeachan-Heo/oh-my-codex",
       "slug": "Yeachan-Heo__oh-my-codex",
@@ -1363,44 +1449,6 @@
       "sessions": 0,
       "mature_sessions": 0,
       "setups": []
-    },
-    {
-      "repo": "0Faust/MephistoOS",
-      "slug": "0Faust__MephistoOS",
-      "href": "/r/0Faust/MephistoOS",
-      "outcome": "ok",
-      "generated_at": "2026-12-23T10:14:38.796Z",
-      "finished_at": "2026-12-23T10:14:44Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51306794167",
-      "label": "insufficient_data",
-      "sessions": 5,
-      "mature_sessions": 4,
-      "setups": [
-        {
-          "setup_id": "005249a7e18f",
-          "label": "Antigravity · gemini-4-neon-medium",
-          "harness": "Antigravity",
-          "model": "gemini-4-neon-medium",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "8939a7d6bc61",
-          "label": "Antigravity · gemini-4-hydrogen-tiered-high",
-          "harness": "Antigravity",
-          "model": "gemini-4-hydrogen-tiered-high",
-          "sessions": 4,
-          "mature_sessions": 3,
-          "spend_usd": null,
-          "survival": 0.2878787878787879,
-          "surviving_changes": 0.8636363636363636,
-          "cost_per_surviving_change": null
-        }
-      ]
     },
     {
       "repo": "Shinichi-Ohki/GuruGuruCapture",
