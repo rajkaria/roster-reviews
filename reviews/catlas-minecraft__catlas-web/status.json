@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261225-003",
+  "job": "disc-20261226-002",
   "repo": "catlas-minecraft/catlas-web",
   "outcome": "ok",
   "error": null,
-  "run_id": 51772192085,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51772192085",
+  "run_id": 51932635803,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51932635803",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "59511ee3a0a022e84364245604f1a9080e19d4e6",
+  "target_head": "a0495c29b1caed518b0fae87ab222014442cf2ee",
   "checkpoint_head": null,
-  "started_at": "2026-12-25T10:41:56Z",
-  "finished_at": "2026-12-25T10:42:09Z"
+  "started_at": "2026-12-26T10:09:25Z",
+  "finished_at": "2026-12-26T10:09:34Z"
 }
