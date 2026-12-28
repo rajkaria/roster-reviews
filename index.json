@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-28T11:41:43.732Z",
+  "generated_at": "2026-12-28T11:41:46.310Z",
   "reviews": [
+    {
+      "repo": "Al-Falaq/al-falaq",
+      "slug": "Al-Falaq__al-falaq",
+      "href": "/r/Al-Falaq/al-falaq",
+      "outcome": "ok",
+      "generated_at": "2026-12-28T11:41:43.063Z",
+      "finished_at": "2026-12-28T11:41:46Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52287492886",
+      "label": "insufficient_data",
+      "sessions": 6,
+      "mature_sessions": 1,
+      "setups": [
+        {
+          "setup_id": "60cc76091d78",
+          "label": "OpenCode · hy4-flash-free (rules unknown)",
+          "harness": "OpenCode",
+          "model": "hy4-flash-free",
+          "sessions": 5,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "996cdaa362b9",
+          "label": "OpenCode · hy4-flash-free (rules unknown)",
+          "harness": "OpenCode",
+          "model": "hy4-flash-free",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "0Faust/MephistoOS",
       "slug": "0Faust__MephistoOS",
@@ -876,32 +914,6 @@
           "spend_usd": null,
           "survival": 0.8196520369090525,
           "surviving_changes": 13.11443259054484,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "Al-Falaq/al-falaq",
-      "slug": "Al-Falaq__al-falaq",
-      "href": "/r/Al-Falaq/al-falaq",
-      "outcome": "ok",
-      "generated_at": "2026-12-25T10:42:20.726Z",
-      "finished_at": "2026-12-25T10:42:26Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51772194107",
-      "label": "insufficient_data",
-      "sessions": 1,
-      "mature_sessions": 0,
-      "setups": [
-        {
-          "setup_id": "996cdaa362b9",
-          "label": "OpenCode · hy4-flash-free",
-          "harness": "OpenCode",
-          "model": "hy4-flash-free",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": null,
-          "survival": null,
-          "surviving_changes": 0,
           "cost_per_surviving_change": null
         }
       ]
