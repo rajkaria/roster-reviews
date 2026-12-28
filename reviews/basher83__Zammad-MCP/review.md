@@ -1,7 +1,7 @@
 # Review: basher83/Zammad-MCP
 
-- Review id: `basher83__Zammad-MCP-20261225104205`
-- Created: 2026-12-25T10:42:05.513Z
+- Review id: `basher83__Zammad-MCP-20261228114129`
+- Created: 2026-12-28T11:41:29.617Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
