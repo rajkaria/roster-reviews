@@ -1,8 +1,8 @@
 {
-  "id": "catlas-minecraft__catlas-web-20261227102440",
+  "id": "catlas-minecraft__catlas-web-20261228114120",
   "repo": "catlas-minecraft/catlas-web",
-  "created_at": "2026-12-27T10:24:40.715Z",
-  "generated_at": "2026-12-27T10:24:40.715Z",
+  "created_at": "2026-12-28T11:41:20.040Z",
+  "generated_at": "2026-12-28T11:41:20.040Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -30,16 +30,16 @@
       "harness": "Codex",
       "model": "gpt-6.3-astra",
       "rules_hash": null,
-      "sessions": 9,
-      "mature_sessions": 3,
+      "sessions": 16,
+      "mature_sessions": 9,
       "spend_usd": null,
       "priced_sessions": 0,
       "spend_lower_bound": false,
-      "unattended": 0.1111111111111111,
-      "survival": 0.04288835416982403,
-      "reverted": 0.6666666666666666,
-      "rework_human": 0.014181537117316933,
-      "surviving_changes": 0.1286650625094721,
+      "unattended": 0.125,
+      "survival": 0.586368957751155,
+      "reverted": 0.2222222222222222,
+      "rework_human": 0.006585872499382344,
+      "surviving_changes": 5.2773206197603955,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
@@ -55,10 +55,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.7761851576073467,
+      "survival": 0.7176408538098784,
       "reverted": 0,
       "rework_human": 0.05120481927710843,
-      "surviving_changes": 1.5523703152146935,
+      "surviving_changes": 1.4352817076197568,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
@@ -74,10 +74,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0.125,
-      "survival": 0.5597566991508999,
+      "survival": 0.5430209940192599,
       "reverted": 0.5,
-      "rework_human": 0.09635161961436056,
-      "surviving_changes": 4.478053593207199,
+      "rework_human": 0.10785421102658019,
+      "surviving_changes": 4.344167952154079,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
@@ -141,11 +141,11 @@
   ],
   "label": "no_suspect",
   "suspect": null,
-  "odds_ratio": 3.2727272727272725,
+  "odds_ratio": 10.340909090909092,
   "ci95": [
-    0.2852729338707554,
-    37.54560117682056
+    0.9286900338351226,
+    115.1454165873295
   ],
-  "p_value": 0.6646814075367057,
+  "p_value": 0.1018569580434398,
   "evidence_level": "A"
 }

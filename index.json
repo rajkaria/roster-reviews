@@ -1,43 +1,17 @@
 {
-  "generated_at": "2026-12-28T11:41:22.953Z",
+  "generated_at": "2026-12-28T11:41:25.134Z",
   "reviews": [
-    {
-      "repo": "UtakataKyosui/life-incident-agent",
-      "slug": "UtakataKyosui__life-incident-agent",
-      "href": "/r/UtakataKyosui/life-incident-agent",
-      "outcome": "ok",
-      "generated_at": "2026-12-28T11:41:20.780Z",
-      "finished_at": "2026-12-28T11:41:22Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52287476515",
-      "label": "insufficient_data",
-      "sessions": 1,
-      "mature_sessions": 0,
-      "setups": [
-        {
-          "setup_id": "79108b34cf98",
-          "label": "Codex · gpt-6.2-sol",
-          "harness": "Codex",
-          "model": "gpt-6.2-sol",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": null,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
     {
       "repo": "catlas-minecraft/catlas-web",
       "slug": "catlas-minecraft__catlas-web",
       "href": "/r/catlas-minecraft/catlas-web",
       "outcome": "ok",
-      "generated_at": "2026-12-27T10:24:40.715Z",
-      "finished_at": "2026-12-27T10:24:46Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52094500170",
+      "generated_at": "2026-12-28T11:41:20.040Z",
+      "finished_at": "2026-12-28T11:41:25Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52287481724",
       "label": "no_suspect",
-      "sessions": 37,
-      "mature_sessions": 31,
+      "sessions": 44,
+      "mature_sessions": 37,
       "setups": [
         {
           "setup_id": "06710b11047f",
@@ -56,11 +30,11 @@
           "label": "Codex · gpt-6.3-astra (rules unknown)",
           "harness": "Codex",
           "model": "gpt-6.3-astra",
-          "sessions": 9,
-          "mature_sessions": 3,
+          "sessions": 16,
+          "mature_sessions": 9,
           "spend_usd": null,
-          "survival": 0.04288835416982403,
-          "surviving_changes": 0.1286650625094721,
+          "survival": 0.586368957751155,
+          "surviving_changes": 5.2773206197603955,
           "cost_per_surviving_change": null
         },
         {
@@ -71,8 +45,8 @@
           "sessions": 2,
           "mature_sessions": 2,
           "spend_usd": null,
-          "survival": 0.7761851576073467,
-          "surviving_changes": 1.5523703152146935,
+          "survival": 0.7176408538098784,
+          "surviving_changes": 1.4352817076197568,
           "cost_per_surviving_change": null
         },
         {
@@ -83,8 +57,8 @@
           "sessions": 8,
           "mature_sessions": 8,
           "spend_usd": null,
-          "survival": 0.5597566991508999,
-          "surviving_changes": 4.478053593207199,
+          "survival": 0.5430209940192599,
+          "surviving_changes": 4.344167952154079,
           "cost_per_surviving_change": null
         },
         {
@@ -120,6 +94,32 @@
           "mature_sessions": 2,
           "spend_usd": null,
           "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
+    {
+      "repo": "UtakataKyosui/life-incident-agent",
+      "slug": "UtakataKyosui__life-incident-agent",
+      "href": "/r/UtakataKyosui/life-incident-agent",
+      "outcome": "ok",
+      "generated_at": "2026-12-28T11:41:20.780Z",
+      "finished_at": "2026-12-28T11:41:22Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52287476515",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "79108b34cf98",
+          "label": "Codex · gpt-6.2-sol",
+          "harness": "Codex",
+          "model": "gpt-6.2-sol",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
           "surviving_changes": 0,
           "cost_per_surviving_change": null
         }
