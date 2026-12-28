@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261224-007",
+  "job": "disc-20261228-015",
   "repo": "gkeyllorg/postgkyl",
   "outcome": "ok",
   "error": null,
-  "run_id": 51566121346,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51566121346",
+  "run_id": 52287507153,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52287507153",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "85363a7724b52dcad556671866c329e7835b7da0",
+  "target_head": "fae0d6444b068871f9c46d1fa4fb3ea1100594a5",
   "checkpoint_head": null,
-  "started_at": "2026-12-24T10:31:11Z",
-  "finished_at": "2026-12-24T10:31:43Z"
+  "started_at": "2026-12-28T11:41:40Z",
+  "finished_at": "2026-12-28T11:42:11Z"
 }

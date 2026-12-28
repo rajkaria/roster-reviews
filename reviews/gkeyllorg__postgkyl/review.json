@@ -1,8 +1,8 @@
 {
-  "id": "gkeyllorg__postgkyl-20261224103115",
+  "id": "gkeyllorg__postgkyl-20261228114145",
   "repo": "gkeyllorg/postgkyl",
-  "created_at": "2026-12-24T10:31:15.473Z",
-  "generated_at": "2026-12-24T10:31:15.473Z",
+  "created_at": "2026-12-28T11:41:45.715Z",
+  "generated_at": "2026-12-28T11:41:45.715Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -169,10 +169,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.8842484132910212,
+      "survival": 0.8840116708667787,
       "reverted": 0,
       "rework_human": 0.01195081371243123,
-      "surviving_changes": 2.6527452398730635,
+      "surviving_changes": 2.652035012600336,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     }
