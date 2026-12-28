@@ -1,6 +1,56 @@
 {
-  "generated_at": "2026-12-28T11:41:25.134Z",
+  "generated_at": "2026-12-28T11:41:28.388Z",
   "reviews": [
+    {
+      "repo": "orin-dx/firkin",
+      "slug": "orin-dx__firkin",
+      "href": "/r/orin-dx/firkin",
+      "outcome": "ok",
+      "generated_at": "2026-12-28T11:41:24.524Z",
+      "finished_at": "2026-12-28T11:41:28Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52287487476",
+      "label": "insufficient_data",
+      "sessions": 3,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "027750b78fa2",
+          "label": "Antigravity · unknown",
+          "harness": "Antigravity",
+          "model": "unknown",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "807e5acf7ec9",
+          "label": "Antigravity · gemini-4-neon-high (rules unknown)",
+          "harness": "Antigravity",
+          "model": "gemini-4-neon-high",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "9e62697fb055",
+          "label": "Antigravity · gemini-4-neon-high (rules unknown)",
+          "harness": "Antigravity",
+          "model": "gemini-4-neon-high",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "catlas-minecraft/catlas-web",
       "slug": "catlas-minecraft__catlas-web",
