@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261206-013",
+  "job": "disc-20261228-006",
   "repo": "nesono/infrastructure",
   "outcome": "ok",
   "error": null,
-  "run_id": 47646963650,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/47646963650",
+  "run_id": 52287484904,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52287484904",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "cff4be3ae9e304fe9e9197e33e8bc3cbbae60db7",
+  "target_head": "f8a47036900863c1a00a41ebaf7d1701b62b19ff",
   "checkpoint_head": null,
-  "started_at": "2026-12-06T12:02:00Z",
-  "finished_at": "2026-12-06T12:02:11Z"
+  "started_at": "2026-12-28T11:41:27Z",
+  "finished_at": "2026-12-28T11:41:39Z"
 }
