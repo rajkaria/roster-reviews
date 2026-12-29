@@ -1,6 +1,44 @@
 {
-  "generated_at": "2026-12-29T11:10:09.086Z",
+  "generated_at": "2026-12-29T11:10:14.553Z",
   "reviews": [
+    {
+      "repo": "bajor/unpolar-website",
+      "slug": "bajor__unpolar-website",
+      "href": "/r/bajor/unpolar-website",
+      "outcome": "ok",
+      "generated_at": "2026-12-29T11:09:58.899Z",
+      "finished_at": "2026-12-29T11:10:14Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52507827148",
+      "label": "insufficient_data",
+      "sessions": 4,
+      "mature_sessions": 3,
+      "setups": [
+        {
+          "setup_id": "19b2ed3d30ee",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 3,
+          "mature_sessions": 3,
+          "spend_usd": 4.9674408,
+          "survival": 0.725,
+          "surviving_changes": 2.175,
+          "cost_per_surviving_change": 2.283880827586207
+        },
+        {
+          "setup_id": "e3bcb3db00f8",
+          "label": "Codex · gpt-6.3-astra",
+          "harness": "Codex",
+          "model": "gpt-6.3-astra",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "nesono/infrastructure",
       "slug": "nesono__infrastructure",
