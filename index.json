@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-28T11:42:22.655Z",
+  "generated_at": "2026-12-29T11:10:00.858Z",
   "reviews": [
+    {
+      "repo": "notzree/playground",
+      "slug": "notzree__playground",
+      "href": "/r/notzree/playground",
+      "outcome": "ok",
+      "generated_at": "2026-12-29T11:09:59.238Z",
+      "finished_at": "2026-12-29T11:10:00Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52507832762",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "66e99877fde1",
+          "label": "Antigravity · unknown",
+          "harness": "Antigravity",
+          "model": "unknown",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "MesilimLLC/Trackdub",
       "slug": "MesilimLLC__Trackdub",
