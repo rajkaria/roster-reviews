@@ -1,8 +1,8 @@
 {
-  "id": "basher83__tailnet-microservices-20261224103124",
+  "id": "basher83__tailnet-microservices-20261230105204",
   "repo": "basher83/tailnet-microservices",
-  "created_at": "2026-12-24T10:31:24.366Z",
-  "generated_at": "2026-12-24T10:31:24.366Z",
+  "created_at": "2026-12-30T10:52:04.218Z",
+  "generated_at": "2026-12-30T10:52:04.218Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -36,11 +36,11 @@
       "priced_sessions": 10,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.7450201788900613,
+      "survival": 0.7438239708694866,
       "reverted": 0,
       "rework_human": 0.0015581267853536083,
-      "surviving_changes": 5.2151412522304295,
-      "cost_per_surviving_change": 8.369679993103162,
+      "surviving_changes": 5.206767796086406,
+      "cost_per_surviving_change": 8.383140003440946,
       "evidence_level": "A"
     },
     {
@@ -68,15 +68,15 @@
       "harness": "Claude Code",
       "model": "claude-opus-5-6",
       "rules_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "sessions": 6,
+      "sessions": 8,
       "mature_sessions": 2,
       "spend_usd": null,
       "priced_sessions": 0,
       "spend_lower_bound": false,
-      "unattended": 0,
+      "unattended": 0.125,
       "survival": 1,
       "reverted": 0,
-      "rework_human": 0.00819672131147541,
+      "rework_human": 0.01639344262295082,
       "surviving_changes": 2,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
@@ -131,11 +131,11 @@
       "priced_sessions": 1,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.9859154929577465,
+      "survival": 0.971830985915493,
       "reverted": 0,
       "rework_human": 0,
-      "surviving_changes": 0.9859154929577465,
-      "cost_per_surviving_change": 9.996180068571428,
+      "surviving_changes": 0.971830985915493,
+      "cost_per_surviving_change": 10.14105224347826,
       "evidence_level": "A"
     },
     {
@@ -169,10 +169,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0.6,
-      "survival": 0.7205641958111201,
+      "survival": 0.7225742460623764,
       "reverted": 0,
       "rework_human": 0,
-      "surviving_changes": 3.6028209790556005,
+      "surviving_changes": 3.612871230311882,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
