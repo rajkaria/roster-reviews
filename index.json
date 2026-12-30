@@ -1,6 +1,152 @@
 {
-  "generated_at": "2026-12-30T10:52:47.381Z",
+  "generated_at": "2026-12-30T10:53:13.370Z",
   "reviews": [
+    {
+      "repo": "MesilimLLC/Trackdub",
+      "slug": "MesilimLLC__Trackdub",
+      "href": "/r/MesilimLLC/Trackdub",
+      "outcome": "ok",
+      "generated_at": "2026-12-30T10:52:05.516Z",
+      "finished_at": "2026-12-30T10:53:13Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52734671171",
+      "label": "no_suspect",
+      "sessions": 45,
+      "mature_sessions": 43,
+      "setups": [
+        {
+          "setup_id": "1d624b1f8515",
+          "label": "Codex · gpt-6.2-sol",
+          "harness": "Codex",
+          "model": "gpt-6.2-sol",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.957983193277311,
+          "surviving_changes": 0.957983193277311,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "1f00a275fa9c",
+          "label": "Claude Code · claude-opus-5-6",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-6",
+          "sessions": 7,
+          "mature_sessions": 7,
+          "spend_usd": null,
+          "survival": 0.9507091295657376,
+          "surviving_changes": 6.654963906960163,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "23d8afbaa860",
+          "label": "Antigravity · gemini-4-neon-medium",
+          "harness": "Antigravity",
+          "model": "gemini-4-neon-medium",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "60bf2bf9ba73",
+          "label": "Codex · gpt-6.1-terra (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-6.1-terra",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.9736202482418901,
+          "surviving_changes": 1.9472404964837802,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "6a0b4d0a8ddf",
+          "label": "Codex · gpt-6-luna",
+          "harness": "Codex",
+          "model": "gpt-6-luna",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "70c49580ddaf",
+          "label": "Codex · gpt-6.3-astra",
+          "harness": "Codex",
+          "model": "gpt-6.3-astra",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "ccb50db944c3",
+          "label": "Claude Code · claude-sonnet-5-6",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5-6",
+          "sessions": 26,
+          "mature_sessions": 25,
+          "spend_usd": null,
+          "survival": 0.8825633076927021,
+          "surviving_changes": 22.06408269231755,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "d43f852ddf6d",
+          "label": "Antigravity · gemini-4-hydrogen-medium",
+          "harness": "Antigravity",
+          "model": "gemini-4-hydrogen-medium",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "e9f518e72d31",
+          "label": "Codex · nexus/auto",
+          "harness": "Codex",
+          "model": "nexus/auto",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 2,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "f0778bd4e9f4",
+          "label": "Codex · gpt-6.1-terra (rules unknown)",
+          "harness": "Codex",
+          "model": "gpt-6.1-terra",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "f9a5f8dd5f34",
+          "label": "Claude Code · claude-haiku-5-5",
+          "harness": "Claude Code",
+          "model": "claude-haiku-5-5",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": 0.559202345,
+          "survival": 1,
+          "surviving_changes": 2,
+          "cost_per_surviving_change": 0.2796011725
+        }
+      ]
+    },
     {
       "repo": "rajatvig/dotfiles",
       "slug": "rajatvig__dotfiles",
@@ -1248,116 +1394,6 @@
           "survival": null,
           "surviving_changes": 0,
           "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "MesilimLLC/Trackdub",
-      "slug": "MesilimLLC__Trackdub",
-      "href": "/r/MesilimLLC/Trackdub",
-      "outcome": "ok",
-      "generated_at": "2026-12-28T11:41:20.222Z",
-      "finished_at": "2026-12-28T11:42:22Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52287473786",
-      "label": "no_suspect",
-      "sessions": 42,
-      "mature_sessions": 40,
-      "setups": [
-        {
-          "setup_id": "1d624b1f8515",
-          "label": "Codex · gpt-6.2-sol",
-          "harness": "Codex",
-          "model": "gpt-6.2-sol",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0.9803921568627451,
-          "surviving_changes": 0.9803921568627451,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "1f00a275fa9c",
-          "label": "Claude Code · claude-opus-5-6",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-6",
-          "sessions": 7,
-          "mature_sessions": 6,
-          "spend_usd": null,
-          "survival": 0.9424939844933605,
-          "surviving_changes": 5.654963906960163,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "60bf2bf9ba73",
-          "label": "Codex · gpt-6.1-terra (rules unknown)",
-          "harness": "Codex",
-          "model": "gpt-6.1-terra",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 0.9736202482418901,
-          "surviving_changes": 1.9472404964837802,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "6a0b4d0a8ddf",
-          "label": "Codex · gpt-6-luna",
-          "harness": "Codex",
-          "model": "gpt-6-luna",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "ccb50db944c3",
-          "label": "Claude Code · claude-sonnet-5-6",
-          "harness": "Claude Code",
-          "model": "claude-sonnet-5-6",
-          "sessions": 26,
-          "mature_sessions": 25,
-          "spend_usd": null,
-          "survival": 0.8825633076927021,
-          "surviving_changes": 22.06408269231755,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "e9f518e72d31",
-          "label": "Codex · nexus/auto",
-          "harness": "Codex",
-          "model": "nexus/auto",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 2,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "f0778bd4e9f4",
-          "label": "Codex · gpt-6.1-terra (rules unknown)",
-          "harness": "Codex",
-          "model": "gpt-6.1-terra",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "f9a5f8dd5f34",
-          "label": "Claude Code · claude-haiku-5-5",
-          "harness": "Claude Code",
-          "model": "claude-haiku-5-5",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": 0.559202345,
-          "survival": 1,
-          "surviving_changes": 2,
-          "cost_per_surviving_change": 0.2796011725
         }
       ]
     },
