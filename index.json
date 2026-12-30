@@ -1,6 +1,56 @@
 {
-  "generated_at": "2026-12-30T10:52:10.761Z",
+  "generated_at": "2026-12-30T10:52:13.102Z",
   "reviews": [
+    {
+      "repo": "Al-Falaq/al-falaq",
+      "slug": "Al-Falaq__al-falaq",
+      "href": "/r/Al-Falaq/al-falaq",
+      "outcome": "ok",
+      "generated_at": "2026-12-30T10:52:03.131Z",
+      "finished_at": "2026-12-30T10:52:13Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52734673953",
+      "label": "insufficient_data",
+      "sessions": 10,
+      "mature_sessions": 6,
+      "setups": [
+        {
+          "setup_id": "60cc76091d78",
+          "label": "OpenCode · hy4-flash-free (rules unknown)",
+          "harness": "OpenCode",
+          "model": "hy4-flash-free",
+          "sessions": 8,
+          "mature_sessions": 5,
+          "spend_usd": null,
+          "survival": 0.6957660959466112,
+          "surviving_changes": 3.4788304797330563,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "996cdaa362b9",
+          "label": "OpenCode · hy4-flash-free (rules unknown)",
+          "harness": "OpenCode",
+          "model": "hy4-flash-free",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "bc2e803139e5",
+          "label": "OpenCode · hy4-flash-free (rules unknown)",
+          "harness": "OpenCode",
+          "model": "hy4-flash-free",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "basher83/Zammad-MCP",
       "slug": "basher83__Zammad-MCP",
@@ -1391,44 +1441,6 @@
           "spend_usd": null,
           "survival": 0.4256961178045516,
           "surviving_changes": 2.5541767068273096,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "Al-Falaq/al-falaq",
-      "slug": "Al-Falaq__al-falaq",
-      "href": "/r/Al-Falaq/al-falaq",
-      "outcome": "ok",
-      "generated_at": "2026-12-28T11:41:43.063Z",
-      "finished_at": "2026-12-28T11:41:46Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52287492886",
-      "label": "insufficient_data",
-      "sessions": 6,
-      "mature_sessions": 1,
-      "setups": [
-        {
-          "setup_id": "60cc76091d78",
-          "label": "OpenCode · hy4-flash-free (rules unknown)",
-          "harness": "OpenCode",
-          "model": "hy4-flash-free",
-          "sessions": 5,
-          "mature_sessions": 0,
-          "spend_usd": null,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "996cdaa362b9",
-          "label": "OpenCode · hy4-flash-free (rules unknown)",
-          "harness": "OpenCode",
-          "model": "hy4-flash-free",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0,
-          "surviving_changes": 0,
           "cost_per_surviving_change": null
         }
       ]
