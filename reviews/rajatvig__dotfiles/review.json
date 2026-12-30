@@ -1,8 +1,8 @@
 {
-  "id": "rajatvig__dotfiles-20261221104402",
+  "id": "rajatvig__dotfiles-20261230105208",
   "repo": "rajatvig/dotfiles",
-  "created_at": "2026-12-21T10:44:02.474Z",
-  "generated_at": "2026-12-21T10:44:02.474Z",
+  "created_at": "2026-12-30T10:52:08.695Z",
+  "generated_at": "2026-12-30T10:52:08.695Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -17,10 +17,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.9,
+      "survival": 0.3,
       "reverted": 1,
       "rework_human": 0.6857142857142857,
-      "surviving_changes": 1.8,
+      "surviving_changes": 0.6,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
@@ -30,16 +30,16 @@
       "harness": "Claude Code",
       "model": "claude-fable-5-2",
       "rules_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "sessions": 16,
-      "mature_sessions": 14,
+      "sessions": 17,
+      "mature_sessions": 15,
       "spend_usd": null,
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.8438752482628863,
-      "reverted": 0.14285714285714285,
-      "rework_human": 0.026956324164266292,
-      "surviving_changes": 11.814253475680408,
+      "survival": 0.8503182614518041,
+      "reverted": 0.13333333333333333,
+      "rework_human": 0.025159235886648538,
+      "surviving_changes": 12.754773921777062,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
@@ -84,11 +84,11 @@
   ],
   "label": "no_suspect",
   "suspect": null,
-  "odds_ratio": 0.175,
+  "odds_ratio": 0.12068965517241378,
   "ci95": [
-    0.012988603726368744,
-    2.3578361958819953
+    0.007493737740370075,
+    1.9437553555105882
   ],
-  "p_value": 0.37928463641771104,
+  "p_value": 0.3420566109569267,
   "evidence_level": "A"
 }
