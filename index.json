@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-31T11:07:38.903Z",
+  "generated_at": "2026-12-31T11:07:41.307Z",
   "reviews": [
+    {
+      "repo": "QuantumSavory/PyTesseractDecoder.jl",
+      "slug": "QuantumSavory__PyTesseractDecoder.jl",
+      "href": "/r/QuantumSavory/PyTesseractDecoder.jl",
+      "outcome": "ok",
+      "generated_at": "2026-12-31T11:07:27.340Z",
+      "finished_at": "2026-12-31T11:07:41Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52953476417",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "66782996cb81",
+          "label": "Codex · gpt-6.3-astra",
+          "harness": "Codex",
+          "model": "gpt-6.3-astra",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "0Faust/MephistoOS",
       "slug": "0Faust__MephistoOS",
