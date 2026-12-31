@@ -1,0 +1,26 @@
+[
+  {
+    "session_id": "01a2c989-dcf9-7aa3-be83-fbf9264d5ff4",
+    "status": "too_young",
+    "survival": null,
+    "reverted": null,
+    "rework_human": null,
+    "rework_agent": null,
+    "unattended": true,
+    "tests_at_commit": null,
+    "difficulty": -0.75,
+    "tercile": 1
+  },
+  {
+    "session_id": "01a2c98b-87ab-7230-a76a-223a28e0476d",
+    "status": "too_young",
+    "survival": null,
+    "reverted": null,
+    "rework_human": null,
+    "rework_agent": null,
+    "unattended": false,
+    "tests_at_commit": null,
+    "difficulty": 0.75,
+    "tercile": 2
+  }
+]

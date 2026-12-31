@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-31T11:07:19.558Z",
+  "generated_at": "2026-12-31T11:07:22.563Z",
   "reviews": [
+    {
+      "repo": "QuantumSavory/Gabs.jl",
+      "slug": "QuantumSavory__Gabs.jl",
+      "href": "/r/QuantumSavory/Gabs.jl",
+      "outcome": "ok",
+      "generated_at": "2026-12-31T11:07:16.959Z",
+      "finished_at": "2026-12-31T11:07:22Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52953463275",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "66782996cb81",
+          "label": "Codex · gpt-6.3-astra",
+          "harness": "Codex",
+          "model": "gpt-6.3-astra",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "ashtom/react-split-flap-display",
       "slug": "ashtom__react-split-flap-display",
