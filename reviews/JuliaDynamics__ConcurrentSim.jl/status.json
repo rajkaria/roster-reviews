@@ -1,0 +1,13 @@
+{
+  "job": "disc-20261231-019",
+  "repo": "JuliaDynamics/ConcurrentSim.jl",
+  "outcome": "ok",
+  "error": null,
+  "run_id": 52953486817,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52953486817",
+  "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
+  "target_head": "b7084a76a758909c554829d1e04634d57033ef43",
+  "checkpoint_head": null,
+  "started_at": "2026-12-31T11:07:23Z",
+  "finished_at": "2026-12-31T11:07:33Z"
+}
