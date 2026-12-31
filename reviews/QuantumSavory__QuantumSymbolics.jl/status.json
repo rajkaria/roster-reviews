@@ -1,0 +1,13 @@
+{
+  "job": "disc-20261231-012",
+  "repo": "QuantumSavory/QuantumSymbolics.jl",
+  "outcome": "ok",
+  "error": null,
+  "run_id": 52953468360,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52953468360",
+  "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
+  "target_head": "b9fa9584d143aeafe85d6f6f6ffb9e785ff701b8",
+  "checkpoint_head": null,
+  "started_at": "2026-12-31T11:07:13Z",
+  "finished_at": "2026-12-31T11:07:43Z"
+}
