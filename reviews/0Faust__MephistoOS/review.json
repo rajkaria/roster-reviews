@@ -1,8 +1,8 @@
 {
-  "id": "0Faust__MephistoOS-20261230105204",
+  "id": "0Faust__MephistoOS-20261231110717",
   "repo": "0Faust/MephistoOS",
-  "created_at": "2026-12-30T10:52:04.723Z",
-  "generated_at": "2026-12-30T10:52:04.723Z",
+  "created_at": "2026-12-31T11:07:17.483Z",
+  "generated_at": "2026-12-31T11:07:17.483Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -49,16 +49,16 @@
       "harness": "Antigravity",
       "model": "gemini-4-hydrogen-tiered-high",
       "rules_hash": null,
-      "sessions": 29,
-      "mature_sessions": 25,
+      "sessions": 39,
+      "mature_sessions": 29,
       "spend_usd": null,
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.8896521012986149,
+      "survival": 0.8840648533622797,
       "reverted": 0,
       "rework_human": 0,
-      "surviving_changes": 22.241302532465372,
+      "surviving_changes": 25.63788074750611,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
@@ -112,10 +112,10 @@
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 0,
-      "survival": 0.9944852941176471,
+      "survival": 0.9908088235294118,
       "reverted": 0,
       "rework_human": 0.0017482517482517483,
-      "surviving_changes": 3.9779411764705883,
+      "surviving_changes": 3.963235294117647,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     },
@@ -141,11 +141,11 @@
   ],
   "label": "no_suspect",
   "suspect": null,
-  "odds_ratio": 0.18848167539267013,
+  "odds_ratio": 0.16659045877152873,
   "ci95": [
-    0.0244174171489974,
-    1.4549180915429696
+    0.016882765312041526,
+    1.6438291026834462
   ],
-  "p_value": 0.16017187230659907,
+  "p_value": 0.5186049756536112,
   "evidence_level": "A"
 }
