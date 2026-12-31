@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-31T11:07:35.277Z",
+  "generated_at": "2026-12-31T11:07:36.702Z",
   "reviews": [
+    {
+      "repo": "QuantumSavory/AnythingLLMDocs.jl",
+      "slug": "QuantumSavory__AnythingLLMDocs.jl",
+      "href": "/r/QuantumSavory/AnythingLLMDocs.jl",
+      "outcome": "ok",
+      "generated_at": "2026-12-31T11:07:23.379Z",
+      "finished_at": "2026-12-31T11:07:36Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52953479175",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "66782996cb81",
+          "label": "Codex · gpt-6.3-astra",
+          "harness": "Codex",
+          "model": "gpt-6.3-astra",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "jai-dewani/aiwritesblogs",
       "slug": "jai-dewani__aiwritesblogs",
