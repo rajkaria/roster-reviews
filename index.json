@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-31T11:07:14.719Z",
+  "generated_at": "2026-12-31T11:07:17.376Z",
   "reviews": [
+    {
+      "repo": "patreeceeo/bead-it",
+      "slug": "patreeceeo__bead-it",
+      "href": "/r/patreeceeo/bead-it",
+      "outcome": "ok",
+      "generated_at": "2026-12-31T11:07:11.312Z",
+      "finished_at": "2026-12-31T11:07:17Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52953445410",
+      "label": "insufficient_data",
+      "sessions": 9,
+      "mature_sessions": 2,
+      "setups": [
+        {
+          "setup_id": "d98e2d16cd33",
+          "label": "Claude Code · claude-opus-5-6",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-6",
+          "sessions": 9,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.9813664596273293,
+          "surviving_changes": 1.9627329192546585,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "learner-enthusiast/Newsly",
       "slug": "learner-enthusiast__Newsly",
