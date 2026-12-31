@@ -1,6 +1,68 @@
 {
-  "generated_at": "2026-12-31T11:07:17.376Z",
+  "generated_at": "2026-12-31T11:07:19.558Z",
   "reviews": [
+    {
+      "repo": "ashtom/react-split-flap-display",
+      "slug": "ashtom__react-split-flap-display",
+      "href": "/r/ashtom/react-split-flap-display",
+      "outcome": "ok",
+      "generated_at": "2026-12-31T11:07:11.507Z",
+      "finished_at": "2026-12-31T11:07:19Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52953447786",
+      "label": "insufficient_data",
+      "sessions": 10,
+      "mature_sessions": 8,
+      "setups": [
+        {
+          "setup_id": "3152ffc21340",
+          "label": "Claude Code · claude-fable-5",
+          "harness": "Claude Code",
+          "model": "claude-fable-5",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.8792336640437906,
+          "surviving_changes": 1.758467328087581,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "5b2b1e537406",
+          "label": "Codex · gpt-5.5",
+          "harness": "Codex",
+          "model": "gpt-5.5",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.4305555555555556,
+          "surviving_changes": 0.8611111111111112,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "66782996cb81",
+          "label": "Codex · gpt-6.3-astra",
+          "harness": "Codex",
+          "model": "gpt-6.3-astra",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "6b468a41bf53",
+          "label": "Claude Code · claude-opus-4-8[1m]",
+          "harness": "Claude Code",
+          "model": "claude-opus-4-8[1m]",
+          "sessions": 4,
+          "mature_sessions": 4,
+          "spend_usd": null,
+          "survival": 0.5576923076923077,
+          "surviving_changes": 2.230769230769231,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "patreeceeo/bead-it",
       "slug": "patreeceeo__bead-it",
