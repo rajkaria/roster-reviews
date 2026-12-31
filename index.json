@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-31T11:07:28.291Z",
+  "generated_at": "2026-12-31T11:07:30.358Z",
   "reviews": [
+    {
+      "repo": "QuantumSavory/PyQDecoders.jl",
+      "slug": "QuantumSavory__PyQDecoders.jl",
+      "href": "/r/QuantumSavory/PyQDecoders.jl",
+      "outcome": "ok",
+      "generated_at": "2026-12-31T11:07:17.162Z",
+      "finished_at": "2026-12-31T11:07:30Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52953452643",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "66782996cb81",
+          "label": "Codex · gpt-6.3-astra",
+          "harness": "Codex",
+          "model": "gpt-6.3-astra",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "QuantumSavory/LCOrbits.jl",
       "slug": "QuantumSavory__LCOrbits.jl",
