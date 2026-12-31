@@ -1,6 +1,32 @@
 {
-  "generated_at": "2026-12-31T11:07:43.042Z",
+  "generated_at": "2026-12-31T11:07:54.862Z",
   "reviews": [
+    {
+      "repo": "JuliaDynamics/ResumableFunctions.jl",
+      "slug": "JuliaDynamics__ResumableFunctions.jl",
+      "href": "/r/JuliaDynamics/ResumableFunctions.jl",
+      "outcome": "ok",
+      "generated_at": "2026-12-31T11:07:29.146Z",
+      "finished_at": "2026-12-31T11:07:54Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52953484151",
+      "label": "insufficient_data",
+      "sessions": 1,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "66782996cb81",
+          "label": "Codex · gpt-6.3-astra",
+          "harness": "Codex",
+          "model": "gpt-6.3-astra",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "QuantumSavory/QuantumSymbolics.jl",
       "slug": "QuantumSavory__QuantumSymbolics.jl",
