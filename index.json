@@ -1,6 +1,68 @@
 {
-  "generated_at": "2026-12-31T11:07:54.862Z",
+  "generated_at": "2026-12-31T11:07:56.829Z",
   "reviews": [
+    {
+      "repo": "rjallais/ritastar",
+      "slug": "rjallais__ritastar",
+      "href": "/r/rjallais/ritastar",
+      "outcome": "ok",
+      "generated_at": "2026-12-31T11:07:16.562Z",
+      "finished_at": "2026-12-31T11:07:56Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52953460819",
+      "label": "insufficient_data",
+      "sessions": 5,
+      "mature_sessions": 4,
+      "setups": [
+        {
+          "setup_id": "6d7f3e9b9b14",
+          "label": "Antigravity · gemini-helium-low",
+          "harness": "Antigravity",
+          "model": "gemini-helium-low",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.7692307692307693,
+          "surviving_changes": 0.7692307692307693,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "73cd0711ff7b",
+          "label": "OpenCode · muse-ember-1.1-free",
+          "harness": "OpenCode",
+          "model": "muse-ember-1.1-free",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "9c1e2c07abb1",
+          "label": "Claude Code · claude-fable-5-2",
+          "harness": "Claude Code",
+          "model": "claude-fable-5-2",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "b1acda66db73",
+          "label": "Antigravity · gemini-pro-orchestrator-neon",
+          "harness": "Antigravity",
+          "model": "gemini-pro-orchestrator-neon",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "JuliaDynamics/ResumableFunctions.jl",
       "slug": "JuliaDynamics__ResumableFunctions.jl",
@@ -4193,56 +4255,6 @@
           "mature_sessions": 2,
           "spend_usd": null,
           "survival": 0,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "rjallais/ritastar",
-      "slug": "rjallais__ritastar",
-      "href": "/r/rjallais/ritastar",
-      "outcome": "ok",
-      "generated_at": "2026-12-22T10:24:22.539Z",
-      "finished_at": "2026-12-22T10:24:25Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/51033283485",
-      "label": "insufficient_data",
-      "sessions": 3,
-      "mature_sessions": 1,
-      "setups": [
-        {
-          "setup_id": "6d7f3e9b9b14",
-          "label": "Antigravity · gemini-helium-low",
-          "harness": "Antigravity",
-          "model": "gemini-helium-low",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": null,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "73cd0711ff7b",
-          "label": "OpenCode · muse-ember-1.1-free",
-          "harness": "OpenCode",
-          "model": "muse-ember-1.1-free",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "9c1e2c07abb1",
-          "label": "Claude Code · claude-fable-5-2",
-          "harness": "Claude Code",
-          "model": "claude-fable-5-2",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": null,
-          "survival": null,
           "surviving_changes": 0,
           "cost_per_surviving_change": null
         }
