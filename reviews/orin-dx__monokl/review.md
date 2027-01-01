@@ -1,7 +1,7 @@
 # Review: orin-dx/monokl
 
-- Review id: `orin-dx__monokl-20261121111326`
-- Created: 2026-11-21T11:13:26.712Z
+- Review id: `orin-dx__monokl-20270101111438`
+- Created: 2027-01-01T11:14:38.527Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -14,7 +14,8 @@ No suspect call: no setup has ≥ 8 mature sessions.
 | Setup | Harness · model | Sessions | Mature | Spend | Survival | Reverted | Rework (human) | Unattended | $/surviving change | Evidence |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
 | `0c0d6f847398` | Claude Code · claude-sonnet-5 | 1 | 1 | unknown (0/1 priced) | 25.6% | 0.0% | 0.0% | 0.0% | — | A |
-| `dbae669f990a` | Claude Code · claude-opus-5-5 | 1 | 1 | $336.96 | 100.0% | 0.0% | 0.0% | 0.0% | $336.96 | A |
+| `13c50cfb184d` | Claude Code · claude-opus-5-5 (rules e3b0c4) | 1 | 1 | $5.85 | 88.5% | 0.0% | 0.0% | 0.0% | $6.61 | A |
+| `dbae669f990a` | Claude Code · claude-opus-5-5 (rules 85d287) | 1 | 1 | $17.37 | 100.0% | 0.0% | 0.0% | 0.0% | $17.37 | A |
 
 ## Notes
 

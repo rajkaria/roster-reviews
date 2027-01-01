@@ -1,6 +1,56 @@
 {
-  "generated_at": "2027-01-01T11:19:39.990Z",
+  "generated_at": "2027-01-01T11:20:54.133Z",
   "reviews": [
+    {
+      "repo": "orin-dx/monokl",
+      "slug": "orin-dx__monokl",
+      "href": "/r/orin-dx/monokl",
+      "outcome": "ok",
+      "generated_at": "2027-01-01T11:14:38.527Z",
+      "finished_at": "2027-01-01T11:20:54Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/53130545347",
+      "label": "insufficient_data",
+      "sessions": 3,
+      "mature_sessions": 3,
+      "setups": [
+        {
+          "setup_id": "0c0d6f847398",
+          "label": "Claude Code · claude-sonnet-5",
+          "harness": "Claude Code",
+          "model": "claude-sonnet-5",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.25552968568102447,
+          "surviving_changes": 0.25552968568102447,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "13c50cfb184d",
+          "label": "Claude Code · claude-opus-5-5 (rules e3b0c4)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": 5.8501308000000005,
+          "survival": 0.8846153846153846,
+          "surviving_changes": 0.8846153846153846,
+          "cost_per_surviving_change": 6.613191339130435
+        },
+        {
+          "setup_id": "dbae669f990a",
+          "label": "Claude Code · claude-opus-5-5 (rules 85d287)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": 17.3724292,
+          "survival": 1,
+          "surviving_changes": 1,
+          "cost_per_surviving_change": 17.3724292
+        }
+      ]
+    },
     {
       "repo": "orin-dx/michi",
       "slug": "orin-dx__michi",
@@ -14947,44 +14997,6 @@
           "survival": 0.8454545454545455,
           "surviving_changes": 0.8454545454545455,
           "cost_per_surviving_change": 4.846503720430107
-        }
-      ]
-    },
-    {
-      "repo": "orin-dx/monokl",
-      "slug": "orin-dx__monokl",
-      "href": "/r/orin-dx/monokl",
-      "outcome": "ok",
-      "generated_at": "2026-11-21T11:13:26.712Z",
-      "finished_at": "2026-11-21T11:19:27Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/44898062129",
-      "label": "insufficient_data",
-      "sessions": 2,
-      "mature_sessions": 2,
-      "setups": [
-        {
-          "setup_id": "0c0d6f847398",
-          "label": "Claude Code · claude-sonnet-5",
-          "harness": "Claude Code",
-          "model": "claude-sonnet-5",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": null,
-          "survival": 0.25552968568102447,
-          "surviving_changes": 0.25552968568102447,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "dbae669f990a",
-          "label": "Claude Code · claude-opus-5-5",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 1,
-          "mature_sessions": 1,
-          "spend_usd": 336.9630144,
-          "survival": 1,
-          "surviving_changes": 1,
-          "cost_per_surviving_change": 336.9630144
         }
       ]
     },
