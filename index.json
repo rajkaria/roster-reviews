@@ -1,6 +1,68 @@
 {
-  "generated_at": "2027-01-01T11:15:05.061Z",
+  "generated_at": "2027-01-01T11:15:08.020Z",
   "reviews": [
+    {
+      "repo": "orin-dx/firkin",
+      "slug": "orin-dx__firkin",
+      "href": "/r/orin-dx/firkin",
+      "outcome": "ok",
+      "generated_at": "2027-01-01T11:14:38.162Z",
+      "finished_at": "2027-01-01T11:15:08Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/53130543624",
+      "label": "insufficient_data",
+      "sessions": 9,
+      "mature_sessions": 9,
+      "setups": [
+        {
+          "setup_id": "027750b78fa2",
+          "label": "Antigravity · unknown",
+          "harness": "Antigravity",
+          "model": "unknown",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.6191680073546311,
+          "surviving_changes": 0.6191680073546311,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "13c50cfb184d",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": 102.40195540000002,
+          "survival": 0,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "807e5acf7ec9",
+          "label": "Antigravity · gemini-4-neon-high (rules unknown)",
+          "harness": "Antigravity",
+          "model": "gemini-4-neon-high",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.3971462544589774,
+          "surviving_changes": 0.3971462544589774,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "9e62697fb055",
+          "label": "Antigravity · gemini-4-neon-high (rules unknown)",
+          "harness": "Antigravity",
+          "model": "gemini-4-neon-high",
+          "sessions": 6,
+          "mature_sessions": 6,
+          "spend_usd": null,
+          "survival": 0.6254884596775813,
+          "surviving_changes": 3.752930758065488,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "bajor/unpolar",
       "slug": "bajor__unpolar",
@@ -2999,56 +3061,6 @@
           "mature_sessions": 1,
           "spend_usd": null,
           "survival": 0,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "orin-dx/firkin",
-      "slug": "orin-dx__firkin",
-      "href": "/r/orin-dx/firkin",
-      "outcome": "ok",
-      "generated_at": "2026-12-28T11:41:24.524Z",
-      "finished_at": "2026-12-28T11:41:28Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52287487476",
-      "label": "insufficient_data",
-      "sessions": 3,
-      "mature_sessions": 0,
-      "setups": [
-        {
-          "setup_id": "027750b78fa2",
-          "label": "Antigravity · unknown",
-          "harness": "Antigravity",
-          "model": "unknown",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": null,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "807e5acf7ec9",
-          "label": "Antigravity · gemini-4-neon-high (rules unknown)",
-          "harness": "Antigravity",
-          "model": "gemini-4-neon-high",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": null,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        },
-        {
-          "setup_id": "9e62697fb055",
-          "label": "Antigravity · gemini-4-neon-high (rules unknown)",
-          "harness": "Antigravity",
-          "model": "gemini-4-neon-high",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": null,
-          "survival": null,
           "surviving_changes": 0,
           "cost_per_surviving_change": null
         }
