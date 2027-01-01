@@ -1,0 +1,13 @@
+{
+  "job": "disc-20270101-005",
+  "repo": "bajor/unpolar-inference",
+  "outcome": "ok",
+  "error": null,
+  "run_id": 53130549814,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/53130549814",
+  "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
+  "target_head": "eaa68f91c72b4f2ed6600c354cd0b370d76c9285",
+  "checkpoint_head": null,
+  "started_at": "2027-01-01T11:14:38Z",
+  "finished_at": "2027-01-01T11:14:46Z"
+}

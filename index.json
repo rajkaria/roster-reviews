@@ -1,6 +1,80 @@
 {
-  "generated_at": "2026-12-31T11:08:13.972Z",
+  "generated_at": "2027-01-01T11:14:46.853Z",
   "reviews": [
+    {
+      "repo": "bajor/unpolar-inference",
+      "slug": "bajor__unpolar-inference",
+      "href": "/r/bajor/unpolar-inference",
+      "outcome": "ok",
+      "generated_at": "2027-01-01T11:14:44.060Z",
+      "finished_at": "2027-01-01T11:14:46Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/53130549814",
+      "label": "insufficient_data",
+      "sessions": 8,
+      "mature_sessions": 5,
+      "setups": [
+        {
+          "setup_id": "2425e6bca244",
+          "label": "Claude Code · claude-opus-5-5 (rules 5a8be6)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 0.5566325999999999,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "452fd3f1c567",
+          "label": "Antigravity · claude-opus-5-5-medium (rules unknown)",
+          "harness": "Antigravity",
+          "model": "claude-opus-5-5-medium",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "4f7939a550a6",
+          "label": "Claude Code · claude-opus-5-5 (rules cfe922)",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": 0.2989298,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "81bc7d8bd021",
+          "label": "Antigravity · gemini-4-neon-medium",
+          "harness": "Antigravity",
+          "model": "gemini-4-neon-medium",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 0.8553685897435898,
+          "surviving_changes": 1.7107371794871795,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "d90250966b97",
+          "label": "Antigravity · claude-opus-5-5-medium (rules unknown)",
+          "harness": "Antigravity",
+          "model": "claude-opus-5-5-medium",
+          "sessions": 3,
+          "mature_sessions": 3,
+          "spend_usd": null,
+          "survival": 0.8229776458622359,
+          "surviving_changes": 2.4689329375867075,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "MesilimLLC/Trackdub",
       "slug": "MesilimLLC__Trackdub",
