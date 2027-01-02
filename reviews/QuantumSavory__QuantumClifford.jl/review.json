@@ -1,8 +1,8 @@
 {
-  "id": "QuantumSavory__QuantumClifford.jl-20261231110727",
+  "id": "QuantumSavory__QuantumClifford.jl-20270102103016",
   "repo": "QuantumSavory/QuantumClifford.jl",
-  "created_at": "2026-12-31T11:07:27.267Z",
-  "generated_at": "2026-12-31T11:07:27.267Z",
+  "created_at": "2027-01-02T10:30:16.371Z",
+  "generated_at": "2027-01-02T10:30:16.371Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -11,16 +11,16 @@
       "harness": "Codex",
       "model": "gpt-6.3-astra",
       "rules_hash": null,
-      "sessions": 1,
-      "mature_sessions": 0,
+      "sessions": 14,
+      "mature_sessions": 6,
       "spend_usd": null,
       "priced_sessions": 0,
       "spend_lower_bound": false,
       "unattended": 1,
-      "survival": null,
-      "reverted": null,
-      "rework_human": null,
-      "surviving_changes": 0,
+      "survival": 0.9299006959105481,
+      "reverted": 0,
+      "rework_human": 0,
+      "surviving_changes": 5.579404175463289,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     }

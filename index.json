@@ -1,6 +1,32 @@
 {
-  "generated_at": "2027-01-02T10:30:47.122Z",
+  "generated_at": "2027-01-02T10:30:48.774Z",
   "reviews": [
+    {
+      "repo": "QuantumSavory/QuantumClifford.jl",
+      "slug": "QuantumSavory__QuantumClifford.jl",
+      "href": "/r/QuantumSavory/QuantumClifford.jl",
+      "outcome": "ok",
+      "generated_at": "2027-01-02T10:30:16.371Z",
+      "finished_at": "2027-01-02T10:30:48Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/53284857926",
+      "label": "insufficient_data",
+      "sessions": 14,
+      "mature_sessions": 6,
+      "setups": [
+        {
+          "setup_id": "66782996cb81",
+          "label": "Codex · gpt-6.3-astra",
+          "harness": "Codex",
+          "model": "gpt-6.3-astra",
+          "sessions": 14,
+          "mature_sessions": 6,
+          "spend_usd": null,
+          "survival": 0.9299006959105481,
+          "surviving_changes": 5.579404175463289,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "agent-federation/uia",
       "slug": "agent-federation__uia",
@@ -2017,32 +2043,6 @@
       "sessions": 0,
       "mature_sessions": 0,
       "setups": []
-    },
-    {
-      "repo": "QuantumSavory/QuantumClifford.jl",
-      "slug": "QuantumSavory__QuantumClifford.jl",
-      "href": "/r/QuantumSavory/QuantumClifford.jl",
-      "outcome": "ok",
-      "generated_at": "2026-12-31T11:07:27.267Z",
-      "finished_at": "2026-12-31T11:07:31Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52953481551",
-      "label": "insufficient_data",
-      "sessions": 1,
-      "mature_sessions": 0,
-      "setups": [
-        {
-          "setup_id": "66782996cb81",
-          "label": "Codex · gpt-6.3-astra",
-          "harness": "Codex",
-          "model": "gpt-6.3-astra",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": null,
-          "survival": null,
-          "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        }
-      ]
     },
     {
       "repo": "QuantumSavory/PyQDecoders.jl",
