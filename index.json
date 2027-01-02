@@ -1,6 +1,32 @@
 {
-  "generated_at": "2027-01-02T10:30:34.182Z",
+  "generated_at": "2027-01-02T10:30:37.197Z",
   "reviews": [
+    {
+      "repo": "jai-dewani/aiwritesblogs",
+      "slug": "jai-dewani__aiwritesblogs",
+      "href": "/r/jai-dewani/aiwritesblogs",
+      "outcome": "ok",
+      "generated_at": "2027-01-02T10:30:31.818Z",
+      "finished_at": "2027-01-02T10:30:37Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/53284895175",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 2,
+      "setups": [
+        {
+          "setup_id": "66e99877fde1",
+          "label": "Antigravity · unknown",
+          "harness": "Antigravity",
+          "model": "unknown",
+          "sessions": 2,
+          "mature_sessions": 2,
+          "spend_usd": null,
+          "survival": 1,
+          "surviving_changes": 2,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "Al-Falaq/magnetic-wmm2025",
       "slug": "Al-Falaq__magnetic-wmm2025",
@@ -1413,32 +1439,6 @@
           "spend_usd": null,
           "survival": 0,
           "surviving_changes": 0,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "jai-dewani/aiwritesblogs",
-      "slug": "jai-dewani__aiwritesblogs",
-      "href": "/r/jai-dewani/aiwritesblogs",
-      "outcome": "ok",
-      "generated_at": "2027-01-01T11:14:48.957Z",
-      "finished_at": "2027-01-01T11:14:51Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/53130557879",
-      "label": "insufficient_data",
-      "sessions": 2,
-      "mature_sessions": 2,
-      "setups": [
-        {
-          "setup_id": "66e99877fde1",
-          "label": "Antigravity · unknown",
-          "harness": "Antigravity",
-          "model": "unknown",
-          "sessions": 2,
-          "mature_sessions": 2,
-          "spend_usd": null,
-          "survival": 1,
-          "surviving_changes": 2,
           "cost_per_surviving_change": null
         }
       ]
