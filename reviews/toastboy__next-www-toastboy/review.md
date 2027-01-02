@@ -1,7 +1,7 @@
 # Review: toastboy/next-www-toastboy
 
-- Review id: `toastboy__next-www-toastboy-20270101111449`
-- Created: 2027-01-01T11:14:49.162Z
+- Review id: `toastboy__next-www-toastboy-20270102103020`
+- Created: 2027-01-02T10:30:20.218Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `no_suspect`
@@ -34,7 +34,7 @@ No setup is flagged: no setup with ≥ 8 mature sessions has a difficulty-matche
 | `abc81a332bbc` | Claude Code · claude-opus-4-8 (rules unknown) | 1 | 1 | unknown (0/1 priced) | 0.0% | 100.0% | 0.0% | 0.0% | — | A |
 | `be978fef2204` | Claude Code · claude-opus-5 (rules unknown) | 1 | 1 | unknown (0/1 priced) | 100.0% | 0.0% | 0.0% | 100.0% | — | A |
 | `c5bdea750fc2` | Claude Code · claude-sonnet-5-5 (rules 63432c) | 1 | 1 | $3.99 | 100.0% | 0.0% | 0.0% | 0.0% | $3.99 | A |
-| `c66b66662588` | Claude Code · claude-sonnet-5-5 (rules e3b0c4) | 4 | 4 | $15.45 | 80.0% | 25.0% | 2.0% | 0.0% | $4.83 | A |
+| `c66b66662588` | Claude Code · claude-sonnet-5-5 (rules e3b0c4) | 4 | 4 | $24.07 | 80.0% | 25.0% | 2.0% | 0.0% | $7.52 | A |
 | `e1571235b73e` | Claude Code · auto (rules unknown) | 1 | 1 | unknown (0/1 priced) | 0.0% | 100.0% | 0.0% | 100.0% | — | A |
 | `e8bef28ed792` | Claude Code · auto (rules unknown) | 2 | 2 | unknown (0/2 priced) | 6.7% | 0.0% | 0.0% | 100.0% | — | A |
 | `f5de9fd0bb72` | Claude Code · claude-sonnet-5 (rules unknown) | 6 | 6 | unknown (0/6 priced) | 42.6% | 33.3% | 0.0% | 0.0% | — | A |
