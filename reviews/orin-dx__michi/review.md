@@ -1,7 +1,7 @@
 # Review: orin-dx/michi
 
-- Review id: `orin-dx__michi-20270101111443`
-- Created: 2027-01-01T11:14:43.306Z
+- Review id: `orin-dx__michi-20270102103020`
+- Created: 2027-01-02T10:30:20.144Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -14,7 +14,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 | Setup | Harness · model | Sessions | Mature | Spend | Survival | Reverted | Rework (human) | Unattended | $/surviving change | Evidence |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
 | `10be78e9acb8` | Claude Code · claude-opus-5-5 (rules 2fdee5) | 1 | 0 | $0.26 | too young | too young | too young | 100.0% | — | A |
-| `13c50cfb184d` | Claude Code · claude-opus-5-5 (rules e3b0c4) | 2 | 2 | $32.70 | 90.2% | 0.0% | 1.2% | 0.0% | $18.13 | A |
+| `13c50cfb184d` | Claude Code · claude-opus-5-5 (rules e3b0c4) | 2 | 2 | $31.69 | 90.2% | 0.0% | 1.2% | 0.0% | $17.57 | A |
 | `6d2385134fca` | Claude Code · claude-sonnet-5 (rules 905cc4) | 1 | 1 | unknown (0/1 priced) | 0.0% | 0.0% | 0.0% | 0.0% | — | A |
 | `72405e4909e5` | Antigravity · gemini-4-neon-high | 3 | 3 | unknown (0/3 priced) | 90.0% | 0.0% | 5.6% | 0.0% | — | A |
 | `93b8d97af411` | Claude Code · claude-opus-5-5 (rules 9b122a) | 1 | 1 | $1.39 | 0.0% | 100.0% | 98.2% | 0.0% | — | A |
