@@ -1,6 +1,32 @@
 {
-  "generated_at": "2027-01-02T10:30:32.296Z",
+  "generated_at": "2027-01-02T10:30:34.182Z",
   "reviews": [
+    {
+      "repo": "Al-Falaq/magnetic-wmm2025",
+      "slug": "Al-Falaq__magnetic-wmm2025",
+      "href": "/r/Al-Falaq/magnetic-wmm2025",
+      "outcome": "ok",
+      "generated_at": "2027-01-02T10:30:28.544Z",
+      "finished_at": "2027-01-02T10:30:34Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/53284891379",
+      "label": "insufficient_data",
+      "sessions": 2,
+      "mature_sessions": 0,
+      "setups": [
+        {
+          "setup_id": "83adc2b3289b",
+          "label": "OpenCode · hy4-flash-free",
+          "harness": "OpenCode",
+          "model": "hy4-flash-free",
+          "sessions": 2,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "basher83/mothership-gitops",
       "slug": "basher83__mothership-gitops",
