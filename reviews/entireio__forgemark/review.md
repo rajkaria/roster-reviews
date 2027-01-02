@@ -1,7 +1,7 @@
 # Review: entireio/forgemark
 
-- Review id: `entireio__forgemark-20261217095834`
-- Created: 2026-12-17T09:58:34.272Z
+- Review id: `entireio__forgemark-20270102103029`
+- Created: 2027-01-02T10:30:29.283Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `no_suspect`
@@ -19,11 +19,11 @@ No setup is flagged: no setup with ≥ 8 mature sessions has a difficulty-matche
 | `3c50505db2ea` | Claude Code · claude-fable-5-1 (rules unknown) | 2 | 1 | unknown (0/2 priced) | 96.2% | 0.0% | 0.8% | 0.0% | — | A |
 | `518d4e106433` | Claude Code · claude-opus-5-5 | 1 | 1 | $4.64 | 100.0% | 0.0% | 0.0% | 0.0% | $4.64 | A |
 | `6b468a41bf53` | Claude Code · claude-opus-4-8[1m] | 1 | 1 | unknown (0/1 priced) | 4.0% | 100.0% | 100.0% | 0.0% | — | A |
-| `ded4c012b894` | Claude Code · claude-fable-5-1 (rules 2352f3) | 2 | 0 | unknown (0/2 priced) | too young | too young | too young | 0.0% | — | A |
+| `ded4c012b894` | Claude Code · claude-fable-5-1 (rules 2352f3) | 2 | 1 | unknown (0/2 priced) | 0.0% | 0.0% | 0.0% | 0.0% | — | A |
 
 ## Notes
 
-- 5 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
+- 4 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
 - 22 sessions have no price (unknown model, or a price that depends on prompt size)
 - 2 sessions have no setup because their rules hash is unknown
 - suspect call: no setup with ≥ 8 mature sessions has a difficulty-matched odds ratio above 1 at p < 0.05
