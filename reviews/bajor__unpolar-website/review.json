@@ -1,8 +1,8 @@
 {
-  "id": "bajor__unpolar-website-20261229110958",
+  "id": "bajor__unpolar-website-20270102103023",
   "repo": "bajor/unpolar-website",
-  "created_at": "2026-12-29T11:09:58.899Z",
-  "generated_at": "2026-12-29T11:09:58.899Z",
+  "created_at": "2027-01-02T10:30:23.401Z",
+  "generated_at": "2027-01-02T10:30:23.401Z",
   "has_entire_data": true,
   "setups": [
     {
@@ -25,10 +25,10 @@
       "evidence_level": "A"
     },
     {
-      "setup_id": "e3bcb3db00f8",
-      "label": "Codex · gpt-6.3-astra",
-      "harness": "Codex",
-      "model": "gpt-6.3-astra",
+      "setup_id": "4e9faa576f28",
+      "label": "Antigravity · gemini-4-neon-high",
+      "harness": "Antigravity",
+      "model": "gemini-4-neon-high",
       "rules_hash": null,
       "sessions": 1,
       "mature_sessions": 0,
@@ -40,6 +40,25 @@
       "reverted": null,
       "rework_human": null,
       "surviving_changes": 0,
+      "cost_per_surviving_change": null,
+      "evidence_level": "A"
+    },
+    {
+      "setup_id": "e3bcb3db00f8",
+      "label": "Codex · gpt-6.3-astra",
+      "harness": "Codex",
+      "model": "gpt-6.3-astra",
+      "rules_hash": null,
+      "sessions": 1,
+      "mature_sessions": 1,
+      "spend_usd": null,
+      "priced_sessions": 0,
+      "spend_lower_bound": false,
+      "unattended": 0,
+      "survival": 0.3112244897959184,
+      "reverted": 1,
+      "rework_human": 0.5918367346938775,
+      "surviving_changes": 0.3112244897959184,
       "cost_per_surviving_change": null,
       "evidence_level": "A"
     }

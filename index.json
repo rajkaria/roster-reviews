@@ -1,6 +1,56 @@
 {
-  "generated_at": "2027-01-02T10:30:56.408Z",
+  "generated_at": "2027-01-02T10:31:01.573Z",
   "reviews": [
+    {
+      "repo": "bajor/unpolar-website",
+      "slug": "bajor__unpolar-website",
+      "href": "/r/bajor/unpolar-website",
+      "outcome": "ok",
+      "generated_at": "2027-01-02T10:30:23.401Z",
+      "finished_at": "2027-01-02T10:31:01Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/53284877064",
+      "label": "insufficient_data",
+      "sessions": 5,
+      "mature_sessions": 4,
+      "setups": [
+        {
+          "setup_id": "19b2ed3d30ee",
+          "label": "Claude Code · claude-opus-5-5",
+          "harness": "Claude Code",
+          "model": "claude-opus-5-5",
+          "sessions": 3,
+          "mature_sessions": 3,
+          "spend_usd": 4.9674408,
+          "survival": 0.725,
+          "surviving_changes": 2.175,
+          "cost_per_surviving_change": 2.283880827586207
+        },
+        {
+          "setup_id": "4e9faa576f28",
+          "label": "Antigravity · gemini-4-neon-high",
+          "harness": "Antigravity",
+          "model": "gemini-4-neon-high",
+          "sessions": 1,
+          "mature_sessions": 0,
+          "spend_usd": null,
+          "survival": null,
+          "surviving_changes": 0,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "e3bcb3db00f8",
+          "label": "Codex · gpt-6.3-astra",
+          "harness": "Codex",
+          "model": "gpt-6.3-astra",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.3112244897959184,
+          "surviving_changes": 0.3112244897959184,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "toastboy/next-www-toastboy",
       "slug": "toastboy__next-www-toastboy",
@@ -2712,44 +2762,6 @@
           "spend_usd": null,
           "survival": 0.14261583011583012,
           "surviving_changes": 0.9983108108108109,
-          "cost_per_surviving_change": null
-        }
-      ]
-    },
-    {
-      "repo": "bajor/unpolar-website",
-      "slug": "bajor__unpolar-website",
-      "href": "/r/bajor/unpolar-website",
-      "outcome": "ok",
-      "generated_at": "2026-12-29T11:09:58.899Z",
-      "finished_at": "2026-12-29T11:10:14Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/52507827148",
-      "label": "insufficient_data",
-      "sessions": 4,
-      "mature_sessions": 3,
-      "setups": [
-        {
-          "setup_id": "19b2ed3d30ee",
-          "label": "Claude Code · claude-opus-5-5",
-          "harness": "Claude Code",
-          "model": "claude-opus-5-5",
-          "sessions": 3,
-          "mature_sessions": 3,
-          "spend_usd": 4.9674408,
-          "survival": 0.725,
-          "surviving_changes": 2.175,
-          "cost_per_surviving_change": 2.283880827586207
-        },
-        {
-          "setup_id": "e3bcb3db00f8",
-          "label": "Codex · gpt-6.3-astra",
-          "harness": "Codex",
-          "model": "gpt-6.3-astra",
-          "sessions": 1,
-          "mature_sessions": 0,
-          "spend_usd": null,
-          "survival": null,
-          "surviving_changes": 0,
           "cost_per_surviving_change": null
         }
       ]
