@@ -1,6 +1,19 @@
 {
-  "generated_at": "2027-01-02T10:30:21.835Z",
+  "generated_at": "2027-01-02T10:30:24.618Z",
   "reviews": [
+    {
+      "repo": "GuJeuk-Check-in/GuJeuk-Check-in-FE",
+      "slug": "GuJeuk-Check-in__GuJeuk-Check-in-FE",
+      "href": "/r/GuJeuk-Check-in/GuJeuk-Check-in-FE",
+      "outcome": "ok",
+      "generated_at": "2027-01-02T10:30:20.666Z",
+      "finished_at": "2027-01-02T10:30:24Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/53284868582",
+      "label": "insufficient_data",
+      "sessions": 0,
+      "mature_sessions": 0,
+      "setups": []
+    },
     {
       "repo": "Al-Falaq/al-falaq",
       "slug": "Al-Falaq__al-falaq",
@@ -27911,19 +27924,6 @@
           "cost_per_surviving_change": null
         }
       ]
-    },
-    {
-      "repo": "GuJeuk-Check-in/GuJeuk-Check-in-FE",
-      "slug": "GuJeuk-Check-in__GuJeuk-Check-in-FE",
-      "href": "/r/GuJeuk-Check-in/GuJeuk-Check-in-FE",
-      "outcome": "ok",
-      "generated_at": "2026-10-22T08:41:58.250Z",
-      "finished_at": "2026-10-22T08:42:00Z",
-      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/39749671272",
-      "label": "insufficient_data",
-      "sessions": 0,
-      "mature_sessions": 0,
-      "setups": []
     },
     {
       "repo": "kangashley/kangashley.github.io",

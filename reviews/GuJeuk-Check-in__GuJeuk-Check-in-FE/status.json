@@ -1,13 +1,13 @@
 {
-  "job": "disc-20261022-011",
+  "job": "disc-20270102-006",
   "repo": "GuJeuk-Check-in/GuJeuk-Check-in-FE",
   "outcome": "ok",
   "error": null,
-  "run_id": 39749671272,
-  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/39749671272",
+  "run_id": 53284868582,
+  "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/53284868582",
   "roster_sha": "fe9a47eb075661c7a34c16cbdcfdd3e3def92ba8",
-  "target_head": "dc7922d7c98c14e7dba7275e5917dabbc963e610",
+  "target_head": "7c20dfe324d549f6a8312cb723ba14d3c9439606",
   "checkpoint_head": "d1e743a64cc6b18a5e072fc24fb8bacd5b85ed06",
-  "started_at": "2026-10-22T08:41:55Z",
-  "finished_at": "2026-10-22T08:42:00Z"
+  "started_at": "2027-01-02T10:30:15Z",
+  "finished_at": "2027-01-02T10:30:24Z"
 }

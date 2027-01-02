@@ -1,7 +1,7 @@
 # Review: GuJeuk-Check-in/GuJeuk-Check-in-FE
 
-- Review id: `GuJeuk-Check-in__GuJeuk-Check-in-FE-20261022084158`
-- Created: 2026-10-22T08:41:58.250Z
+- Review id: `GuJeuk-Check-in__GuJeuk-Check-in-FE-20270102103020`
+- Created: 2027-01-02T10:30:20.666Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
