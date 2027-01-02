@@ -1,7 +1,7 @@
 # Review: basher83/tailnet-microservices
 
-- Review id: `basher83__tailnet-microservices-20261230105204`
-- Created: 2026-12-30T10:52:04.218Z
+- Review id: `basher83__tailnet-microservices-20270102103021`
+- Created: 2027-01-02T10:30:21.143Z
 - Entire data: yes
 - Evidence level: A (observational)
 - Label: `insufficient_data`
@@ -16,6 +16,7 @@ No suspect call: no setup has ≥ 8 mature sessions.
 | `0adce50c1119` | Antigravity · gemini-4-neon-medium | 2 | 2 | unknown (0/2 priced) | 97.7% | 0.0% | 0.0% | 50.0% | — | A |
 | `13c50cfb184d` | Claude Code · claude-opus-5-5 (rules e3b0c4) | 10 | 7 | $50.37 | 74.4% | 0.0% | 0.2% | 0.0% | $8.38 | A |
 | `1911f8b66fdf` | Pi · gpt-5.6-terra | 1 | 1 | unknown (0/1 priced) | 100.0% | 0.0% | 0.0% | 100.0% | — | A |
+| `195a92a99f1f` | Claude Code · unknown | 1 | 0 | unknown (0/1 priced) | too young | too young | too young | 0.0% | — | A |
 | `1f00a275fa9c` | Claude Code · claude-opus-5-6 (rules e3b0c4) | 8 | 2 | unknown (0/8 priced) | 100.0% | 0.0% | 1.6% | 12.5% | — | A |
 | `2be35fd8b796` | Pi · claude-sonnet-5 | 4 | 4 | unknown (0/4 priced) | 71.9% | 0.0% | 0.0% | 100.0% | — | A |
 | `2d970e980093` | Claude Code · claude-opus-4-8[1m] | 2 | 2 | unknown (0/2 priced) | 91.7% | 0.0% | 7.7% | 0.0% | — | A |
@@ -28,16 +29,16 @@ No suspect call: no setup has ≥ 8 mature sessions.
 | `70aa0ba5d329` | Claude Code · claude-opus-5-5 (rules 7c7b56) | 2 | 1 | $3.62 | 100.0% | 0.0% | 0.0% | 50.0% | $3.17 | A |
 | `869fd8495cd7` | Pi · claude-fable-5-1 | 3 | 3 | unknown (0/3 priced) | 71.9% | 0.0% | 0.0% | 100.0% | — | A |
 | `a000fcb58224` | Claude Code · claude-opus-5-5 (rules 0c0da1) | 1 | 1 | $3.19 | 100.0% | 0.0% | 0.0% | 0.0% | $3.19 | A |
-| `a46f6e49a98b` | Claude Code · claude-fable-5 | 1 | 1 | unknown (0/1 priced) | 92.0% | 0.0% | 0.0% | 0.0% | — | A |
+| `a46f6e49a98b` | Claude Code · claude-fable-5 | 1 | 1 | unknown (0/1 priced) | 93.1% | 0.0% | 0.0% | 0.0% | — | A |
 | `a55a65542284` | Pi · claude-haiku-4-5 | 3 | 3 | unknown (0/3 priced) | 71.9% | 0.0% | 0.0% | 100.0% | — | A |
-| `b12a1729d15b` | Copilot CLI · claude-opus-5-5 (rules unknown) | 5 | 5 | $17.59 | 57.5% | 0.0% | 0.0% | 0.0% | $6.12 | A |
+| `b12a1729d15b` | Copilot CLI · claude-opus-5-5 (rules unknown) | 5 | 5 | $17.59 | 44.6% | 0.0% | 0.0% | 0.0% | $7.88 | A |
 | `b634b5401c4f` | Claude Code · claude-opus-5-6 (rules unknown) | 1 | 1 | unknown (0/1 priced) | 100.0% | 0.0% | 0.0% | 100.0% | — | A |
 | `c7aee3d404c3` | Pi · gpt-5.6-sol | 1 | 1 | unknown (0/1 priced) | 78.9% | 0.0% | 0.0% | 0.0% | — | A |
 | `dd181b54c737` | Copilot CLI · claude-opus-5-5 (rules unknown) | 1 | 1 | $1.68 | 72.4% | 0.0% | 0.9% | 0.0% | $2.32 | A |
 
 ## Notes
 
-- 20 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
-- 39 sessions have no price (unknown model, or a price that depends on prompt size)
+- 21 sessions are too young or have no commit: a session is mature at ≥ 5 first-parent commits and ≥ 6 h before HEAD
+- 40 sessions have no price (unknown model, or a price that depends on prompt size)
 - 9 sessions have no setup because their rules hash is unknown
 - suspect call: no setup has ≥ 8 mature sessions
