@@ -1,6 +1,56 @@
 {
-  "generated_at": "2027-01-02T10:30:44.653Z",
+  "generated_at": "2027-01-02T10:30:47.122Z",
   "reviews": [
+    {
+      "repo": "agent-federation/uia",
+      "slug": "agent-federation__uia",
+      "href": "/r/agent-federation/uia",
+      "outcome": "ok",
+      "generated_at": "2027-01-02T10:30:29.491Z",
+      "finished_at": "2027-01-02T10:30:47Z",
+      "run_url": "https://github.com/rajkaria/roster-reviews/actions/runs/53284889438",
+      "label": "insufficient_data",
+      "sessions": 5,
+      "mature_sessions": 5,
+      "setups": [
+        {
+          "setup_id": "892ecf68a4b5",
+          "label": "OpenCode · deepseek-v4.1-flash (rules unknown)",
+          "harness": "OpenCode",
+          "model": "deepseek-v4.1-flash",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.9978165938864629,
+          "surviving_changes": 0.9978165938864629,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "d9d62bb5ec7b",
+          "label": "OpenCode · beam-free",
+          "harness": "OpenCode",
+          "model": "beam-free",
+          "sessions": 1,
+          "mature_sessions": 1,
+          "spend_usd": null,
+          "survival": 0.36,
+          "surviving_changes": 0.36,
+          "cost_per_surviving_change": null
+        },
+        {
+          "setup_id": "dc2ba340f4ed",
+          "label": "OpenCode · deepseek-v4.1-flash (rules unknown)",
+          "harness": "OpenCode",
+          "model": "deepseek-v4.1-flash",
+          "sessions": 3,
+          "mature_sessions": 3,
+          "spend_usd": null,
+          "survival": 0.9579945799457995,
+          "surviving_changes": 2.8739837398373984,
+          "cost_per_surviving_change": null
+        }
+      ]
+    },
     {
       "repo": "thorgas/Youmotion",
       "slug": "thorgas__Youmotion",
